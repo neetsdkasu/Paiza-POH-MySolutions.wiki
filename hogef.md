@@ -1,4 +1,4 @@
 # hogef
 
-[[include:hogefincd]]
+[[include:fuga.ext]]
 
