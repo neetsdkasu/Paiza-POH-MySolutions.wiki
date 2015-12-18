@@ -1,3 +1,3 @@
 # piyo
 
-[[fuga.ext]]
+[[hoge/fuga.ext]]
