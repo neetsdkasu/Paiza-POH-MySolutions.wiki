@@ -1,1 +1,0 @@
-hoge `PRINT "HOGE"`
