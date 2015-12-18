@@ -1,3 +1,3 @@
 # piyo
 
-[[foobar.txt]]
+[[hogehoge]]
