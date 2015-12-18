@@ -1,3 +1,3 @@
 # piyo
 
-[[wiki/hogehoge]]
+[[file:///wiki/hogehoge]]
