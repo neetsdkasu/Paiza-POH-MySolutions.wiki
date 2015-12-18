@@ -1,1 +1,3 @@
 # piyo
+
+[[fuga.ext]]
