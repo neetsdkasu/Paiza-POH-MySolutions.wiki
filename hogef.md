@@ -1,4 +1,4 @@
 # hogef
 
-[[include:fuga.ext]]
+```ruby:/README.md```
 
