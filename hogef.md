@@ -1,4 +1,4 @@
 # hogef
 
-```ruby:/README.md```
+<<AllPages()>>
 
