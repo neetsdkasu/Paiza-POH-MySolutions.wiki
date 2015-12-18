@@ -9,7 +9,7 @@ int main(void) {
 ```
 
 
-~~~~~~~
+~~~~~~~Ruby
 def f(123)
     return 123
 end
