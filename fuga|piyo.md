@@ -1,3 +1,3 @@
 # piyo
 
-[[GitHub Dayo|https://github.com/]]
+[[doc/hoge.ext]]
