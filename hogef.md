@@ -1,3 +1,4 @@
-<!-- --- title: FeGoH -->
 # hogef
+
+[[_TOC_]]
 
