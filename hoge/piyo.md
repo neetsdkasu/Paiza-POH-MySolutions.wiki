@@ -1,3 +1,3 @@
 # piyo
 
-[[include:fuga.ext]]
+[[fuga.ext]]
