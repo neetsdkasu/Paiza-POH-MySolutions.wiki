@@ -1,4 +1,4 @@
 # hogef
 
-[[_TOC_]]
+[[include:hogefincd]]
 
