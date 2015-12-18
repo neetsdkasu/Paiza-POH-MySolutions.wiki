@@ -1,3 +1,3 @@
 # piyo
 
-[[doc/hoge.ext]]
+[[_]]
