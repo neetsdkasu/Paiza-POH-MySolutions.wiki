@@ -7,7 +7,6 @@ Haskell
 ##文字列分割  
 ref: <http://hackage.haskell.org/package/base-4.8.1.0/docs/Data-String.html>  
 ref: <http://hackage.haskell.org/package/base-4.8.1.0/docs/Data-List.html>    
-ref: <https://hackage.haskell.org/package/text>  
 ref: <https://hackage.haskell.org/package/text-1.2.1.3/docs/Data-Text.html>  
 + **空白文字で全分割**  
 スペース、改行、タブ、および連続した空白文字の全部が区切り文字(文字列)になる。戻り値は先頭と末尾の空文字が取り除かれる。  
