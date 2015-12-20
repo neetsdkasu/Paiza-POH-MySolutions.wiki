@@ -5,10 +5,10 @@ Haskell
 
 --------------------------------------  
 ##文字列分割  
-link: <https://downloads.haskell.org/~ghc/7.6-latest/docs/html/libraries/base-4.6.0.1/Data-String.html>   
-link: <https://downloads.haskell.org/~ghc/7.6-latest/docs/html/libraries/base-4.6.0.1/Data-List.html>   
-link: <https://hackage.haskell.org/package/text>  
-link: <https://hackage.haskell.org/package/text-1.2.1.3/docs/Data-Text.html>  
+ref: <https://downloads.haskell.org/~ghc/7.6-latest/docs/html/libraries/base-4.6.0.1/Data-String.html>   
+ref: <https://downloads.haskell.org/~ghc/7.6-latest/docs/html/libraries/base-4.6.0.1/Data-List.html>   
+ref: <https://hackage.haskell.org/package/text>  
+ref: <https://hackage.haskell.org/package/text-1.2.1.3/docs/Data-Text.html>  
 + **空白文字で全分割**  
 スペース、改行、タブ、および連続した空白文字の全部が区切り文字(文字列)になる。戻り値は先頭と末尾の空文字が取り除かれる。  
 ```Haskell  
