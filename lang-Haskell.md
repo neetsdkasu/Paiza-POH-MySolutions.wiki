@@ -5,8 +5,6 @@ Haskell
 
 --------------------------------------  
 ##文字列分割  
-ref: <https://downloads.haskell.org/~ghc/7.6-latest/docs/html/libraries/base-4.6.0.1/Data-String.html>   
-ref: <https://downloads.haskell.org/~ghc/7.6-latest/docs/html/libraries/base-4.6.0.1/Data-List.html>  
 ref: <http://hackage.haskell.org/package/base-4.8.1.0/docs/Data-String.html>  
 ref: <http://hackage.haskell.org/package/base-4.8.1.0/docs/Data-List.html>    
 ref: <https://hackage.haskell.org/package/text>  
