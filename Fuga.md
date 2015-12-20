@@ -7,19 +7,20 @@
 [[Fuga|Piyo]]  
 [[Hoge]]  
 [[Piyo]]  
+*********
 
 **HogeHoge**  
 *AgeAge*
-
+----------
 + Bar1  
 + Bar2  
 + Bar3  
-
+__________
 ###Piyo
 [Hoge]
 Fuga
 [[#FooBar]]
-
+--- --- ---
 - Foo1
 - Foo2
 - Foo3
