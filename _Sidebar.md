@@ -1,4 +1,4 @@
-* Home
+* [[Home]]
 * HowTo
     + [[文字列分割|howto 文字列分割]]
 * Language
