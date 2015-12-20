@@ -57,7 +57,7 @@ s = T.pack "bc k abcd Efg abc b c xyz bcbc xyz bc"
 d = T.pack "bc"
 x = T.splitOn d s -- x = [""," k a","d Efg a"," b c xyz ",""," xyz ",""] : [Text]
 -- 必要があれば unpack　を　map して Stringタイプ([Char]タイプ) に戻せばいい
-y = map T.unpack x -- y = ["","1","2","345","6","","7","8",""] : [String] ([[Char]])
+y = map T.unpack x -- y = [""," k a","d Efg a"," b c xyz ",""," xyz ",""] : [String] ([[Char]])
 ```  
  [[top|lang Haskell#haskell]]
 
