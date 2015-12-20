@@ -34,3 +34,15 @@ x = s.split('bc') # x = ["", " k a", "d Efg a", " b c xyz ", "", " xyz "]
 ```  
 [[top|howto 文字列分割#文字列分割]]
  [[more|lang Ruby#文字列分割]]  
+
+--------------------------------------------------
+##正規表現で全分割   
+###Ruby  
+```Ruby  
+s = "bc k abcd Efg abc b c xyz bcbc xyz bc"
+x = s.split(/[bc]/) # x = ["", "", " k a", "", "d Efg a", "", " ", " ", " xyz ", "", "", "", " xyz "]
+```  
+[[top|howto 文字列分割#文字列分割]]
+ [[more|lang Ruby#文字列分割]]  
+
+--------------------------------------------------
