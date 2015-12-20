@@ -36,7 +36,7 @@ import qualified Data.Text as T
 s = T.pack ",1,2,345,6,,7,8," -- s : Text
 x = T.split (==',') s -- x = ["","1","2","345","6","","7","8",""] : [Text]
 -- 必要があれば unpack　を　map して Stringタイプ([Char]タイプ) に戻せばいい
-y = map T.unpack $ T.split (==',') s -- y = ["","1","2","345","6","","7","8",""] : [String] ([[Char]])
+y = map T.unpack x -- y = ["","1","2","345","6","","7","8",""] : [String] ([[Char]])
 -- どうしてもData.Textを使いたくない場合は自前で実装する必要がある（？） 例えばこんな感じ？
 s = ",1,2,345,6,,7,8,"
 x = split (== ',') s -- x = ["","1","2","345","6","","7","8",""]
@@ -48,6 +48,16 @@ split f str = loop str where
                   (_:s') -> w : loop s'
               where
                   (w, s) = break f t
+```  
++ **指定文字列で全分割**  
+Stringタイプ([Char]タイプ)では有用な関数は無いのでData.TextモジュールでTextタイプに変換して分割する。
+```Haskell 
+import qualified Data.Text as T
+s = T.pack "bc k abcd Efg abc b c xyz bcbc xyz bc"
+d = T.pack "bc"
+x = T.splitOn d s -- x = [""," k a","d Efg a"," b c xyz ",""," xyz ",""] : [Text]
+-- 必要があれば unpack　を　map して Stringタイプ([Char]タイプ) に戻せばいい
+y = map T.unpack x -- y = ["","1","2","345","6","","7","8",""] : [String] ([[Char]])
 ```  
  [[top|lang Haskell#haskell]]
 
