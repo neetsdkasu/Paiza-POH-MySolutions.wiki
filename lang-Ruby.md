@@ -4,7 +4,7 @@ Ruby
 
 
 --------------------------------------  
-###文字列分割  
+##文字列分割  
 link: <http://docs.ruby-lang.org/ja/2.2.0/class/String.html#I_SPLIT>   
 * 空白文字で全分割  
 スペース、連続スペース、改行、タブの全部が分割文字対象。戻り値は先頭と末尾の空文字が取り除かれる。  
@@ -21,5 +21,10 @@ x = s.split('1') # x = ["", " 2 3 4\n5 6 7   8 9 \t", "0 ", "", " ", "2"]
 ```Ruby  
 s = "bc k abcd Efg abc b c xyz bcbc xyz bc"
 x = s.split('bc') # x = ["", " k a", "d Efg a", " b c xyz ", "", " xyz "]
+```  
+* 正規表現で全分割  
+```Ruby  
+s = "bc k abcd Efg abc b c xyz bcbc xyz bc"
+x = s.split(/[bc]/) # x = ["", "", " k a", "", "d Efg a", "", " ", " ", " xyz ", "", "", "", " xyz "]
 ```  
 [[top|lang Ruby#ruby]]  
