@@ -3,7 +3,7 @@ Ruby
 - [[文字列分割|lang Ruby#文字列分割]]  
 
 
-----  
+--------------------------------------  
 ###文字列分割  
 link: <http://docs.ruby-lang.org/ja/2.2.0/class/String.html#I_SPLIT>   
 * 空白文字で全分割  
@@ -12,14 +12,14 @@ link: <http://docs.ruby-lang.org/ja/2.2.0/class/String.html#I_SPLIT>
 s = "1 2 3 4\n5 6 7   8 9 \t10 11 12"
 x = s.split # x = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12"]
 ```  
-* 指定文字で全分割  
+* 指定1文字で全分割  
 ```Ruby  
 s = "1 2 3 4\n5 6 7   8 9 \t10 11 12"
 x = s.split('1') # x = ["", " 2 3 4\n5 6 7   8 9 \t", "0 ", "", " ", "2"]
 ```
 * 指定文字列で全分割
 ```Ruby  
-s = "abcd Efg abc xyz bcbc xyz bc"
-x = s.split('bc') # x = ["a", "d Efg a", " xyz ", "", " xyz "]
+s = "bc k abcd Efg abc b c xyz bcbc xyz bc"
+x = s.split('bc') # x = ["", " k a", "d Efg a", " b c xyz ", "", " xyz "]
 ```  
 [[top|lang Ruby#ruby]]  
