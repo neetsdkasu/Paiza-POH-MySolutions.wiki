@@ -11,7 +11,29 @@
 **HogeHoge**  
 *AgeAge*
 
++Bar1
++Bar2
++Bar3
+
 ###Piyo
 [Hoge]
 Fuga
 [[#FooBar]]
+
+-Foo1
+-Foo2
+-Foo3
+
+[[#barbaz|Fuga]]
+
+*Baz1
+*Baz2
+*Baz3
+
+```C
+int main(void){
+    printf("%d\n", hoge);
+    return 0;
+}
+```
+[[Fuga#Baz]]
