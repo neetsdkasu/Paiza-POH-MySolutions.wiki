@@ -13,21 +13,21 @@ ref: <https://hackage.haskell.org/package/text-1.2.1.3/docs/Data-Text.html>
 ```Haskell  
 -- Stringタイプ ([Char]タイプ) の場合は
 s = " 1 2 3\t4  5 6\n7 8 "
-x = words s -- x = ["1","2","3","4","5","6","7","8"]
+x = words s -- x = ["1","2","3","4","5","6","7","8"] : [String]
 -- Data.TextのTextタイプの場合は
 import qualified Data.Text as T
 s = T.pack "\n 1 2 3\t4\n\n  5 6\n7 8 \n"
-x = T.words s -- x = [""," 1 2 3\t4","","  5 6","7 8 "]
+x = T.words s -- x = [""," 1 2 3\t4","","  5 6","7 8 "] : [Text]
 ```  
 + **改行で全分割**
 ```Haskell  
 -- Stringタイプ ([Char]タイプ) の場合は
 s = "\n 1 2 3\t4\n\n  5 6\n7 8 \n"
-x = lines s -- x = [""," 1 2 3\t4","","  5 6","7 8 "]
+x = lines s -- x = [""," 1 2 3\t4","","  5 6","7 8 "] : [String]
 -- Data.TextのTextタイプの場合は
 import qualified Data.Text as T
 s = T.pack "\n 1 2 3\t4\n\n  5 6\n7 8 \n"
-x = T.lines s -- x = [""," 1 2 3\t4","","  5 6","7 8 "]
+x = T.lines s -- x = [""," 1 2 3\t4","","  5 6","7 8 "] : [Text]
 ```  
 + **指定1文字で全分割**  
 Stringタイプ([Char]タイプ)では有用な関数は無いのでData.TextモジュールでTextタイプに変換して分割する。  
