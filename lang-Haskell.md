@@ -42,13 +42,13 @@ y = map T.unpack $ T.split (==',') s -- y = ["","1","2","345","6","","7","8",""]
 w = ",1,2,345,6,,7,8,"
 z = split (== ',') w -- z = ["","1","2","345","6","","7","8",""]
 split:: (a -> Bool) -> [a] -> [[a]]
-split f str = h str where
-    h [] = [[]]
-    h xs = case tl of
-               []     -> [hd]
-               (_:rm) -> hd : h rm
-           where
-               (hd, tl) = break f xs
+split f str = loop str where
+    loop [] = [[]]
+    loop t  = case s of
+                  []     -> [w]
+                  (_:s') -> w : loop s'
+              where
+                  (w, s) = break f t
 ```  
  [[top|lang Haskell#haskell]]
 
