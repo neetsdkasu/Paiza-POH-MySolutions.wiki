@@ -1,6 +1,8 @@
 # Fuga
 [[Fuga#bazbaz]]
 [[Fuga|#FooBar]]
+[[Fuga#Test]]
+[[Fuga#Piyo]]
 [[Hoge|Fuga]]  
 [[Piyo|Fuga]]  
 [[Fuga|Hoge]]  
@@ -15,12 +17,16 @@
 + Bar1  
 + Bar2  
 + Bar3  
-__________
+
+__________  
+
 ###Piyo
 [Hoge]
 Fuga
 [[#FooBar]]
---- --- ---
+
+--- --- ---  
+
 - Foo1
 - Foo2
 - Foo3
@@ -37,4 +43,6 @@ int main(void){
     return 0;
 }
 ```
-[[Fuga#Baz]]
+[[Fuga#Baz]]  
+ 
+###Test  
