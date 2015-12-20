@@ -11,3 +11,4 @@ Ruby
 s = "1 2 3 4\n5 6 7   8 9 \t10 11 12"
 x = s.split # x = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12"]
 ```
+[[公式ドキュメント|http://docs.ruby-lang.org/ja/2.2.0/class/String.html#I_SPLIT]]
