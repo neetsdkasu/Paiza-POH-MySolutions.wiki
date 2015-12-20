@@ -1,8 +1,8 @@
 # Fuga
 [[Fuga#bazbaz]]
 [[Fuga|#FooBar]]
-[[Fuga#Test]]
-[[Fuga#Piyo]]
+[[Fuga#test]]
+[[Fuga#piyo]]
 [[Hoge|Fuga]]  
 [[Piyo|Fuga]]  
 [[Fuga|Hoge]]  
