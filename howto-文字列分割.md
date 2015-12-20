@@ -80,14 +80,15 @@ import qualified Data.Text as T
 s = T.pack ",1,2,345,6,,7,8," -- s : Text
 x = T.split (==',') s -- x = ["","1","2","345","6","","7","8",""] : [Text]
 -- 必要があれば unpack　を　map して Stringタイプ([Char]タイプ) に戻せばいい
-y = map T.unpack $ T.split (==',') s -- y = ["","1","2","345","6","","7","8",""] : [String] ([[Char]])
+y = map T.unpack x -- y = ["","1","2","345","6","","7","8",""] : [String] ([[Char]])
 ```  
  [[top|howto 文字列分割#文字列分割]]
  [[haskell|lang Haskell#文字列分割]]  
 
 --------------------------------------------------
 ##指定文字列で全分割  
- [[Ruby|howto 文字列分割#ruby-3]]  
+ [[Ruby|howto 文字列分割#ruby-3]]
+ [[Haskell|howto 文字列分割#haskell-3]]
 ###Ruby
 ```Ruby  
 s = "bc k abcd Efg abc b c xyz bcbc xyz bc"
@@ -95,6 +96,18 @@ x = s.split('bc') # x = ["", " k a", "d Efg a", " b c xyz ", "", " xyz "]
 ```  
  [[top|howto 文字列分割#文字列分割]]
  [[ruby|lang Ruby#文字列分割]]  
+###Haskell  
+Stringタイプ([Char]タイプ)では有用な関数は無いのでData.TextモジュールでTextタイプに変換して分割する。  
+```Haskell 
+import qualified Data.Text as T
+s = T.pack "bc k abcd Efg abc b c xyz bcbc xyz bc"
+d = T.pack "bc"
+x = T.splitOn d s -- x = [""," k a","d Efg a"," b c xyz ",""," xyz ",""] : [Text]
+-- 必要があれば unpack　を　map して Stringタイプ([Char]タイプ) に戻せばいい
+y = map T.unpack x -- y = ["","1","2","345","6","","7","8",""] : [String] ([[Char]])
+```  
+ [[top|howto 文字列分割#文字列分割]]
+ [[haskell|lang Haskell#文字列分割]]  
 
 --------------------------------------------------
 ##正規表現で全分割   
