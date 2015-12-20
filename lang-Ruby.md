@@ -27,4 +27,12 @@ x = s.split('bc') # x = ["", " k a", "d Efg a", " b c xyz ", "", " xyz "]
 s = "bc k abcd Efg abc b c xyz bcbc xyz bc"
 x = s.split(/[bc]/) # x = ["", "", " k a", "", "d Efg a", "", " ", " ", " xyz ", "", "", "", " xyz "]
 ```  
+* 1文字に分割
+```Ruby  
+s = " 1 2\t 3  4\n5 6\n"
+x = s.split('')
+y = s.split(//)
+z = s.chars 
+# x = y = z = [" ", "1", " ", "2", "\t", " ", "3", " ", " ", "4", "\n", "5", " ", "6", "\n"]
+```  
 [[top|lang Ruby#ruby]]  
