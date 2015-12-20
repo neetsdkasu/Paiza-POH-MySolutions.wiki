@@ -44,12 +44,11 @@ z = split (== ',') w -- z = ["","1","2","345","6","","7","8",""]
 split:: (a -> Bool) -> [a] -> [[a]]
 split f str = h str where
     h [] = [[]]
-    h xs =
-        case tl of
-            []     -> [hd]
-            (_:rm) -> hd : h rm
-        where
-            (hd, tl) = break f xs
+    h xs = case tl of
+               []     -> [hd]
+               (_:rm) -> hd : h rm
+           where
+               (hd, tl) = break f xs
 ```  
  [[top|lang Haskell#haskell]]
 
