@@ -1,5 +1,6 @@
 # Fuga
 
+[[Fuga|#FooBar]]
 [[Hoge|Fuga]]  
 [[Piyo|Fuga]]  
 [[Fuga|Hoge]]  
@@ -13,3 +14,4 @@
 ###Piyo
 [Hoge]
 Fuga
+[[#FooBar]]
