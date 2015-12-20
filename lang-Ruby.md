@@ -22,3 +22,4 @@ x = s.split('1') # x = ["", " 2 3 4\n5 6 7   8 9 \t", "0 ", "", " ", "2"]
 s = "abcd Efg abc xyz bcbc xyz bc"
 x = s.split('bc') # x = ["a", "d Efg a", " xyz ", "", " xyz "]
 ```  
+[[top|lang Ruby#ruby]]  
