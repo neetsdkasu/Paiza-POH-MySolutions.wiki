@@ -32,11 +32,11 @@ z = s.split(nil)
 ```Haskell  
 -- Stringタイプ ([Char]タイプ) の場合は
 s = " 1 2 3\t4  5 6\n7 8 "
-x = words s -- x = ["1","2","3","4","5","6","7","8"]
+x = words s -- x = ["1","2","3","4","5","6","7","8"] : [String]
 -- Data.TextのTextタイプの場合は
 import qualified Data.Text as T
 s = T.pack "\n 1 2 3\t4\n\n  5 6\n7 8 \n"
-x = T.words s -- x = [""," 1 2 3\t4","","  5 6","7 8 "]
+x = T.words s -- x = [""," 1 2 3\t4","","  5 6","7 8 "] : [Text]
 ```  
  [[top|howto 文字列分割#文字列分割]]
  [[haskell|lang Haskell#文字列分割]]  
@@ -53,11 +53,11 @@ x = T.words s -- x = [""," 1 2 3\t4","","  5 6","7 8 "]
 ```Haskell
 -- Stringタイプ ([Char]タイプ) の場合は
 s = "\n 1 2 3\t4\n\n  5 6\n7 8 \n"
-x = lines s -- x = [""," 1 2 3\t4","","  5 6","7 8 "]
+x = lines s -- x = [""," 1 2 3\t4","","  5 6","7 8 "] : [String]
 -- Data.TextのTextタイプの場合は
 import qualified Data.Text as T
 s = T.pack "\n 1 2 3\t4\n\n  5 6\n7 8 \n"
-x = T.lines s -- x = [""," 1 2 3\t4","","  5 6","7 8 "]
+x = T.lines s -- x = [""," 1 2 3\t4","","  5 6","7 8 "] : [Text]
 ```   
  [[top|howto 文字列分割#文字列分割]]
  [[haskell|lang Haskell#文字列分割]]  
@@ -74,7 +74,7 @@ x = s.split('1') # x = ["", " 2 3 4\n5 6 7   8 9 \t", "0 ", "", " ", "2"]
  [[top|howto 文字列分割#文字列分割]]
  [[ruby|lang Ruby#文字列分割]]  
 ###Haskell  
-Stringタイプ([Char]タイプ)では有用な関数は無いのでData.TextモジュールでTextタイプに変換して分割する
+Stringタイプ([Char]タイプ)では有用な関数は無いのでData.TextモジュールでTextタイプに変換して分割する。  
 ```Haskell  
 import qualified Data.Text as T
 s = T.pack ",1,2,345,6,,7,8," -- s : Text
