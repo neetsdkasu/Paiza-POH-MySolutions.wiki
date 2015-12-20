@@ -38,6 +38,19 @@ s = T.pack ",1,2,345,6,,7,8," -- s : Text
 x = T.split (==',') s -- x = ["","1","2","345","6","","7","8",""] : [Text]
 -- 必要があれば unpack　を　map して Stringタイプ([Char]タイプ) に戻せばいい
 y = map T.unpack $ T.split (==',') s -- y = ["","1","2","345","6","","7","8",""] : [String] ([[Char]])
+-- どうしてもData.Textを使いたくない場合は自前で実装する必要がある（？） 例えばこんな感じ
+w = ",1,2,345,6,,7,8,"
+z = splitBy (==) ',' s -- z = ["","1","2","345","6","","7","8",""]
+splitBy:: (a -> a -> Bool) -> a -> [a] -> [[a]]
+splitBy f a str = h str where
+    g = f a
+    h [] = [[]]
+    h xs =
+        case tl of
+            []     -> [hd]
+            (_:rm) -> hd : h rm
+        where
+            (hd, tl) = break g xs
 ```  
  [[top|lang Haskell#haskell]]
 
