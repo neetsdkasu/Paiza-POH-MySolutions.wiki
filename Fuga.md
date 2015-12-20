@@ -1,5 +1,5 @@
 # Fuga
-
+[[Fuga#bazbaz]]
 [[Fuga|#FooBar]]
 [[Hoge|Fuga]]  
 [[Piyo|Fuga]]  
@@ -11,24 +11,24 @@
 **HogeHoge**  
 *AgeAge*
 
-+Bar1
-+Bar2
-+Bar3
++ Bar1  
++ Bar2  
++ Bar3  
 
 ###Piyo
 [Hoge]
 Fuga
 [[#FooBar]]
 
--Foo1
--Foo2
--Foo3
+- Foo1
+- Foo2
+- Foo3
 
 [[#barbaz|Fuga]]
 
-*Baz1
-*Baz2
-*Baz3
+* Baz1
+* Baz2
+* Baz3
 
 ```C
 int main(void){
