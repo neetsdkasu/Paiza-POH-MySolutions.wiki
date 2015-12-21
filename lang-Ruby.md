@@ -18,6 +18,20 @@ ref: <http://docs.ruby-lang.org/ja/2.2.0/class/String.html#I_TO_F>
 s = "123.45"
 x = s.to_f  # x = 123.45
 ```
++ **整数⇒文字列**  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Integer.html#I_TO_S>
+```Ruby
+x = 1234
+s = x.to_s # s = "1234" 基数を指定しないと10進数として変換される
+y = 255
+w = y.to_s(16) # w = "ff" 基数を指定
+```  
++ **小数⇒文字列**   
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Float.html#I_INSPECT?  
+```Ruby  
+x = 123.45
+s = x.to_s # s = "123.45"
+```  
 
 [[top|lang Ruby#ruby]]  
 
