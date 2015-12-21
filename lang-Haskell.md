@@ -58,6 +58,23 @@ d = T.pack "bc"
 x = T.splitOn d s -- x = [""," k a","d Efg a"," b c xyz ",""," xyz ",""] : [Text]
 -- 必要があれば unpack　を　map して Stringタイプ([Char]タイプ) に戻せばいい
 y = map T.unpack x -- y = [""," k a","d Efg a"," b c xyz ",""," xyz ",""] : [String] ([[Char]])
+-- どうしてもData.Textを使いたくない場合は自前で実装する必要がある（？） 例えばこんな感じ？(かなり汚い)
+import Data.List(isPrefixOf)
+s = "bc k abcd Efg abc b c xyz bcbc xyz bc"
+d = "bc"
+x = splitOn d s -- x = [""," k a","d Efg a"," b c xyz ",""," xyz ",""] : [Text]
+splitOn :: Eq a => [a] -> [a] -> [[a]]
+splitOn [] str = [[c] | c <- str]
+splitOn d  str = loop str where
+    find _ [] = Nothing
+    find i s  | isPrefixOf d s = Just i
+              | otherwise      = find (i + 1) $ tail s
+    len    = length d
+    loop t = case find 0 t of
+                 Nothing -> [t]
+                 Just i  -> w : loop s' where
+                     (w, s) = splitAt i t
+                     s'     = drop len s
 ```  
  [[top|lang Haskell#haskell]]
 
