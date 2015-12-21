@@ -40,7 +40,7 @@ y = map T.unpack x -- y = ["","1","2","345","6","","7","8",""] : [String] ([[Cha
 -- どうしてもData.Textを使いたくない場合は自前で実装する必要がある（？） 例えばこんな感じ？
 s = ",1,2,345,6,,7,8,"
 x = split (== ',') s -- x = ["","1","2","345","6","","7","8",""]
-split:: (a -> Bool) -> [a] -> [[a]]
+split :: (a -> Bool) -> [a] -> [[a]]
 split f str = loop str where
     loop [] = [[]]
     loop t  = case s of
