@@ -26,7 +26,7 @@ z = s.split(nil)
 # x = y = z = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12"]
 ```
  [[top|howto 文字列分割#文字列分割]]
- [[ruby|lang Ruby#文字列分割]]  
+ [[more|lang Ruby#文字列分割]]  
 ###Haskell  
 スペース、改行、タブ、および連続した空白文字の全部が区切り文字(文字列)になる。戻り値は先頭と末尾の空文字が取り除かれる。
 ```Haskell  
@@ -39,7 +39,7 @@ s = T.pack " 1 2 3\t4  5 6\n7 8 "
 x = T.words s -- x = ["1","2","3","4","5","6","7","8"] : [Text]
 ```  
  [[top|howto 文字列分割#文字列分割]]
- [[haskell|lang Haskell#文字列分割]]  
+ [[more|lang Haskell#文字列分割]]  
 
 --------------------------------------------------
 ##改行で全分割  
@@ -48,7 +48,7 @@ x = T.words s -- x = ["1","2","3","4","5","6","7","8"] : [Text]
 ###Ruby  
 [[指定1文字で全分割|howto 文字列分割#指定1文字で全分割]]で`"\n"`や`$/`を指定して分割する。  
  [[top|howto 文字列分割#文字列分割]]
- [[ruby|lang Ruby#文字列分割]]  
+ [[more|lang Ruby#文字列分割]]  
 ###Haskell  
 ```Haskell
 -- Stringタイプ ([Char]タイプ) の場合は
@@ -60,7 +60,7 @@ s = T.pack "\n 1 2 3\t4\n\n  5 6\n7 8 \n"
 x = T.lines s -- x = [""," 1 2 3\t4","","  5 6","7 8 "] : [Text]
 ```   
  [[top|howto 文字列分割#文字列分割]]
- [[haskell|lang Haskell#文字列分割]]  
+ [[more|lang Haskell#文字列分割]]  
 
 --------------------------------------------------
 ##指定1文字で全分割  
@@ -72,7 +72,7 @@ s = "1 2 3 4\n5 6 7   8 9 \t10 11 12"
 x = s.split('1') # x = ["", " 2 3 4\n5 6 7   8 9 \t", "0 ", "", " ", "2"]
 ```  
  [[top|howto 文字列分割#文字列分割]]
- [[ruby|lang Ruby#文字列分割]]  
+ [[more|lang Ruby#文字列分割]]  
 ###Haskell  
 Stringタイプ([Char]タイプ)では有用な関数は無いのでData.TextモジュールでTextタイプに変換して分割する。  
 ```Haskell  
@@ -83,7 +83,7 @@ x = T.split (==',') s -- x = ["","1","2","345","6","","7","8",""] : [Text]
 y = map T.unpack x -- y = ["","1","2","345","6","","7","8",""] : [String] ([[Char]])
 ```  
  [[top|howto 文字列分割#文字列分割]]
- [[haskell|lang Haskell#文字列分割]]  
+ [[more|lang Haskell#文字列分割]]  
 
 --------------------------------------------------
 ##指定文字列で全分割  
@@ -95,7 +95,7 @@ s = "bc k abcd Efg abc b c xyz bcbc xyz bc"
 x = s.split('bc') # x = ["", " k a", "d Efg a", " b c xyz ", "", " xyz "]
 ```  
  [[top|howto 文字列分割#文字列分割]]
- [[ruby|lang Ruby#文字列分割]]  
+ [[more|lang Ruby#文字列分割]]  
 ###Haskell  
 Stringタイプ([Char]タイプ)では有用な関数は無いのでData.TextモジュールでTextタイプに変換して分割する。  
 ```Haskell 
@@ -107,7 +107,7 @@ x = T.splitOn d s -- x = [""," k a","d Efg a"," b c xyz ",""," xyz ",""] : [Text
 y = map T.unpack x -- y = [""," k a","d Efg a"," b c xyz ",""," xyz ",""] : [String] ([[Char]])
 ```  
  [[top|howto 文字列分割#文字列分割]]
- [[haskell|lang Haskell#文字列分割]]  
+ [[more|lang Haskell#文字列分割]]  
 
 --------------------------------------------------
 ##正規表現で全分割   
@@ -118,9 +118,11 @@ s = "bc k abcd Efg abc b c xyz bcbc xyz bc"
 x = s.split(/[bc]/) # x = ["", "", " k a", "", "d Efg a", "", " ", " ", " xyz ", "", "", "", " xyz "]
 ```  
  [[top|howto 文字列分割#文字列分割]]
- [[ruby|lang Ruby#文字列分割]]  
+ [[more|lang Ruby#文字列分割]]  
 ###Haskell  
 _未調査_
+ [[top|howto 文字列分割#文字列分割]]
+ [[more|lang Haskell#文字列分割]]  
 
 --------------------------------------------------
 ##1文字に分割  
@@ -135,7 +137,7 @@ z = s.chars
 # x = y = z = [" ", "1", " ", "2", "\t", " ", "3", "4", "5", " ", " ", "6", "\n", "7", " ", "8", "\n"]
 ```  
  [[top|howto 文字列分割#文字列分割]]
- [[ruby|lang Ruby#文字列分割]]  
+ [[more|lang Ruby#文字列分割]]  
 ###Haskell  
 HaskellのStringはCharの配列なので分割の必要性を感じないが、あえて1文字の文字列に分割するなら。
 ```Haskell  
@@ -143,11 +145,12 @@ s = " 1 2\t 345  6\n7 8\n"
 x = [[c] | c <- s] -- x = [" ", "1", " ", "2", "\t", " ", "3", "4", "5", " ", " ", "6", "\n", "7", " ", "8", "\n"]
 ```
  [[top|howto 文字列分割#文字列分割]]
- [[haskell|lang Haskell#文字列分割]]  
+ [[more|lang Haskell#文字列分割]]  
 
 --------------------------------------------------
 ##分割数を指定して分割  
  [[Ruby|howto 文字列分割#ruby-6]]  
+ [[Haskell|howto 文字列分割#haskell-6]]  
 ###Ruby
 ```Ruby
 s = "-1-2-3-4-5-6-7--"
@@ -156,16 +159,47 @@ y = s.split('-',0)  # y = ["", "1", "2", "3", "4", "5", "6", "7"] 末尾の空�
 z = s.split('-',-1) # z = ["", "1", "2", "3", "4", "5", "6", "7", "", ""] 末尾の空文字あり
 ``` 
  [[top|howto 文字列分割#文字列分割]]
- [[ruby|lang Ruby#文字列分割]]  
+ [[more|lang Ruby#文字列分割]]  
+###Haskell  
+_未調査_
+ [[top|howto 文字列分割#文字列分割]]
+ [[more|lang Haskell#文字列分割]]  
 
 --------------------------------------------------
 ##n文字ずつに分割
+ [[Ruby|howto 文字列分割#ruby-7]]  
+ [[Haskell|howto 文字列分割#haskell-7]]  
+###Ruby  
+_未調査_
  [[top|howto 文字列分割#文字列分割]]
+ [[more|lang Ruby#文字列分割]]  
+###Haskell  
+_未調査_
+ [[top|howto 文字列分割#文字列分割]]
+ [[more|lang Haskell#文字列分割]]  
 
 --------------------------------------------------
 ##指定位置で2つに分割
+ [[Ruby|howto 文字列分割#ruby-8]]  
+ [[Haskell|howto 文字列分割#haskell-8]]  
+###Ruby  
+_未調査_
  [[top|howto 文字列分割#文字列分割]]
+ [[more|lang Ruby#文字列分割]]  
+###Haskell  
+_未調査_
+ [[top|howto 文字列分割#文字列分割]]
+ [[more|lang Haskell#文字列分割]]  
 
 --------------------------------------------------
 ##区切り文字を複数指定して全分割
+ [[Ruby|howto 文字列分割#ruby-9]]  
+ [[Haskell|howto 文字列分割#haskell-9]]  
+###Ruby  
+_未調査_
  [[top|howto 文字列分割#文字列分割]]
+ [[more|lang Ruby#文字列分割]]  
+###Haskell  
+_未調査_
+ [[top|howto 文字列分割#文字列分割]]
+ [[more|lang Haskell#文字列分割]]  
