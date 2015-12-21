@@ -39,18 +39,7 @@ x = T.split (==',') s -- x = ["","1","2","345","6","","7","8",""] : [Text]
 y = map T.unpack x -- y = ["","1","2","345","6","","7","8",""] : [String] ([[Char]])
 ```  
 どうしてもData.Textを使いたくない場合は自前で実装する必要がある（？） 例えばこんな感じ？   
-```Haskell  
-s = ",1,2,345,6,,7,8,"
-x = split (== ',') s -- x = ["","1","2","345","6","","7","8",""]
-split :: (a -> Bool) -> [a] -> [[a]]
-split f str = loop str where
-    loop [] = [[]]
-    loop t  = case s of
-                  []     -> [w]
-                  (_:s') -> w : loop s'
-              where
-                  (w, s) = break f t
-```  
+[split.hs](https://gist.github.com/neetsdkasu/f39a59a11ab5de6d0836)  
 + **指定文字列で全分割**  
 Stringタイプ([Char]タイプ)では有用な関数は無いのでData.TextモジュールでTextタイプに変換して分割する。
 ```Haskell 
@@ -62,30 +51,7 @@ x = T.splitOn d s -- x = [""," k a","d Efg a"," b c xyz ",""," xyz ",""] : [Text
 y = map T.unpack x -- y = [""," k a","d Efg a"," b c xyz ",""," xyz ",""] : [String] ([[Char]])
 ```
 どうしてもData.Textを使いたくない場合は自前で実装する必要がある（？） 例えばこんな感じ？(かなりダメな感じ)  
-```Haskell
-import Data.List(isPrefixOf)
-s = "bc k abcd Efg abc b c xyz bcbc xyz bc"
-d = "bc"
-x = splitOn d s -- x = [""," k a","d Efg a"," b c xyz ",""," xyz ",""] : [String]
-splitOn :: Eq a => [a] -> [a] -> [[a]]
-splitOn [] str = error "splitOn: empty input" -- ruby みたいに文字単位分割するなら [[c] | c <- str]
-splitOn d  str = loop str where
-    find _ [] = Nothing
-    find i s  | isPrefixOf d s = Just i
-              | otherwise      = find (i + 1) $ tail s
-    len    = length d
-    loop t = case find 0 t of
-                 Nothing -> [t]
-                 Just i  -> w : loop s' where
-                     (w, s) = splitAt i t
-                     s'     = drop len s
--- isPrefixOfまで自前で用意することは無いだろうとは思うが(そんなにimportが嫌なの！？)
-isPrefixOf' :: Eq a => [a] -> [a] -> Bool
-isPrefixOf' []     _      = True
-isPrefixOf' _      []     = False
-isPrefixOf' (x:xs) (y:ys) | x == y    = isPrefixOf' xs ys
-                          | otherwise = False
-```  
+[splitOn.hs](https://gist.github.com/neetsdkasu/06805437ac983c8b24d7)  
  [[top|lang Haskell#haskell]]
 
 --------------------------------------  
