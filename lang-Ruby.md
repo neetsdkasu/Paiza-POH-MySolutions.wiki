@@ -2,6 +2,24 @@ Ruby
 ====  
 - [[文字列分割|lang Ruby#文字列分割]]  
 
+--------------------------------------  
+##変換  
++ **文字列⇒整数**
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/String.html#I_TO_I>
+```Ruby
+s = "1234"
+x = s.to_i # x = 1234 基数を指定しないと10進数として変換される
+w = "FF"
+y = s.to_i(16) # y = 255  基数の指定
+```
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/String.html#I_TO_F>
++ **文字列⇒小数**
+```Ruby
+s = "123.45"
+x = s.to_f  # x = 123.45
+```
+
+[[top|lang Ruby#ruby]]  
 
 --------------------------------------  
 ##文字列分割  
