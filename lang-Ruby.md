@@ -7,7 +7,7 @@ Ruby
 ##変換  
 + **文字列⇒整数**  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/String.html#I_TO_I>  
-ref: <http://docs.ruby-lang.org/ja/2.2.0/class/String.html#I_OCT> 
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/String.html#I_OCT>   
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/String.html#I_HEX>   
 ```Ruby
 s = "1234"
