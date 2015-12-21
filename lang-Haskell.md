@@ -16,8 +16,8 @@ s = " 1 2 3\t4  5 6\n7 8 "
 x = words s -- x = ["1","2","3","4","5","6","7","8"] : [String]
 -- Data.TextのTextタイプの場合は
 import qualified Data.Text as T
-s = T.pack "\n 1 2 3\t4\n\n  5 6\n7 8 \n"
-x = T.words s -- x = [""," 1 2 3\t4","","  5 6","7 8 "] : [Text]
+s = T.pack " 1 2 3\t4  5 6\n7 8 "
+x = T.words s -- x = ["1","2","3","4","5","6","7","8"] : [Text]
 ```  
 + **改行で全分割**
 ```Haskell  
