@@ -37,7 +37,9 @@ s = T.pack ",1,2,345,6,,7,8," -- s : Text
 x = T.split (==',') s -- x = ["","1","2","345","6","","7","8",""] : [Text]
 -- 必要があれば unpack　を　map して Stringタイプ([Char]タイプ) に戻せばいい
 y = map T.unpack x -- y = ["","1","2","345","6","","7","8",""] : [String] ([[Char]])
--- どうしてもData.Textを使いたくない場合は自前で実装する必要がある（？） 例えばこんな感じ？
+```  
+どうしてもData.Textを使いたくない場合は自前で実装する必要がある（？） 例えばこんな感じ？   
+```Haskell  
 s = ",1,2,345,6,,7,8,"
 x = split (== ',') s -- x = ["","1","2","345","6","","7","8",""]
 split :: (a -> Bool) -> [a] -> [[a]]
@@ -58,7 +60,9 @@ d = T.pack "bc"
 x = T.splitOn d s -- x = [""," k a","d Efg a"," b c xyz ",""," xyz ",""] : [Text]
 -- 必要があれば unpack　を　map して Stringタイプ([Char]タイプ) に戻せばいい
 y = map T.unpack x -- y = [""," k a","d Efg a"," b c xyz ",""," xyz ",""] : [String] ([[Char]])
--- どうしてもData.Textを使いたくない場合は自前で実装する必要がある（？） 例えばこんな感じ？(かなり汚い)
+```
+どうしてもData.Textを使いたくない場合は自前で実装する必要がある（？） 例えばこんな感じ？(かなり汚い)  
+```Haskell
 import Data.List(isPrefixOf)
 s = "bc k abcd Efg abc b c xyz bcbc xyz bc"
 d = "bc"
