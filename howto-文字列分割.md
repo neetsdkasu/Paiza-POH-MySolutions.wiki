@@ -15,7 +15,7 @@
 --------------------------------------------------
 ##空白文字で全分割
  [[Ruby|howto 文字列分割#ruby]]
- [[Haskell|howto 文字列分割#haskell]]  
+/ [[Haskell|howto 文字列分割#haskell]]  
 ###Ruby
 スペース、改行、タブ、および連続した空白文字の全部が区切り文字(文字列)になる。戻り値は先頭と末尾の空文字が取り除かれる。
 ```Ruby
@@ -44,7 +44,7 @@ x = T.words s -- x = ["1","2","3","4","5","6","7","8"] : [Text]
 --------------------------------------------------
 ##改行で全分割  
  [[Ruby|howto 文字列分割#ruby-1]]
- [[Haskell|howto 文字列分割#haskell-1]]  
+/ [[Haskell|howto 文字列分割#haskell-1]]  
 ###Ruby  
 [[指定1文字で全分割|howto 文字列分割#指定1文字で全分割]]で`"\n"`や`$/`を指定して分割する。  
  [[top|howto 文字列分割#文字列分割]]
@@ -65,7 +65,7 @@ x = T.lines s -- x = [""," 1 2 3\t4","","  5 6","7 8 "] : [Text]
 --------------------------------------------------
 ##指定1文字で全分割  
  [[Ruby|howto 文字列分割#ruby-2]]
- [[Haskell|howto 文字列分割#haskell-2]]
+/ [[Haskell|howto 文字列分割#haskell-2]]
 ###Ruby   
 ```Ruby  
 s = "1 2 3 4\n5 6 7   8 9 \t10 11 12"
@@ -88,7 +88,7 @@ y = map T.unpack x -- y = ["","1","2","345","6","","7","8",""] : [String] ([[Cha
 --------------------------------------------------
 ##指定文字列で全分割  
  [[Ruby|howto 文字列分割#ruby-3]]
- [[Haskell|howto 文字列分割#haskell-3]]
+/ [[Haskell|howto 文字列分割#haskell-3]]
 ###Ruby
 ```Ruby  
 s = "bc k abcd Efg abc b c xyz bcbc xyz bc"
@@ -111,7 +111,8 @@ y = map T.unpack x -- y = [""," k a","d Efg a"," b c xyz ",""," xyz ",""] : [Str
 
 --------------------------------------------------
 ##正規表現で全分割   
- [[Ruby|howto 文字列分割#ruby-4]]  
+ [[Ruby|howto 文字列分割#ruby-4]]
+/ [[Haskell|howto 文字列分割#haskell-4]]
 ###Ruby  
 ```Ruby  
 s = "bc k abcd Efg abc b c xyz bcbc xyz bc"
@@ -127,7 +128,7 @@ _未調査_
 --------------------------------------------------
 ##1文字に分割  
  [[Ruby|howto 文字列分割#ruby-5]]
- [[Haskell|howto 文字列分割#haskell-5]]  
+/ [[Haskell|howto 文字列分割#haskell-5]]  
 ###Ruby  
 ```Ruby  
 s = " 1 2\t 345  6\n7 8\n"
@@ -149,8 +150,8 @@ x = [[c] | c <- s] -- x = [" ", "1", " ", "2", "\t", " ", "3", "4", "5", " ", " 
 
 --------------------------------------------------
 ##分割数を指定して分割  
- [[Ruby|howto 文字列分割#ruby-6]]  
- [[Haskell|howto 文字列分割#haskell-6]]  
+ [[Ruby|howto 文字列分割#ruby-6]]
+/ [[Haskell|howto 文字列分割#haskell-6]]  
 ###Ruby
 ```Ruby
 s = "-1-2-3-4-5-6-7--"
@@ -167,8 +168,8 @@ _未調査_
 
 --------------------------------------------------
 ##n文字ずつに分割
- [[Ruby|howto 文字列分割#ruby-7]]  
- [[Haskell|howto 文字列分割#haskell-7]]  
+ [[Ruby|howto 文字列分割#ruby-7]]
+/ [[Haskell|howto 文字列分割#haskell-7]]  
 ###Ruby  
 _未調査_  
  [[top|howto 文字列分割#文字列分割]]
@@ -180,8 +181,8 @@ _未調査_
 
 --------------------------------------------------
 ##指定位置で2つに分割
- [[Ruby|howto 文字列分割#ruby-8]]  
- [[Haskell|howto 文字列分割#haskell-8]]  
+ [[Ruby|howto 文字列分割#ruby-8]]
+/ [[Haskell|howto 文字列分割#haskell-8]]  
 ###Ruby  
 _未調査_  
  [[top|howto 文字列分割#文字列分割]]
@@ -193,8 +194,8 @@ _未調査_
 
 --------------------------------------------------
 ##区切り文字を複数指定して全分割
- [[Ruby|howto 文字列分割#ruby-9]]  
- [[Haskell|howto 文字列分割#haskell-9]]  
+ [[Ruby|howto 文字列分割#ruby-9]]
+/ [[Haskell|howto 文字列分割#haskell-9]]  
 ###Ruby  
 _未調査_  
  [[top|howto 文字列分割#文字列分割]]
@@ -206,8 +207,8 @@ _未調査_
 
 --------------------------------------------------
 ##最初に指定条件を満たした文字位置で2つに分割
- [[Ruby|howto 文字列分割#ruby-10]]  
- [[Haskell|howto 文字列分割#haskell-10]]  
+ [[Ruby|howto 文字列分割#ruby-10]]
+/ [[Haskell|howto 文字列分割#haskell-10]]  
 ###Ruby  
 _未調査_  
  [[top|howto 文字列分割#文字列分割]]
