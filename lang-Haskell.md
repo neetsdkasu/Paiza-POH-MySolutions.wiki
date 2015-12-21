@@ -79,7 +79,7 @@ splitOn d  str = loop str where
                  Just i  -> w : loop s' where
                      (w, s) = splitAt i t
                      s'     = drop len s
--- isPrefixOfまで自前で用意することは無いだろうとは思うが(importが嫌なの！？)
+-- isPrefixOfまで自前で用意することは無いだろうとは思うが(そんなにimportが嫌なの！？)
 isPrefixOf' :: Eq a => [a] -> [a] -> Bool
 isPrefixOf' []     _      = True
 isPrefixOf' _      []     = False
