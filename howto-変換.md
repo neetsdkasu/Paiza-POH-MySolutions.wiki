@@ -123,7 +123,10 @@ _未調査_
 ###Ruby  
 ```Ruby  
 c = "A"
-x = c.ord # x = 65
+x = c.ord    # x = 65
+s = "ABCXYZ"
+y = s.ord    # y = 65
+z = s[2].ord # z = 67
 ```  
  [[top|howto 変換#変換]]
  [[more|lang Ruby#変換]]
