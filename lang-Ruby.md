@@ -21,6 +21,8 @@ x = s.to_f  # x = 123.45
 ```
 + **整数⇒文字列**  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Integer.html#I_TO_S>
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Bignum.html#I_INSPECT>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Fixnum.html#I_INSPECT>  
 ```Ruby
 x = 1234
 s = x.to_s # s = "1234" 基数を指定しないと10進数として変換される
@@ -33,7 +35,20 @@ ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Float.html#I_INSPECT?
 x = 123.45
 s = x.to_s # s = "123.45"
 ```  
-
++ **整数⇒小数**  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Bignum.html#I_TO_F>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Fixnum.html#I_TO_F>  
+```Ruby
+x = 1234
+y = x.to_f # y = 1234
+```  
++ **小数⇒整数**
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Float.html#I_TO_I>  
+小数点以下を切り捨てて整数に変換する。  
+```Ruby  
+x = 123.56
+y = x.to_i # y = 123
+```  
 [[top|lang Ruby#ruby]]  
 
 --------------------------------------  
