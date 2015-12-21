@@ -61,12 +61,12 @@ x = T.splitOn d s -- x = [""," k a","d Efg a"," b c xyz ",""," xyz ",""] : [Text
 -- 必要があれば unpack　を　map して Stringタイプ([Char]タイプ) に戻せばいい
 y = map T.unpack x -- y = [""," k a","d Efg a"," b c xyz ",""," xyz ",""] : [String] ([[Char]])
 ```
-どうしてもData.Textを使いたくない場合は自前で実装する必要がある（？） 例えばこんな感じ？(かなり汚い)  
+どうしてもData.Textを使いたくない場合は自前で実装する必要がある（？） 例えばこんな感じ？(かなりダメな感じ)  
 ```Haskell
 import Data.List(isPrefixOf)
 s = "bc k abcd Efg abc b c xyz bcbc xyz bc"
 d = "bc"
-x = splitOn d s -- x = [""," k a","d Efg a"," b c xyz ",""," xyz ",""] : [Text]
+x = splitOn d s -- x = [""," k a","d Efg a"," b c xyz ",""," xyz ",""] : [String]
 splitOn :: Eq a => [a] -> [a] -> [[a]]
 splitOn [] str = [[c] | c <- str]
 splitOn d  str = loop str where
