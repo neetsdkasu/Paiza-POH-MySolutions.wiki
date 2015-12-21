@@ -68,7 +68,7 @@ s = "bc k abcd Efg abc b c xyz bcbc xyz bc"
 d = "bc"
 x = splitOn d s -- x = [""," k a","d Efg a"," b c xyz ",""," xyz ",""] : [String]
 splitOn :: Eq a => [a] -> [a] -> [[a]]
-splitOn [] str = [[c] | c <- str]
+splitOn [] str = error "splitOn: empty input" -- ruby みたいに文字単位分割するなら [[c] | c <- str]
 splitOn d  str = loop str where
     find _ [] = Nothing
     find i s  | isPrefixOf d s = Just i
