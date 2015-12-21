@@ -120,7 +120,7 @@ x = s.split(/[bc]/) # x = ["", "", " k a", "", "d Efg a", "", " ", " ", " xyz ",
  [[top|howto 文字列分割#文字列分割]]
  [[more|lang Ruby#文字列分割]]  
 ###Haskell  
-_未調査_
+_未調査_  
  [[top|howto 文字列分割#文字列分割]]
  [[more|lang Haskell#文字列分割]]  
 
@@ -161,7 +161,7 @@ z = s.split('-',-1) # z = ["", "1", "2", "3", "4", "5", "6", "7", "", ""] 末尾
  [[top|howto 文字列分割#文字列分割]]
  [[more|lang Ruby#文字列分割]]  
 ###Haskell  
-_未調査_
+_未調査_  
  [[top|howto 文字列分割#文字列分割]]
  [[more|lang Haskell#文字列分割]]  
 
@@ -170,11 +170,11 @@ _未調査_
  [[Ruby|howto 文字列分割#ruby-7]]  
  [[Haskell|howto 文字列分割#haskell-7]]  
 ###Ruby  
-_未調査_
+_未調査_  
  [[top|howto 文字列分割#文字列分割]]
  [[more|lang Ruby#文字列分割]]  
 ###Haskell  
-_未調査_
+_未調査_  
  [[top|howto 文字列分割#文字列分割]]
  [[more|lang Haskell#文字列分割]]  
 
@@ -183,11 +183,11 @@ _未調査_
  [[Ruby|howto 文字列分割#ruby-8]]  
  [[Haskell|howto 文字列分割#haskell-8]]  
 ###Ruby  
-_未調査_
+_未調査_  
  [[top|howto 文字列分割#文字列分割]]
  [[more|lang Ruby#文字列分割]]  
 ###Haskell  
-_未調査_
+_未調査_  
  [[top|howto 文字列分割#文字列分割]]
  [[more|lang Haskell#文字列分割]]  
 
@@ -196,10 +196,24 @@ _未調査_
  [[Ruby|howto 文字列分割#ruby-9]]  
  [[Haskell|howto 文字列分割#haskell-9]]  
 ###Ruby  
-_未調査_
+_未調査_  
  [[top|howto 文字列分割#文字列分割]]
  [[more|lang Ruby#文字列分割]]  
 ###Haskell  
-_未調査_
+_未調査_  
  [[top|howto 文字列分割#文字列分割]]
  [[more|lang Haskell#文字列分割]]  
+
+--------------------------------------------------
+##最初に指定条件を満たした文字位置で2つに分割
+ [[Ruby|howto 文字列分割#ruby-10]]  
+ [[Haskell|howto 文字列分割#haskell-10]]  
+###Ruby  
+_未調査_  
+ [[top|howto 文字列分割#文字列分割]]
+ [[more|lang Ruby#文字列分割]]  
+###Haskell  
+_未調査_  
+ [[top|howto 文字列分割#文字列分割]]
+ [[more|lang Haskell#文字列分割]]  
+
