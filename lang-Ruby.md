@@ -39,8 +39,6 @@ s = x.to_s # s = "123.45"
 --------------------------------------  
 ##文字列分割  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/String.html#I_SPLIT>  
-ref: <http://docs.ruby-lang.org/ja/2.0.0/class/String.html#I_SPLIT>  
-ref: <http://docs.ruby-lang.org/ja/1.9.3/class/String.html#I_SPLIT>   
 + **空白文字で全分割**  
 スペース、改行、タブ、および連続した空白文字の全部が区切り文字(文字列)になる。戻り値は先頭と末尾の空文字が取り除かれる。
 ```Ruby  
