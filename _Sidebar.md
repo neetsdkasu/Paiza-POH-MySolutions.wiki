@@ -1,5 +1,6 @@
 * [[Home]]
 * HowTo
+    + [[変換|howto 変換]]
     + [[文字列分割|howto 文字列分割]]
 * Language
     + [[Haskell|lang Haskell]]
