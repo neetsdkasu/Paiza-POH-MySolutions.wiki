@@ -119,10 +119,12 @@ x = s.split(/[bc]/) # x = ["", "", " k a", "", "d Efg a", "", " ", " ", " xyz ",
 ```  
  [[top|howto 文字列分割#文字列分割]]
  [[ruby|lang Ruby#文字列分割]]  
+###Haskell  
+_未調査_
 
 --------------------------------------------------
 ##1文字に分割  
- [[Ruby|howto 文字列分割#ruby-5]]  
+ [[Ruby|howto 文字列分割#ruby-5]]
  [[Haskell|howto 文字列分割#haskell-5]]  
 ###Ruby  
 ```Ruby  
