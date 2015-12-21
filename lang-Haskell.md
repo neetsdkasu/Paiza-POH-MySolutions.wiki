@@ -39,7 +39,7 @@ x = T.split (==',') s -- x = ["","1","2","345","6","","7","8",""] : [Text]
 y = map T.unpack x -- y = ["","1","2","345","6","","7","8",""] : [String] ([[Char]])
 ```  
 どうしてもData.Textを使いたくない場合は自前で実装する必要がある（？） 例えばこんな感じ？   
-split.hs: <https://gist.github.com/neetsdkasu/f39a59a11ab5de6d0836>  
+__split.hs__: <https://gist.github.com/neetsdkasu/f39a59a11ab5de6d0836>  
 + **指定文字列で全分割**  
 Stringタイプ([Char]タイプ)では有用な関数は無いのでData.TextモジュールでTextタイプに変換して分割する。
 ```Haskell 
@@ -51,7 +51,8 @@ x = T.splitOn d s -- x = [""," k a","d Efg a"," b c xyz ",""," xyz ",""] : [Text
 y = map T.unpack x -- y = [""," k a","d Efg a"," b c xyz ",""," xyz ",""] : [String] ([[Char]])
 ```
 どうしてもData.Textを使いたくない場合は自前で実装する必要がある（？） 例えばこんな感じ？(かなりダメな感じ)  
-splitOn.hs: <https://gist.github.com/neetsdkasu/06805437ac983c8b24d7>  
+__splitOn.hs__: <https://gist.github.com/neetsdkasu/06805437ac983c8b24d7>  
+
  [[top|lang Haskell#haskell]]
 
 --------------------------------------  
