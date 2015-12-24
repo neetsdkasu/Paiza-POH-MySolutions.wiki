@@ -109,9 +109,9 @@ ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_READLINE>
 # 5
 # a b c d e
 # とすると
-s = STDIN.read  # s = "5\na b c d e\n"
+s = STDIN.read   # s = "5\na b c d e\n"
 # getsやreadlineでも引数にnilや""や()を指定すると可能
-s = STDIN.gets(nil)
+s = STDIN.gets(nil)       # どれも STDIN.read と同等の処理になる
 s = STDIN.gets("")
 s = STDIN.gets(())
 s = STDIN.readline(nil)
