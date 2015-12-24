@@ -22,7 +22,7 @@ x = s.chomp # x = "1234 ABC"
 x = STDIN.gets.chomp # x = "1234 ABC"
 ```
  [[top|howto 標準入力#標準入力]]
- [[more|lang Ruby#標準入力]]
+ [[more|lang Ruby#1行読み込む]]
 
 -------------------------------------------
 ##残りの全ての入力を改行区切りで文字列配列に読み込む
@@ -42,7 +42,7 @@ x = s.map(&:chomp) # x = ["5", "a b c d e"]
 x = STDIN.readlines.map(&:chomp) # x = ["5", "a b c d e"]
 ```
  [[top|howto 標準入力#標準入力]]
- [[more|lang Ruby#標準入力]]
+ [[more|lang Ruby#残りの全ての入力を改行区切りで文字列配列に読み込む]]
 
 -------------------------------------------
 ##残りの全ての入力を1つの文字列に読み込む
@@ -58,7 +58,7 @@ x = STDIN.readlines.map(&:chomp) # x = ["5", "a b c d e"]
 s = STDIN.read   # s = "5\na b c d e\n"
 ```
  [[top|howto 標準入力#標準入力]]
- [[more|lang Ruby#標準入力]]
+ [[more|lang Ruby#残りの全ての入力を1つの文字列に読み込む]]
 
 -------------------------------------------
 ##1文字読み込む
@@ -77,5 +77,5 @@ s4 = STDIN.getc # s4 = "1"
 # となる
 ```
  [[top|howto 標準入力#標準入力]]
- [[more|lang Ruby#標準入力]]
+ [[more|lang Ruby#1文字読み込む]]
 
