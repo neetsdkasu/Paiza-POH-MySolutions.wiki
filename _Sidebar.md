@@ -1,5 +1,6 @@
 * [[Home]]
 * HowTo
+    + [[標準入力|howto 標準入力]]
     + [[変換|howto 変換]]
     + [[文字列分割|howto 文字列分割]]
 * Language
