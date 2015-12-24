@@ -105,6 +105,14 @@ b4 = STDIN.getbyte # b4 = 49
 ##指定バイト数分を文字列として読み込む
  [[Ruby|howto 標準入力#ruby-5]]
 ###Ruby
+やり方が色々ある。1例を挙げる。他のやり方はmore参照。   
+```Ruby
+# 入力が
+# ab
+# 123
+# とすると
+s = STDIN.read(5)  # s = "ab\n12"
+```
  [[top|howto 標準入力#標準入力]]
  [[more|lang Ruby#指定バイト数分を文字列として読み込む]]
 
