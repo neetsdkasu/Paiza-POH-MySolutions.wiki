@@ -22,7 +22,8 @@ ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Enumerable.html>
 これらのオブジェクトを直接使う方法以外で`Kernel`モジュールに定義されているメソッドでも標準入力を取得できる。
 > `STDIN`は`IO`クラスのインスタンスなので`IO`クラスのメソッドを使って入力を処理する。  
 > `$<`は`ARGF`の別名でありどちらも`ARGF.class`クラスのメソッドを使って処理する。  
-> `IO`クラスも`ARGF.class`クラスも`Enumerable`を継承しているので`Enumerable`のメソッドも使える。(1行ごとの処理として扱える)
+> `IO`クラスも`ARGF.class`クラスも`Enumerable`を継承しているので`Enumerable`のメソッドも使える。   
+> (`Enumerable`として使う場合は1行ごとの処理になる)  
 > `$stdin`は特殊なので後述。  
 > `STDIN`は常にスクリプトの標準入力を表す。  
 > `STDIN`は`Kernel`モジュールでインクルードされているので`Object::STDIN`じゃなく直接`STDIN`で呼び出せる。  
