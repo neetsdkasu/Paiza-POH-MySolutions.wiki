@@ -28,7 +28,7 @@ ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html>
 > `$stdin`はどんな値にでも書き換え可能なグローバルな変数であり、初期値がSTDINである変数である。  
 > `Kernel`モジュールに定義されているメソッドはこの`$stdin`を参照して処理を行うので`$stdin`が書き換えられていないかの注意がいる。   
 
-次の例はどれもSTDINが設定されているなら同等の処理になる。  
+次の例はどれも`STDIN`が設定されているなら同等の処理になる。  
 ```Ruby
 s = Object::STDIN.gets   # ObjectクラスのSTDINを使っている、IOクラスのgetsメソッド
 s = STDIN.gets           # KernelモジュールからObject::STDINを参照している
