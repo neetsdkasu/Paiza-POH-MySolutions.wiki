@@ -19,7 +19,7 @@ ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Enumerable.html>
 `ARGF.class`クラスのインスタンスとして`Object`クラスで定義されている `ARGF`、  
 `Kernel`モジュールの `$stdin`と`$<`  
 の４種類のオブジェクトで扱うことができる。  
-これらのオブジェクトを直接使う方法以外で`Kernel`モジュールに定義されているメソッドでも標準入力を取得できる。
+これらのオブジェクトを直接使う方法以外で`Kernel`モジュールに定義されているメソッドでも主要な形式でのみ標準入力を取得できる。  
 > `STDIN`は`IO`クラスのインスタンスなので`IO`クラスのメソッドを使って入力を処理する。  
 > `$<`は`ARGF`の別名でありどちらも`ARGF.class`クラスのメソッドを使って処理する。  
 > `IO`クラスも`ARGF.class`クラスも`Enumerable`を継承しているので`Enumerable`のメソッドも使える。   
@@ -62,6 +62,8 @@ s = STDIN.gets # s = "1234 ABC\n"
 x = s.chomp # x = "1234 ABC"
 # 一連の処理をひとまとめにしても書ける
 x = STDIN.gets.chomp # x = "1234 ABC"
+# readlineを使う
+s = STDIN.readline   # s = "1234 ABC\n"
 # STDIN以外
 s = ARGF.gets    # ARGV.empty? == true のとき (ARGV はコマンドライン引数を格納してる配列)
 s = $<.gets      # $< はARGFの別名
@@ -90,23 +92,52 @@ s = readlines          # Kernelモジュールのreadlinesメソッド、ARGF.re
 s = $stdin.readlines   # $stdin == STDIN のとき
 ```
 ###残りの全ての入力を1つの文字列に読み込む
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_READ>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_READ>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_GETS>   
+ref: <http://docs.ruby-lang.org/ja/2.2.0/method/IO/i/readline.html>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Kernel.html#M_GETS>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Kernel.html#M_READLINE>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_GETS>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_READLINE>  
 現在までの読み込んだ位置からEOFまでの入力データを一度に読み込み１つの文字列にする。  
+`read`と`gets`と`readline`がある。`gets`と`readline`それらの引数に`nil`を指定することで読み込める。    
+`gets`と`readline`の違いは全ての入力の終わり`EOF`に到達したとき`gets`は`nil`を返し、`readline`はエラーを投げる。  
+なお、`Kernel`モジュールには`read`は定義されてないので`STDIN`等のオブジェクトを使うか、`gets`等を使う必要がある。  
+```Ruby
+# 入力が
+# 5
+# a b c d e
+# とすると
+s = STDIN.read  # s = "5\na b c d e\n"
+# getsやreadlineでも引数にnilや""や()を指定すると可能
+s = STDIN.gets(nil)
+s = STDIN.gets("")
+s = STDIN.gets(())
+s = STDIN.readline(nil)
+# STDIN以外
+s = ARGF.read      # ARGV.empty? == true のとき (ARGV はコマンドライン引数を格納してる配列)
+s = $<.read        # $< はARGFの別名
+s = $stdin.read    # $stdin == STDIN のとき
+s = gets(nil)      # Kernelモジュールにはreadは定義されてないのがgets等で取得ができる
+```
+###1文字読み込む
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_GETC>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_READCHAR>  
+`getc`と`readchar`がある。  
+2つの違いは全ての入力の終わり`EOF`のときに`getc`は`nil`を返し、`readchar`はエラーを投げる。  
+なお、`Kernel`モジュールに`getc`も`readchar`も定義されてないので注意する。  
 ```Ruby
 # 入力が
 # 5
 # a b c d e
 # とすると
 s = STDIN.gets(nil) # s = "5\na b c d e\n"
-# nilを指定する以外にも 空文字列"" や () でも可能
-s = STDIN.gets("")
-s = STDIN.gets(())
 # STDIN以外
-s = ARGF.gets(nil)     # ARGV.empty? == true のとき (ARGV はコマンドライン引数を格納してる配列)
-s = $<.gets(nil)       # $< はARGFの別名
-s = gets(nil)          # Kernelモジュールのメソッド、ARGF.gets(nil)と同等の処理
-s = $stdin.gets(nil)   # $stdin == STDIN のとき
+s = ARGF.getc    # ARGV.empty? == true のとき (ARGV はコマンドライン引数を格納してる配列) 
+s = $<.getc      # $< はARGFの別名
+s = $stdin.getc  # $stdin == STDIN のとき
 ```
-
 [[top|lang Ruby#Ruby]]
 
 --------------------------------------  
