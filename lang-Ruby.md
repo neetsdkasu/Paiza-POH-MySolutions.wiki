@@ -25,20 +25,27 @@ ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html>
 > `STDIN`は`Kernel`モジュール内でインクルードされているので`Object::STDIN`じゃなく直接`STDIN`で呼び出せる。  
 > `ARGF`はスクリプトへのコマンドライン引数が何も無かったときに標準入力として扱うことが出来る。  
 > コマンドライン引数があるとき、`ARGF`の中身が空でないときは`ARGF`は標準入力でない。  
+> `Kernel`モジュールに定義されているメソッドはこの`ARGF`を参照して処理を行うので注意がいる。   
 > `$stdin`はどんな値にでも書き換え可能なグローバルな変数であり、初期値が`STDIN`である変数である。  
-> `Kernel`モジュールに定義されているメソッドはこの`$stdin`を参照して処理を行うので`$stdin`が書き換えられていないかの注意がいる。   
 
-次の例はどれも`STDIN`が設定されているなら同等の処理になる。  
+例えばgetsを使う場合、どれも`STDIN`が設定されているならこれらは同等の処理になる。  
 ```Ruby
 s = Object::STDIN.gets   # ObjectクラスのSTDINを使っている、IOクラスのgetsメソッド
 s = STDIN.gets           # KernelモジュールからObject::STDINを参照している
-s = $stdin.gets          # Kernelモジュールの$stdinを使っている
-s = gets                 # Kernelモジュールのgetsメソッド、Kernelモジュールの$stdin.gets と同じ
 s = ARGF.gets            # ARGF.classのインスタンスARGFを使っている、ARGF.classのgetsメソッド
-s = $<.gets              # $< はARGFの別名である
+s = $<.gets              # $< はARGFの別名である、ARGF.gets と同じ
+s = gets                 # Kernelモジュールのgetsメソッド、KernelモジュールのARGF.gets と同じ
+s = $stdin.gets          # Kernelモジュールの$stdinを使っている
 ```
 + **1行読み込む**  
-ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_GETS>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_GETS>   
+ref: <http://docs.ruby-lang.org/ja/2.2.0/method/IO/i/readline.html>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Kernel.html#M_GETS>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Kernel.html#M_READLINE>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_GETS>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_READLINE>  
+`gets`と`readline`がある。  
+この2つの違いは全ての入力の終わり`EOF`に到達したとき`gets`は`nil`を返し、`readline`はエラーを投げる。  
 ```Ruby
 # 入力が
 # 1234 ABC
@@ -50,10 +57,20 @@ x = s.chomp # x = "1234 ABC"
 # 一連の処理をひとまとめにしても書ける
 x = STDIN.gets.chomp # x = "1234 ABC"
 ```
-1行読み込みの他の例  
-```Ruby
-s = STDIN.
-```
++ **残りの全ての入力を改行区切りで文字列配列に読み込む**  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_READLINES>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Kernel.html#M_READLINES>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_READLINES>
+現在までの読み込んだ位置からEOFまでの入力データを一度に読み込み、改行区切りで配列にする。  
+# 入力が
+# 5
+# a b c d e
+# とすると
+s = STDIN.readlines # s = ["5\n", "a b c d e\n"]
+# 行末の改行文字を取り除きたいならmapで読み込んだ配列の各要素にchompした結果の配列を生成すればよい
+x = s.map(&:chomp) # x = ["5", "a b c d e"]
+# 一連の処理をひとまとめにしても書ける
+x = STDIN.readlines.map(&:chomp) # x = ["5", "a b c d e"]
 
 [[top|lang Ruby#Ruby]]
 
