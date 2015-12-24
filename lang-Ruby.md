@@ -99,7 +99,7 @@ s = STDIN.gets(nil) # s = "5\na b c d e\n"
 s = STDIN.gets("")
 s = STDIN.gets(())
 # STDIN以外
-s = ARGF.gets(nil)     # ARGV.empty? == true のとき
+s = ARGF.gets(nil)     # ARGV.empty? == true のとき (ARGV はコマンドライン引数を格納してる配列)
 s = $<.gets(nil)       # $< はARGFの別名
 s = gets(nil)          # Kernelモジュールのメソッド、ARGF.gets(nil)と同等の処理
 s = $stdin.gets(nil)   # $stdin == STDIN のとき
