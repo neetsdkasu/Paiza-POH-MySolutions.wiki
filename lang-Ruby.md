@@ -13,11 +13,29 @@ ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html>
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF.html>   
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html>
 標準入力は  
-`Object`クラスで定義されている`STDIN`、`Kernel`モジュールの`$stdin`と`$<`、`ARGF.class`のインスタンスの`ARGF`の４種類のオブジェクトで扱うことができる。  　　
-どれも`IO`クラスのインスタンスなので`IO`クラスのメソッドを使って入力を処理する。  
-これらのオブジェクトを直接使う方法以外でも`Kernel`モジュールに定義されているメソッドでも標準入力を取得できる。  
-
-
+`Object`クラスで定義されている `STDIN`、  
+`Kernel`モジュールの `$stdin`と`$<`、  
+`ARGF.class`のインスタンスの `ARGF`  
+の４種類のオブジェクトで扱うことができる。  　　
+`STDIN`は`IO`クラスのインスタンスなので`IO`クラスのメソッドを使って入力を処理する。  
+`$<`は`ARGF`の別名であり`ARGF.class`のメソッドを使って処理する。  
+`$stdin`は特殊なので後述。  
+これらのオブジェクトを直接使う方法以外でも`Kernel`モジュールに定義されているメソッドでも標準入力を取得できる。
+`STDIN`は常にスクリプトの標準入力を表す。  
+`STDIN`は`Kernel`モジュール内でインクルードされているので`Object::STDIN`じゃなく直接`STDIN`で呼び出せる。  
+`ARGF`はスクリプトへのコマンドライン引数が何も無かったときに標準入力として扱うことが出来る。  
+コマンドライン引数があるとき、ARGFの中身が変更されたときは`ARGF`は標準入力でない。  
+`$stdin`はどんな値にでも書き換え可能なグローバルな変数であり、初期値がSTDINである変数である。  
+`Kernel`モジュールに定義されているメソッドはこの`$stdin`を参照して処理を行うので`$stdin`が書き換えられていないかの注意がいる。  
+次の例はどれもSTDINが設定されているなら同等の処理になる。  
+```Ruby
+s = Object::STDIN.gets   # ObjectクラスのSTDINを使っている、IOクラスのgetsメソッド
+s = STDIN.gets           # KernelモジュールからObject::STDINを参照している
+s = $stdin.gets          # Kernelモジュールの$stdinを使っている
+s = gets                 # Kernelモジュールのgetsメソッド、Kernelモジュールの$stdin.gets と同じ
+s = ARGF.gets            # ARGF.classのインスタンスARGFを使っている、ARGF.classのgetsメソッド
+s = $<.gets              # $< はARGFの別名である
+```
 + **1行読み込む**  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_GETS>  
 ```Ruby
