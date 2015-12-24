@@ -55,7 +55,7 @@ x = STDIN.readlines.map(&:chomp) # x = ["5", "a b c d e"]
 # 5
 # a b c d e
 # とすると
-s = STDIN.gets(nil) # s = "5\na b c d e\n"
+s = STDIN.read   # s = "5\na b c d e\n"
 ```
  [[top|howto 標準入力#標準入力]]
  [[more|lang Ruby#標準入力]]
