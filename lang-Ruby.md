@@ -129,10 +129,19 @@ ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_READCHAR>
 なお、`Kernel`モジュールに`getc`も`readchar`も定義されてないので注意する。  
 ```Ruby
 # 入力が
-# 5
-# a b c d e
-# とすると
-s = STDIN.gets(nil) # s = "5\na b c d e\n"
+# ab
+# 123
+# として4回読み込むと
+s1 = STDIN.getc # s1 = "a"
+s2 = STDIN.getc # s2 = "b"
+s3 = STDIN.getc # s3 = "\n"
+s4 = STDIN.getc # s4 = "1"
+# となる
+# readchar を使うなら
+s1 = STDIN.readchar # s1 = "a"
+s2 = STDIN.readchar # s2 = "b"
+s3 = STDIN.readchar # s3 = "\n"
+s4 = STDIN.readchar # s4 = "1"
 # STDIN以外
 s = ARGF.getc    # ARGV.empty? == true のとき (ARGV はコマンドライン引数を格納してる配列) 
 s = $<.getc      # $< はARGFの別名
