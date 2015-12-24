@@ -7,16 +7,16 @@ Ruby
 --------------------------------------  
 ##標準入力
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Object.html#C_-S-T-D-I-N>  
-ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Kernel.html#V_STDIN>  
-ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Kernel.html#V_--3C>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Object.html#C_-A-R-G-F>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF.html>   
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Kernel.html#V_--3C>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Kernel.html#V_STDIN>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html>  
 標準入力は  
 `Object`クラスで定義されている `STDIN`、  
-`Kernel`モジュールの `$stdin`と`$<`、  
-`ARGF.class`のインスタンスとして`Object`クラスで定義されている `ARGF`  
+`ARGF.class`のインスタンスとして`Object`クラスで定義されている `ARGF`、  
+`Kernel`モジュールの `$stdin`と`$<`  
 の４種類のオブジェクトで扱うことができる。  
 これらのオブジェクトを直接使う方法以外で`Kernel`モジュールに定義されているメソッドでも標準入力を取得できる。
 > `STDIN`は`IO`クラスのインスタンスなので`IO`クラスのメソッドを使って入力を処理する。  
