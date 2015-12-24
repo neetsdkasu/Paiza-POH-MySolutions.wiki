@@ -9,22 +9,24 @@ Ruby
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Object.html#C_-S-T-D-I-N>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Kernel.html#V_STDIN>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Kernel.html#V_--3C>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Object.html#C_-A-R-G-F>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF.html>   
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html>  
 標準入力は  
 `Object`クラスで定義されている `STDIN`、  
 `Kernel`モジュールの `$stdin`と`$<`、  
-`ARGF.class`のインスタンスの `ARGF`  
+`ARGF.class`のインスタンスとして`Object`クラスで定義されている `ARGF`  
 の４種類のオブジェクトで扱うことができる。  
 これらのオブジェクトを直接使う方法以外で`Kernel`モジュールに定義されているメソッドでも標準入力を取得できる。
 > `STDIN`は`IO`クラスのインスタンスなので`IO`クラスのメソッドを使って入力を処理する。  
 > `$<`は`ARGF`の別名であり`ARGF.class`のメソッドを使って処理する。  
 > `$stdin`は特殊なので後述。  
 > `STDIN`は常にスクリプトの標準入力を表す。  
-> `STDIN`は`Kernel`モジュール内でインクルードされているので`Object::STDIN`じゃなく直接`STDIN`で呼び出せる。  
+> `STDIN`は`Kernel`モジュールでインクルードされているので`Object::STDIN`じゃなく直接`STDIN`で呼び出せる。  
+> `ARGF`も`Kernel`モジュールでインクルードされているので`Object::ARGF`じゃなく直接`ARGF`で呼び出せる。  
 > `ARGF`はスクリプトへのコマンドライン引数が何も無かったときに標準入力として扱うことが出来る。  
-> コマンドライン引数があるとき、`ARGF`の中身が空でないときは`ARGF`は標準入力でない。  
+> コマンドライン引数があるとき、`ARGV`の中身が空でないときは`ARGF`は標準入力でない。 (`ARGV` はコマンドライン引数を格納している配列)  
 > `Kernel`モジュールに定義されているメソッドはこの`ARGF`を参照して処理を行うので注意がいる。   
 > `$stdin`はどんな値にでも書き換え可能なグローバルな変数であり、初期値が`STDIN`である変数である。  
 
@@ -32,7 +34,8 @@ ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html>
 ```Ruby
 s = Object::STDIN.gets   # ObjectクラスのSTDINを使っている、IOクラスのgetsメソッド
 s = STDIN.gets           # KernelモジュールからObject::STDINを参照している
-s = ARGF.gets            # ARGF.classのインスタンスARGFを使っている、ARGF.classのgetsメソッド
+s = Object::ARGF.gets    # ARGF.classのインスタンスARGFを使っている、ARGF.classのgetsメソッド
+s = ARGF.gets            # KernelモジュールからObject::ARGFを参照している
 s = $<.gets              # $< はARGFの別名である、ARGF.gets と同じ
 s = gets                 # Kernelモジュールのgetsメソッド、KernelモジュールのARGF.gets と同じ
 s = $stdin.gets          # Kernelモジュールの$stdinを使っている
@@ -56,12 +59,18 @@ s = STDIN.gets # s = "1234 ABC\n"
 x = s.chomp # x = "1234 ABC"
 # 一連の処理をひとまとめにしても書ける
 x = STDIN.gets.chomp # x = "1234 ABC"
+# STDIN以外
+s = ARGF.gets    # ARGV.empty? == true のとき (ARGV はコマンドライン引数を格納してる配列)
+s = $<.gets      # $< はARGFの別名
+s = gets         # Kernelモジュールのgetsメソッド、ARGF.getsと同等の処理
+s = $stdin.gets  # $stdin == STDIN のとき
 ```
 + **残りの全ての入力を改行区切りで文字列配列に読み込む**  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_READLINES>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Kernel.html#M_READLINES>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_READLINES>
 現在までの読み込んだ位置からEOFまでの入力データを一度に読み込み、改行区切りで配列にする。  
+```Ruby
 # 入力が
 # 5
 # a b c d e
@@ -71,6 +80,12 @@ s = STDIN.readlines # s = ["5\n", "a b c d e\n"]
 x = s.map(&:chomp) # x = ["5", "a b c d e"]
 # 一連の処理をひとまとめにしても書ける
 x = STDIN.readlines.map(&:chomp) # x = ["5", "a b c d e"]
+# STDIN以外
+s = ARGF.readlines     # ARGV.empty? == true のとき (ARGV はコマンドライン引数を格納してる配列)
+s = $<.readlines       # $< はARGFの別名
+s = readlines          # Kernelモジュールのreadlinesメソッド、ARGF.readlinesと同等の処理
+s = $stdin.readlines   # $stdin == STDIN のとき
+```
 
 [[top|lang Ruby#Ruby]]
 
