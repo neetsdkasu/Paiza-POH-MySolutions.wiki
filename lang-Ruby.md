@@ -11,8 +11,12 @@ ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Kernel.html#V_STDIN>
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Kernel.html#V_--3C>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF.html>   
-標準入力は`Object`クラスの`STDIN`以外に  
-`Kernel`モジュールの`$stdin`と`$<`、`ARGF.class`のインスタンスの`ARGF`の３つで扱うことができる　　
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html>
+標準入力は  
+`Object`クラスで定義されている`STDIN`、`Kernel`モジュールの`$stdin`と`$<`、`ARGF.class`のインスタンスの`ARGF`の４種類のオブジェクトで扱うことができる。  　　
+どれも`IO`クラスのインスタンスなので`IO`クラスのメソッドを使って入力を処理する。  
+これらのオブジェクトを直接使う方法以外でも`Kernel`モジュールに定義されているメソッドでも標準入力を取得できる。  
+
 
 + **1行読み込む**  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_GETS>  
@@ -28,6 +32,9 @@ x = s.chomp # x = "1234 ABC"
 x = STDIN.gets.chomp # x = "1234 ABC"
 ```
 1行読み込みの他の例  
+```Ruby
+s = STDIN.
+```
 
 [[top|lang Ruby#Ruby]]
 
