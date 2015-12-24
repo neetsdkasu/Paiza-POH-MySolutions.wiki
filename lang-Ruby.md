@@ -40,7 +40,7 @@ s = $<.gets              # $< はARGFの別名である、ARGF.gets と同じ
 s = gets                 # Kernelモジュールのgetsメソッド、KernelモジュールのARGF.gets と同じ
 s = $stdin.gets          # Kernelモジュールの$stdinを使っている
 ```
-+ **1行読み込む**  
+###1行読み込む 
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_GETS>   
 ref: <http://docs.ruby-lang.org/ja/2.2.0/method/IO/i/readline.html>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Kernel.html#M_GETS>  
@@ -65,7 +65,7 @@ s = $<.gets      # $< はARGFの別名
 s = gets         # Kernelモジュールのgetsメソッド、ARGF.getsと同等の処理
 s = $stdin.gets  # $stdin == STDIN のとき
 ```
-+ **残りの全ての入力を改行区切りで文字列配列に読み込む**  
+###残りの全ての入力を改行区切りで文字列配列に読み込む
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_READLINES>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Kernel.html#M_READLINES>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_READLINES>
@@ -85,6 +85,23 @@ s = ARGF.readlines     # ARGV.empty? == true のとき (ARGV はコマンドラ�
 s = $<.readlines       # $< はARGFの別名
 s = readlines          # Kernelモジュールのreadlinesメソッド、ARGF.readlinesと同等の処理
 s = $stdin.readlines   # $stdin == STDIN のとき
+```
+###残りの全ての入力を1つの文字列に読み込む
+現在までの読み込んだ位置からEOFまでの入力データを一度に読み込み１つの文字列にする。  
+```Ruby
+# 入力が
+# 5
+# a b c d e
+# とすると
+s = STDIN.gets(nil) # s = "5\na b c d e\n"
+# nilを指定する以外にも 空文字列"" や () でも可能
+s = STDIN.gets("")
+s = STDIN.gets(())
+# STDIN以外
+s = ARGF.gets(nil)     # ARGV.empty? == true のとき
+s = $<.gets(nil)       # $< はARGFの別名
+s = gets(nil)          # Kernelモジュールのメソッド、ARGF.gets(nil)と同等の処理
+s = $stdin.gets(nil)   # $stdin == STDIN のとき
 ```
 
 [[top|lang Ruby#Ruby]]
