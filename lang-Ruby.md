@@ -24,7 +24,6 @@ ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Enumerable.html>
 > `$<`は`ARGF`の別名でありどちらも`ARGF.class`クラスのメソッドを使って処理する。  
 > `IO`クラスも`ARGF.class`クラスも`Enumerable`を継承しているので`Enumerable`のメソッドも使える。   
 > (`Enumerable`として使う場合は1行ごとの処理になる)  
-> `$stdin`は特殊なので後述。  
 > `STDIN`は常にスクリプトの標準入力を表す。  
 > `STDIN`は`Kernel`モジュールでインクルードされているので`Object::STDIN`じゃなく直接`STDIN`で呼び出せる。  
 > `ARGF`も`Kernel`モジュールでインクルードされているので`Object::ARGF`じゃなく直接`ARGF`で呼び出せる。  
