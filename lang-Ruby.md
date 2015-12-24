@@ -11,7 +11,7 @@ ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Kernel.html#V_STDIN>
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Kernel.html#V_--3C>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF.html>   
-ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html>
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html>  
 標準入力は  
 `Object`クラスで定義されている `STDIN`、  
 `Kernel`モジュールの `$stdin`と`$<`、  
