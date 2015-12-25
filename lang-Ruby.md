@@ -217,9 +217,14 @@ _未編集_
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
 ###フォーマット指定で取得する
+ref: <http://docs.ruby-lang.org/ja/2.2.0/library/scanf.html>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/method/IO/i/scanf.html>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/method/Kernel/i/scanf.html>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/method/String/i/scanf.html#format>  
 scanfライブラリを使用するので`require 'scanf'`をソースコードの冒頭等に書いておく必要がある。
 `%d`で整数、`%f`で小数、`%s`で1単語、`%c`で1文字、を取得できる。(さらに細かい指定も可能だが詳細はここでは省く)
 `scanf`は行単位でなくフォーマット単位での読み込みのため`gets`などの行単位読み込みと組み合わせて使う場合は注意がいる。 
+`scanf`は`IO`クラスと`Kernel`モジュールに定義されるが、`ARGF`には定義されないので`ARGF`では`to_io`をする必要がある。  
 ```Ruby
 require 'scanf' # ソースコードの冒頭等にscanfライブラリの使用を宣言しておく
 # 入力が
@@ -233,6 +238,16 @@ v = STDIN.scanf("%s%s%s") # v = ["123", "45", "67"]
 # getsと組み合わせて使う場合の注意点
 v = STDIN.scanf("%d%d")   # v = [123, 45]
 s = STDIN.gets            # s = "\n"  45を読み込んだ直後の改行が読み込まれる、"67 890\n"にはならない。
+# 文字数を指定しての読み込みも可能
+# 入力が
+# abc1234
+# のとき
+v = STDIN.scanf("%2s%1s%1d%2d%1s") # v = ["ab", "c", 1, 23, "4"]
+# STDIN以外
+s = scanf("%d")             # Kernelモジュールに定義されたscanf、 STDIN.scanfと同等の処理 (ARGFじゃないことに注意)
+s = ARGF.to_io.scanf("%d")  # ARGV.empty? == true のとき、ARGFから呼ぶときはto_ioが必要 
+s = $<.to_io.scanf("%d")    # $< はARGFの別名
+s = $stdin.scanf("%d")      # $stdin == STDIN のとき
 ```
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
