@@ -64,7 +64,7 @@ s = gets                 # Kernelモジュールのgetsメソッド、Kernelモ�
 s = $stdin.gets          # Kernelモジュールの$stdinを使っている
 ```
  [[top|lang Ruby#ruby]]
- [[category top|lang Ruby#標準入力]]
+ [[category-top|lang Ruby#標準入力]]
 ###1行分を文字列で取得する  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_GETS>   
 ref: <http://docs.ruby-lang.org/ja/2.2.0/method/IO/i/readline.html>  
@@ -93,10 +93,11 @@ s = gets         # Kernelモジュールのgetsメソッド、ARGF.getsと同等
 s = $stdin.gets  # $stdin == STDIN のとき
 ```
  [[top|lang Ruby#ruby]]
- [[category top|lang Ruby#標準入力]]
+ [[category-top|lang Ruby#標準入力]]
 ###指定行数分を改行区切りの文字列配列で取得する  
+_未編集_  
  [[top|lang Ruby#ruby]]
- [[category top|lang Ruby#標準入力]]
+ [[category-top|lang Ruby#標準入力]]
 ###残りの全ての入力を改行区切りの文字列配列で取得する  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_READLINES>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Kernel.html#M_READLINES>  
@@ -119,7 +120,7 @@ s = readlines          # Kernelモジュールのreadlinesメソッド、ARGF.re
 s = $stdin.readlines   # $stdin == STDIN のとき
 ```
  [[top|lang Ruby#ruby]]
- [[category top|lang Ruby#標準入力]]
+ [[category-top|lang Ruby#標準入力]]
 ###1文字分を文字(文字列)で取得する
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_GETC>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_READCHAR>  
@@ -147,13 +148,14 @@ s = $<.getc      # $< はARGFの別名
 s = $stdin.getc  # $stdin == STDIN のとき
 ```
  [[top|lang Ruby#ruby]]
- [[category top|lang Ruby#標準入力]]
+ [[category-top|lang Ruby#標準入力]]
 ###指定文字数分を1つの文字列で取得する
+_未編集_  
  [[top|lang Ruby#ruby]]
- [[category top|lang Ruby#標準入力]]
+ [[category-top|lang Ruby#標準入力]]
 ###指定バイト数分を1つの文字列で取得する
  [[top|lang Ruby#ruby]]
- [[category top|lang Ruby#標準入力]]
+ [[category-top|lang Ruby#標準入力]]
 ###残りの全ての入力を1つの文字列で取得する  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_READ>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_READ>  
@@ -185,11 +187,59 @@ s = $stdin.read    # $stdin == STDIN のとき
 s = gets(nil)      # Kernelモジュールにはreadは定義されてないのがgets等で取得ができる
 ```
  [[top|lang Ruby#ruby]]
- [[category top|lang Ruby#標準入力]]
+ [[category-top|lang Ruby#標準入力]]
+###1文字分の文字コード値を取得する
+_未編集_  
+ [[top|lang Ruby#ruby]]
+ [[category-top|lang Ruby#標準入力]]
+###指定文字数分を文字コード値配列で取得する
+_未編集_  
+ [[top|lang Ruby#ruby]]
+ [[category-top|lang Ruby#標準入力]]
+###指定バイト数分を文字コード値配列で取得する
+_未編集_  
+ [[top|lang Ruby#ruby]]
+ [[category-top|lang Ruby#標準入力]]
+###残りの全ての入力を文字コード値配列で取得する
+_未編集_  
+ [[top|lang Ruby#ruby]]
+ [[category-top|lang Ruby#標準入力]]
+###1バイト分のバイト値を取得する
+_未編集_  
+ [[top|lang Ruby#ruby]]
+ [[category-top|lang Ruby#標準入力]]
+###指定バイト数分をバイト値配列で取得する
+_未編集_  
+ [[top|lang Ruby#ruby]]
+ [[category-top|lang Ruby#標準入力]]
+###残りの全ての入力をバイト値配列で取得する
+_未編集_  
+ [[top|lang Ruby#ruby]]
+ [[category-top|lang Ruby#標準入力]]
+###フォーマット指定で取得する
+scanfライブラリを使用するので`require 'scanf'`をソースコードの冒頭等に書いておく必要がある。
+`%d`で整数、`%f`で小数、`%s`で1単語、`%c`で1文字、を取得できる。(さらに細かい指定も可能だが詳細はここでは省く)
+`scanf`は行単位でなくフォーマット単位での読み込みのため`gets`などの行単位読み込みと組み合わせて使う場合は注意がいる。 
+```Ruby
+require 'scanf' # ソースコードの冒頭等にscanfライブラリの使用を宣言しておく
+# 入力が
+# 123 45
+# 67 890
+# とすると
+# %dを3つ指定すると整数3つ分取得するということになる
+v = STDIN.scanf("%d%d%d") # v = [123, 45, 67]  %dを指定したので文字列ではなく整数に自動変換されている
+# %dではなく%sを指定した場合は単語(文字列)になる
+v = STDIN.scanf("%s%s%s") # v = ["123", "45", "67"]
+# getsと組み合わせて使う場合の注意点
+v = STDIN.scanf("%d%d")   # v = [123, 45]
+s = STDIN.gets            # s = "\n"  45を読み込んだ直後の改行が読み込まれる、"67 890\n"にはならない。
+```
+ [[top|lang Ruby#ruby]]
+ [[category-top|lang Ruby#標準入力]]
 
 --------------------------------------  
 ##変換  
-+ **文字列⇒整数**  
+###文字列⇒整数  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/String.html#I_TO_I>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/String.html#I_OCT>   
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/String.html#I_HEX>   
