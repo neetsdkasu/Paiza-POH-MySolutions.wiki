@@ -169,7 +169,10 @@ _未調査_ 苦肉策
 # ab
 # 123
 # とすると
-c = STDIN.gets(nil, 5).each_codepoint.to_a # c = [97, 98, 10, 49, 50]
+# 改行文字を超えての 最大 5 bytes 読み込みは
+c = STDIN.gets(nil, 5).each_codepoint.to_a  # c = [97, 98, 10, 49, 50]
+# 改行文字を超えないでの 最大 5 bytes 読み込みは
+d = STDIN.gets(5).each_code_point.to_a      # d = [97, 98, 10]
 ```
  [[top|howto 標準入力#標準入力]]
 
