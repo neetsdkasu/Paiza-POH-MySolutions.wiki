@@ -43,7 +43,7 @@ s = $<.gets              # $< はARGFの別名である、ARGF.gets と同じ
 s = gets                 # Kernelモジュールのgetsメソッド、KernelモジュールのARGF.gets と同じ
 s = $stdin.gets          # Kernelモジュールの$stdinを使っている
 ```
-###1行読み込む 
+###1行分を文字列で取得する  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_GETS>   
 ref: <http://docs.ruby-lang.org/ja/2.2.0/method/IO/i/readline.html>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Kernel.html#M_GETS>  
@@ -70,7 +70,8 @@ s = $<.gets      # $< はARGFの別名
 s = gets         # Kernelモジュールのgetsメソッド、ARGF.getsと同等の処理
 s = $stdin.gets  # $stdin == STDIN のとき
 ```
-###残りの全ての入力を改行区切りで文字列配列に読み込む
+###指定行数分を改行区切りの文字列配列で取得する  
+###残りの全ての入力を改行区切りの文字列配列で取得する  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_READLINES>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Kernel.html#M_READLINES>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_READLINES>
@@ -91,7 +92,34 @@ s = $<.readlines       # $< はARGFの別名
 s = readlines          # Kernelモジュールのreadlinesメソッド、ARGF.readlinesと同等の処理
 s = $stdin.readlines   # $stdin == STDIN のとき
 ```
-###残りの全ての入力を1つの文字列に読み込む
+###1文字分を文字(文字列)で取得する
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_GETC>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_READCHAR>  
+`getc`と`readchar`がある。  
+2つの違いは全ての入力の終わり`EOF`のときに`getc`は`nil`を返し、`readchar`はエラーを投げる。  
+なお、`Kernel`モジュールに`getc`も`readchar`も定義されてないので注意する。  
+```Ruby
+# 入力が
+# ab
+# 123
+# として4回読み込むと
+s1 = STDIN.getc # s1 = "a"
+s2 = STDIN.getc # s2 = "b"
+s3 = STDIN.getc # s3 = "\n"
+s4 = STDIN.getc # s4 = "1"
+# となる
+# readchar を使うなら
+s1 = STDIN.readchar # s1 = "a"
+s2 = STDIN.readchar # s2 = "b"
+s3 = STDIN.readchar # s3 = "\n"
+s4 = STDIN.readchar # s4 = "1"
+# STDIN以外
+s = ARGF.getc    # ARGV.empty? == true のとき (ARGV はコマンドライン引数を格納してる配列) 
+s = $<.getc      # $< はARGFの別名
+s = $stdin.getc  # $stdin == STDIN のとき
+```
+
+###残りの全ての入力を1つの文字列で取得する  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_READ>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_READ>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_GETS>   
@@ -121,32 +149,6 @@ s = $<.read        # $< はARGFの別名
 s = $stdin.read    # $stdin == STDIN のとき
 s = gets(nil)      # Kernelモジュールにはreadは定義されてないのがgets等で取得ができる
 ```
-###1文字読み込む
-ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_GETC>  
-ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_READCHAR>  
-`getc`と`readchar`がある。  
-2つの違いは全ての入力の終わり`EOF`のときに`getc`は`nil`を返し、`readchar`はエラーを投げる。  
-なお、`Kernel`モジュールに`getc`も`readchar`も定義されてないので注意する。  
-```Ruby
-# 入力が
-# ab
-# 123
-# として4回読み込むと
-s1 = STDIN.getc # s1 = "a"
-s2 = STDIN.getc # s2 = "b"
-s3 = STDIN.getc # s3 = "\n"
-s4 = STDIN.getc # s4 = "1"
-# となる
-# readchar を使うなら
-s1 = STDIN.readchar # s1 = "a"
-s2 = STDIN.readchar # s2 = "b"
-s3 = STDIN.readchar # s3 = "\n"
-s4 = STDIN.readchar # s4 = "1"
-# STDIN以外
-s = ARGF.getc    # ARGV.empty? == true のとき (ARGV はコマンドライン引数を格納してる配列) 
-s = $<.getc      # $< はARGFの別名
-s = $stdin.getc  # $stdin == STDIN のとき
-```
 [[top|lang Ruby#Ruby]]
 
 --------------------------------------  
@@ -164,13 +166,13 @@ z = w.hex      # z = 255  16進数変換専用のメソッドもある
 o = "100"
 v = o.oct      # v = 64   8進数変換専用のメソッドもある
 ```
-+ **文字列⇒小数**  
+###文字列⇒小数 
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/String.html#I_TO_F>  
 ```Ruby
 s = "123.45"
 x = s.to_f  # x = 123.45
 ```
-+ **整数⇒文字列**  
+###整数⇒文字列  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Integer.html#I_TO_S>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Bignum.html#I_INSPECT>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Fixnum.html#I_INSPECT>  
@@ -180,27 +182,27 @@ s = x.to_s # s = "1234" 基数を指定しないと10進数として変換され
 y = 255
 w = y.to_s(16) # w = "ff" 基数を指定
 ```  
-+ **小数⇒文字列**   
+###小数⇒文字列   
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Float.html#I_INSPECT?  
 ```Ruby  
 x = 123.45
 s = x.to_s # s = "123.45"
 ```  
-+ **整数⇒小数**   
+###整数⇒小数   
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Bignum.html#I_TO_F>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Fixnum.html#I_TO_F>  
 ```Ruby
 x = 1234
 y = x.to_f # y = 1234
 ```  
-+ **小数⇒整数**  
+###小数⇒整数  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Float.html#I_TO_I>  
 小数点以下を切り捨てて整数に変換する。  
 ```Ruby  
 x = 123.56
 y = x.to_i # y = 123
 ```  
-+ **文字⇒文字コード**  
+###文字⇒文字コード  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/String.html#I_ORD>  
 文字列の最初の文字の文字コードを取得する。  
 ```Ruby  
@@ -210,7 +212,7 @@ s = "ABCXYZ"
 y = s.ord    # y = 65
 z = s[2].ord # z = 67　部分文字列 s[2] = "C"
 ```  
-+ **文字コード⇒文字**  
+###文字コード⇒文字  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Integer.html#I_CHR>  
 ```Ruby  
 x = 65
@@ -222,7 +224,7 @@ u = x.chr(Encoding::UTF_8) # エンコーディングの指定も可能
 --------------------------------------  
 ##文字列分割  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/String.html#I_SPLIT>  
-+ **空白文字で全分割**  
+###空白文字で全分割  
 スペース、改行、タブ、および連続した空白文字の全部が区切り文字(文字列)になる。戻り値は先頭と末尾の空文字が取り除かれる。
 ```Ruby  
 s = " 1 2 3 4\n5 6 7   8 9 \t10 11 12\n"
@@ -231,22 +233,22 @@ y = s.split(' ')
 z = s.split(nil)
 # x = y = z = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12"]
 ```  
-+ **指定1文字で全分割**  
+###指定1文字で全分割  
 ```Ruby  
 s = "1 2 3 4\n5 6 7   8 9 \t10 11 12"
 x = s.split('1') # x = ["", " 2 3 4\n5 6 7   8 9 \t", "0 ", "", " ", "2"]
 ```
-+ **指定文字列で全分割**
+###指定文字列で全分割
 ```Ruby  
 s = "bc k abcd Efg abc b c xyz bcbc xyz bc"
 x = s.split('bc') # x = ["", " k a", "d Efg a", " b c xyz ", "", " xyz "]
 ```  
-+ **正規表現で全分割**  
+###正規表現で全分割  
 ```Ruby  
 s = "bc k abcd Efg abc b c xyz bcbc xyz bc"
 x = s.split(/[bc]/) # x = ["", "", " k a", "", "d Efg a", "", " ", " ", " xyz ", "", "", "", " xyz "]
 ```  
-+ **1文字に分割**
+###1文字に分割
 ```Ruby  
 s = " 1 2\t 345  6\n7 8\n"
 x = s.split('')
@@ -254,7 +256,7 @@ y = s.split(//)
 z = s.each_char.to_a 
 # x = y = z = [" ", "1", " ", "2", "\t", " ", "3", "4", "5", " ", " ", "6", "\n", "7", " ", "8", "\n"]
 ```  
-+ **分割数を指定して分割**  
+###分割数を指定して分割  
 ```Ruby
 s = "-1-2-3-4-5-6-7--"
 x = s.split('-',3)  # x = ["", "1", "2-3-4-5-6-7--"]
