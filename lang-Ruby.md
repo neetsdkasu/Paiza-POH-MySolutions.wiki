@@ -6,6 +6,26 @@ Ruby
 
 --------------------------------------  
 ##標準入力
++ [[標準入力の注意事項|lang Ruby#標準入力の注意事項]]
++ [[1行分を文字列で取得する|lang Ruby#1行分を文字列で取得する]]
++ [[指定行数分を改行区切りの文字列配列で取得する|lang Ruby#指定行数分を改行区切りの文字列配列で取得する]]
++ [[残りの全ての入力を改行区切りの文字列配列で取得する|lang Ruby#残りの全ての入力を改行区切りの文字列配列で取得する]]
++ [[1文字分を文字(文字列)で取得する|lang Ruby#1文字分を文字文字列で取得する]]
++ [[指定文字数分を1つの文字列で取得する|lang Ruby#指定文字数分を1つの文字列で取得する]]
++ [[指定バイト数分を1つの文字列で取得する|lang Ruby#指定バイト数分を1つの文字列で取得する]]
++ [[残りの全ての入力を1つの文字列で取得する|lang Ruby#残りの全ての入力を1つの文字列で取得する]]
++ [[1文字分の文字コード値を取得する|lang Ruby#1文字分の文字コード値を取得する]]
++ [[指定文字数分を文字コード値配列で取得する|lang Ruby#指定文字数分を文字コード値配列で取得する]]
++ [[指定バイト数分を文字コード値配列で取得する|lang Ruby#指定バイト数分を文字コード値配列で取得する]]
++ [[残りの全ての入力を文字コード値配列で取得する|lang Ruby#残りの全ての入力を文字コード値配列で取得する]]
++ [[1バイト分のバイト値を取得する|lang Ruby#1バイト分のバイト値を取得する]]
++ [[指定バイト数分をバイト値配列で取得する|lang Ruby#指定バイト数分をバイト値配列で取得する]]
++ [[残りの全ての入力をバイト値配列で取得する|lang Ruby#残りの全ての入力をバイト値配列で取得する]]
++ [[フォーマット指定で取得する|lang Ruby#フォーマット指定で取得する]]
+
+ [[top|lang Ruby#ruby]]
+
+###標準入力の注意事項
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Object.html#C_-S-T-D-I-N>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Object.html#C_-A-R-G-F>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html>  
@@ -43,6 +63,8 @@ s = $<.gets              # $< はARGFの別名である、ARGF.gets と同じ
 s = gets                 # Kernelモジュールのgetsメソッド、KernelモジュールのARGF.gets と同じ
 s = $stdin.gets          # Kernelモジュールの$stdinを使っている
 ```
+ [[top|lang Ruby#ruby]]
+ [[category top|lang Ruby#標準入力]]
 ###1行分を文字列で取得する  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_GETS>   
 ref: <http://docs.ruby-lang.org/ja/2.2.0/method/IO/i/readline.html>  
@@ -70,7 +92,11 @@ s = $<.gets      # $< はARGFの別名
 s = gets         # Kernelモジュールのgetsメソッド、ARGF.getsと同等の処理
 s = $stdin.gets  # $stdin == STDIN のとき
 ```
+ [[top|lang Ruby#ruby]]
+ [[category top|lang Ruby#標準入力]]
 ###指定行数分を改行区切りの文字列配列で取得する  
+ [[top|lang Ruby#ruby]]
+ [[category top|lang Ruby#標準入力]]
 ###残りの全ての入力を改行区切りの文字列配列で取得する  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_READLINES>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Kernel.html#M_READLINES>  
@@ -92,6 +118,8 @@ s = $<.readlines       # $< はARGFの別名
 s = readlines          # Kernelモジュールのreadlinesメソッド、ARGF.readlinesと同等の処理
 s = $stdin.readlines   # $stdin == STDIN のとき
 ```
+ [[top|lang Ruby#ruby]]
+ [[category top|lang Ruby#標準入力]]
 ###1文字分を文字(文字列)で取得する
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_GETC>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_READCHAR>  
@@ -118,7 +146,14 @@ s = ARGF.getc    # ARGV.empty? == true のとき (ARGV はコマンドライン�
 s = $<.getc      # $< はARGFの別名
 s = $stdin.getc  # $stdin == STDIN のとき
 ```
-
+ [[top|lang Ruby#ruby]]
+ [[category top|lang Ruby#標準入力]]
+###指定文字数分を1つの文字列で取得する
+ [[top|lang Ruby#ruby]]
+ [[category top|lang Ruby#標準入力]]
+###指定バイト数分を1つの文字列で取得する
+ [[top|lang Ruby#ruby]]
+ [[category top|lang Ruby#標準入力]]
 ###残りの全ての入力を1つの文字列で取得する  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_READ>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_READ>  
@@ -149,7 +184,8 @@ s = $<.read        # $< はARGFの別名
 s = $stdin.read    # $stdin == STDIN のとき
 s = gets(nil)      # Kernelモジュールにはreadは定義されてないのがgets等で取得ができる
 ```
-[[top|lang Ruby#Ruby]]
+ [[top|lang Ruby#ruby]]
+ [[category top|lang Ruby#標準入力]]
 
 --------------------------------------  
 ##変換  
