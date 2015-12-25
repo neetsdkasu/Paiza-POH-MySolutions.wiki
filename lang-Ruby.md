@@ -110,7 +110,7 @@ s = STDIN.each.take(5)
 ###残りの全ての入力を改行区切りの文字列配列で取得する  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_READLINES>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Kernel.html#M_READLINES>  
-ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_READLINES>
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_READLINES>  
 現在までの読み込んだ位置からEOFまでの入力データを一度に読み込み、改行区切りで配列にする。  
 ```Ruby
 # 入力が
@@ -241,7 +241,7 @@ ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_GETC>
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_READCHAR>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_GETC>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_READCHAR>  
-ref: <http://docs.ruby-lang.org/ja/2.2.0/class/String.html#I_ORD> 
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/String.html#I_ORD>  
 _未編集_  
 ```Ruby
 c = STDIN.each_codepoint.first # firstの代わりにtake(1)でも可
