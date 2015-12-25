@@ -267,6 +267,8 @@ b = STDIN.each_byte.to_a # b = [97, 98, 10, 49, 50, 51, 10]
 # とすると
 require 'scanf'
 v = STDIN.scanf("%d%d%d") # v = [123, 45, 67]  %dを指定したので文字列ではなく整数に自動変換されている
+# 例えば%sを指定した場合は文字列になる
+v = STDIN.scanf("%s%s%s") # v = ["123", "45", "67"]
 ```
  [[top|howto 標準入力#標準入力]]
  [[more|lang Ruby#フォーマット指定で取得する]]
