@@ -125,6 +125,7 @@ w = STDIN.gets(5)       # w = "ab\n"
 ##指定バイト数分をバイト値配列として読み込む
  [[Ruby|howto 標準入力#ruby-6]]
 ###Ruby
+_未調査_  苦肉策  
 ```Ruby
 # 入力が
 # ab
@@ -139,6 +140,14 @@ b = STDIN.each_byte.take(5)  # b = [97, 98, 10, 49, 50]
 ##指定文字数分の文字列を読み込む
  [[Ruby|howto 標準入力#ruby-7]]
 ###Ruby
+_未調査_  苦肉策  
+```Ruby
+# 入力が
+# ab
+# 123
+# とすると
+s = STDIN.each_char.take(5).join(nil)  # s = "ab\n12"
+```
  [[top|howto 標準入力#標準入力]]
  [[more|lang Ruby#指定文字数分の文字列を読み込む]]
 
@@ -146,5 +155,12 @@ b = STDIN.each_byte.take(5)  # b = [97, 98, 10, 49, 50]
 ##残りの全ての入力をバイト値配列として読み込む
  [[Ruby|howto 標準入力#ruby-8]]
 ###Ruby
+```Ruby
+# 入力が
+# ab
+# 123
+# とすると
+b = STDIN.each_byte.to_a # b = [97, 98, 10, 49, 50, 51, 10]
+```
  [[top|howto 標準入力#標準入力]]
  [[more|lang Ruby#残りの全ての入力をバイト値配列として読み込む]]
