@@ -95,9 +95,15 @@ s = $stdin.gets  # $stdin == STDIN のとき
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
 ###指定行数分を改行区切りの文字列配列で取得する  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_EACH>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_EACH>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Enumerable.html#I_TAKE>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Enumerable.html#I_FIRST>  
 _未編集_  
 ```Ruby
 s = STDIN.each_line.take(5)  # take(5)の代わりにfirst(5)でも可
+# eachでも可
+s = STDIN.each.take(5)
 ```
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
@@ -127,6 +133,8 @@ s = $stdin.readlines   # $stdin == STDIN のとき
 ###1文字分を文字(文字列)で取得する
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_GETC>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_READCHAR>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_GETC>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_READCHAR>  
 `getc`と`readchar`がある。  
 2つの違いは全ての入力の終わり`EOF`のときに`getc`は`nil`を返し、`readchar`はエラーを投げる。  
 なお、`Kernel`モジュールに`getc`も`readchar`も定義されてないので注意する。  
@@ -153,6 +161,10 @@ s = $stdin.getc  # $stdin == STDIN のとき
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
 ###指定文字数分を1つの文字列で取得する
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_EACH_CHAR>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_EACH_CHAR>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Enumerable.html#I_TAKE>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Enumerable.html#I_FIRST>  
 _未編集_  
 ```Ruby
 s = STDIN.each_char.take(5) # take(5)の代わりにfirst(5)でも可
@@ -160,6 +172,14 @@ s = STDIN.each_char.take(5) # take(5)の代わりにfirst(5)でも可
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
 ###指定バイト数分を1つの文字列で取得する
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_GETS>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_READLINE>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_GETS> 
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_READLINE>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Kernel.html#M_GETS>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Kernel.html#M_READLINE>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_READ>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_READ>   
 _未編集_  
 ```Ruby
 # 改行文字を超えて最大 5 bytes 取得
@@ -213,15 +233,28 @@ s = $stdin.gets(nil)    # $stdin == STDIN のとき
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
 ###1文字分の文字コード値を取得する
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_EACH_CODEPOINT> 
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_EACH_CODEPOINT>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Enumerable.html#I_TAKE>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Enumerable.html#I_FIRST>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_GETC>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_READCHAR>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_GETC>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_READCHAR>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/String.html#I_ORD> 
 _未編集_  
 ```Ruby
 c = STDIN.each_codepoint.first # firstの代わりにtake(1)でも可
 # あるいは
-c = STDIN.getc.ord
+c = STDIN.getc.ord  # 文字として取得してから文字コードに変換する
 ```
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
 ###指定文字数分を文字コード値配列で取得する
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_EACH_CODEPOINT> 
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_EACH_CODEPOINT>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Enumerable.html#I_TAKE>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Enumerable.html#I_FIRST>  
 _未編集_  
 ```Ruby
 c = STDIN.each_codepoint.take(5) # take(5)の代わりにfirst(5)でも可
@@ -229,23 +262,38 @@ c = STDIN.each_codepoint.take(5) # take(5)の代わりにfirst(5)でも可
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
 ###指定バイト数分を文字コード値配列で取得する
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_GETS>   
+ref: <http://docs.ruby-lang.org/ja/2.2.0/method/IO/i/readline.html>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Kernel.html#M_GETS>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Kernel.html#M_READLINE>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_GETS>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_READLINE>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/String.html#I_EACH_CODEPOINT>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Enumerable.html#I_ENTRIES>  
 _未編集_  
 ```Ruby
 # 改行文字を超えて最大 5 bytes
-c = STDIN.gets(nil,5).each_codepoint.to_a
+c = STDIN.gets(nil,5).each_codepoint.to_a # to_aの代わりにentriesでも可
 # 改行文字までの最大 5 bytes
 c = STDIN.gets(5).each_codepoint.to_a
 ```
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
 ###残りの全ての入力を文字コード値配列で取得する
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_EACH_CODEPOINT> 
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_EACH_CODEPOINT>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Enumerable.html#I_ENTRIES>  
 _未編集_  
 ```Ruby
-c = STDIN.each_codepoint.to_a
+c = STDIN.each_codepoint.to_a # to_aの代わりにentriesでも可
 ```
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
 ###1バイト分のバイト値を取得する
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_GETBYTE>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_READBYTE>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_GETBYTE>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_READBYTE>
 _未編集_  
 ```Ruby
 b = STDIN.getbyte
@@ -253,6 +301,10 @@ b = STDIN.getbyte
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
 ###指定バイト数分をバイト値配列で取得する
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_EACH_BYTE>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_EACH_BYTE>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Enumerable.html#I_TAKE>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Enumerable.html#I_FIRST>  
 _未編集_  
 ```Ruby
 b = STDIN.each_byte.take(5) # take(5)の代わりにfirst(5)でも可
@@ -260,9 +312,12 @@ b = STDIN.each_byte.take(5) # take(5)の代わりにfirst(5)でも可
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
 ###残りの全ての入力をバイト値配列で取得する
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_EACH_BYTE>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_EACH_BYTE>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Enumerable.html#I_ENTRIES>  
 _未編集_  
 ```Ruby
-b = STDIN.each_byte.to_a
+b = STDIN.each_byte.to_a  # to_aの代わりにentriesでも可
 ```
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
