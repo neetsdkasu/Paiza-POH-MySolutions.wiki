@@ -235,7 +235,6 @@ s = $stdin.gets(nil)    # $stdin == STDIN のとき
 ###1文字分の文字コード値を取得する
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_EACH_CODEPOINT>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_EACH_CODEPOINT>  
-ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Enumerable.html#I_TAKE>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Enumerable.html#I_FIRST>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_GETC>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_READCHAR>  
@@ -244,7 +243,7 @@ ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_READCHAR>
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/String.html#I_ORD>  
 _未編集_  
 ```Ruby
-c = STDIN.each_codepoint.first # firstの代わりにtake(1)でも可
+c = STDIN.each_codepoint.first
 # あるいは
 c = STDIN.getc.ord  # 文字として取得してから文字コードに変換する
 ```
