@@ -154,6 +154,8 @@ s = STDIN.gets(nil)   # s = "5\na b c d e\n"
 # abc
 # とすると
 c = STDIN.each_codepoint.first # c = 97
+# あるいは
+c = STDIN.getc.ord             # c = 97
 ```
  [[top|howto 標準入力#標準入力]]
 
