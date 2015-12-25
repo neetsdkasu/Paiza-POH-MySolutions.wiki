@@ -67,7 +67,7 @@ s = $stdin.gets          # Kernelモジュールの$stdinを使っている
  [[category-top|lang Ruby#標準入力]]
 ###1行分を文字列で取得する  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_GETS>   
-ref: <http://docs.ruby-lang.org/ja/2.2.0/method/IO/i/readline.html>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_READLINE>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Kernel.html#M_GETS>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Kernel.html#M_READLINE>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_GETS>  
@@ -263,7 +263,7 @@ c = STDIN.each_codepoint.take(5) # take(5)の代わりにfirst(5)でも可
  [[category-top|lang Ruby#標準入力]]
 ###指定バイト数分を文字コード値配列で取得する
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_GETS>   
-ref: <http://docs.ruby-lang.org/ja/2.2.0/method/IO/i/readline.html>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_READLINE>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Kernel.html#M_GETS>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Kernel.html#M_READLINE>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_GETS>  
