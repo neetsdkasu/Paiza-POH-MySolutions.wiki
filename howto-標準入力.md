@@ -46,6 +46,10 @@ _未調査_ 苦肉策
 # XYZ
 # とすると 2 行分取得は
 s = STDIN.each_line.take(2) # s = ["123\n", "abcd\n"]
+# 行末の改行文字を取り除きたいならmapで読み込んだ配列の各要素をchompした結果の配列を生成すればよい
+x = s.map(&:chomp) # x = ["123", "abcd"]
+# 一連の処理をひとまとめにする
+x = STDIN.each_line.take(2).map(&:chomp)  # x = ["123", "abcd"]
 ```
  [[top|howto 標準入力#標準入力]]
  [[more|lang Ruby#指定行数分を改行区切りの文字列配列で取得する]]
@@ -62,7 +66,7 @@ s = STDIN.each_line.take(2) # s = ["123\n", "abcd\n"]
 # a b c d e
 # とすると
 s = STDIN.readlines # s = ["5\n", "a b c d e\n"]
-# 行末の改行文字を取り除きたいならmapで読み込んだ配列の各要素にchompした結果の配列を生成すればよい
+# 行末の改行文字を取り除きたいならmapで読み込んだ配列の各要素をchompした結果の配列を生成すればよい
 x = s.map(&:chomp) # x = ["5", "a b c d e"]
 # 一連の処理をひとまとめにしても書ける
 x = STDIN.readlines.map(&:chomp) # x = ["5", "a b c d e"]
