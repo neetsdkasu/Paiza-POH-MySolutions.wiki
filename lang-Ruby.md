@@ -97,7 +97,7 @@ s = $stdin.gets  # $stdin == STDIN のとき
 ###指定行数分を改行区切りの文字列配列で取得する  
 _未編集_  
 ```Ruby
-s = STDIN.each_line.take(5) 
+s = STDIN.each_line.take(5)  # take(5)の代わりにfirst(5)でも可
 ```
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
@@ -155,7 +155,7 @@ s = $stdin.getc  # $stdin == STDIN のとき
 ###指定文字数分を1つの文字列で取得する
 _未編集_  
 ```Ruby
-s = STDIN.each_char.take(5)
+s = STDIN.each_char.take(5) # take(5)の代わりにfirst(5)でも可
 ```
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
@@ -163,9 +163,18 @@ s = STDIN.each_char.take(5)
 _未編集_  
 ```Ruby
 # 改行文字を超えて最大 5 bytes 取得
-s = gets(nil, 5)
+s = STDIN.gets(nil, 5)  # nil の代わりに "" や () でも可
 # 改行文字までで最大 5 bytes 取得
+s = STDIN.gets(5)
+# バリエーション
+s = readline(nil, 5)    # 改行文字を超えて取得
+s = readline(5)         # 改行文字まで
+s = read(5)             # 改行文字を超えて取得、文字エンコードが無視される
+# STDIN以外
+s = ARGF.gets(5)
+s = $<.gets(5)
 s = gets(5)
+s = $stdin.gets(5)
 ```
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
@@ -205,30 +214,56 @@ s = $stdin.gets(nil)    # $stdin == STDIN のとき
  [[category-top|lang Ruby#標準入力]]
 ###1文字分の文字コード値を取得する
 _未編集_  
+```Ruby
+c = STDIN.each_codepoint.first # firstの代わりにtake(1)でも可
+# あるいは
+c = STDIN.getc.ord
+```
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
 ###指定文字数分を文字コード値配列で取得する
 _未編集_  
+```Ruby
+c = STDIN.each_codepoint.take(5) # take(5)の代わりにfirst(5)でも可
+```
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
 ###指定バイト数分を文字コード値配列で取得する
 _未編集_  
+```Ruby
+# 改行文字を超えて最大 5 bytes
+c = STDIN.gets(nil,5).each_codepoint.to_a
+# 改行文字までの最大 5 bytes
+c = STDIN.gets(5).each_codepoint.to_a
+```
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
 ###残りの全ての入力を文字コード値配列で取得する
 _未編集_  
+```Ruby
+c = STDIN.each_codepoint.to_a
+```
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
 ###1バイト分のバイト値を取得する
 _未編集_  
+```Ruby
+b = STDIN.getbyte
+```
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
 ###指定バイト数分をバイト値配列で取得する
 _未編集_  
+```Ruby
+b = STDIN.each_byte.take(5) # take(5)の代わりにfirst(5)でも可
+```
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
 ###残りの全ての入力をバイト値配列で取得する
 _未編集_  
+```Ruby
+b = STDIN.each_byte.to_a
+```
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
 ###フォーマット指定で取得する
