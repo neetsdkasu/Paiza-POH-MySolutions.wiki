@@ -174,7 +174,7 @@ s = STDIN.each_char.take(5) # take(5)の代わりにfirst(5)でも可
 ###指定バイト数分を1つの文字列で取得する
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_GETS>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_READLINE>  
-ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_GETS> 
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_GETS>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_READLINE>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Kernel.html#M_GETS>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Kernel.html#M_READLINE>  
@@ -263,8 +263,8 @@ c = STDIN.each_codepoint.take(5) # take(5)の代わりにfirst(5)でも可
  [[category-top|lang Ruby#標準入力]]
 ###指定バイト数分を文字コード値配列で取得する
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_GETS>   
-ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_READLINE>  
-ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Kernel.html#M_GETS>  
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_READLINE>   
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Kernel.html#M_GETS>   
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Kernel.html#M_READLINE>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_GETS>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_READLINE>  
@@ -280,7 +280,7 @@ c = STDIN.gets(5).each_codepoint.to_a
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
 ###残りの全ての入力を文字コード値配列で取得する
-ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_EACH_CODEPOINT> 
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_EACH_CODEPOINT>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_EACH_CODEPOINT>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Enumerable.html#I_ENTRIES>  
 _未編集_  
@@ -293,7 +293,7 @@ c = STDIN.each_codepoint.to_a # to_aの代わりにentriesでも可
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_GETBYTE>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_READBYTE>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_GETBYTE>  
-ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_READBYTE>
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_READBYTE>  
 _未編集_  
 ```Ruby
 b = STDIN.getbyte
