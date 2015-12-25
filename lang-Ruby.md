@@ -96,6 +96,9 @@ s = $stdin.gets  # $stdin == STDIN のとき
  [[category-top|lang Ruby#標準入力]]
 ###指定行数分を改行区切りの文字列配列で取得する  
 _未編集_  
+```Ruby
+s = STDIN.each_line.take(5) 
+```
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
 ###残りの全ての入力を改行区切りの文字列配列で取得する  
@@ -151,9 +154,19 @@ s = $stdin.getc  # $stdin == STDIN のとき
  [[category-top|lang Ruby#標準入力]]
 ###指定文字数分を1つの文字列で取得する
 _未編集_  
+```Ruby
+s = STDIN.each_char.take(5)
+```
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
 ###指定バイト数分を1つの文字列で取得する
+_未編集_  
+```Ruby
+# 改行文字を超えて最大 5 bytes 取得
+s = gets(nil, 5)
+# 改行文字までで最大 5 bytes 取得
+s = gets(5)
+```
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
 ###残りの全ての入力を1つの文字列で取得する  
@@ -168,23 +181,25 @@ ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_READLINE>
 現在までの読み込んだ位置からEOFまでの入力データを一度に読み込み１つの文字列にする。  
 `read`と`gets`と`readline`がある。`gets`と`readline`それらの引数に`nil`を指定することで読み込める。    
 `gets`と`readline`の違いは全ての入力の終わり`EOF`に到達したとき`gets`は`nil`を返し、`readline`はエラーを投げる。  
-なお、`Kernel`モジュールには`read`は定義されてないので`STDIN`等のオブジェクトを使うか、`gets`等を使う必要がある。  
+なお、`Kernel`モジュールには`read`は定義されてないので`STDIN`等のオブジェクトを使うか、`gets`等を使う必要がある。 
+`read`は文字エンコードを無視したバイトデータを文字列に格納する。   
+`gets`と`readline`は文字エンコードに従ってバイトデータを変換してから文字列に格納する。  
 ```Ruby
 # 入力が
 # 5
 # a b c d e
 # とすると
-s = STDIN.read   # s = "5\na b c d e\n"
-# getsやreadlineでも引数にnilや""や()を指定すると可能
-s = STDIN.gets(nil)       # どれも STDIN.read と同等の処理になる
-s = STDIN.gets("")
-s = STDIN.gets(())
-s = STDIN.readline(nil)
+s = STDIN.gets(nil)   # s = "5\na b c d e\n"
+# gets(nil)以外
+s = STDIN.gets("")        # STDIN.gets(nil) と同等
+s = STDIN.gets(())        # 同上
+s = STDIN.readline(nil)   # nil の代わりに "" や () でも可
+s = STDIN.read            # readは文字エンコードが無視される
 # STDIN以外
-s = ARGF.read      # ARGV.empty? == true のとき (ARGV はコマンドライン引数を格納してる配列)
-s = $<.read        # $< はARGFの別名
-s = $stdin.read    # $stdin == STDIN のとき
-s = gets(nil)      # Kernelモジュールにはreadは定義されてないのがgets等で取得ができる
+s = ARGF.gets(nil)      # ARGV.empty? == true のとき (ARGV はコマンドライン引数を格納してる配列)
+s = $<.gets(nil)        # $< はARGFの別名
+s = gets(nil)           # Kernelモジュールに定義されたgets、 ARGF.gets(nil) と同等の処理
+s = $stdin.gets(nil)    # $stdin == STDIN のとき
 ```
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
