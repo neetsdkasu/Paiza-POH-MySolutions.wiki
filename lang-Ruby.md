@@ -233,7 +233,7 @@ s = $stdin.gets(nil)    # $stdin == STDIN のとき
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
 ###1文字分の文字コード値を取得する
-ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_EACH_CODEPOINT> 
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_EACH_CODEPOINT>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_EACH_CODEPOINT>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Enumerable.html#I_TAKE>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Enumerable.html#I_FIRST>  
@@ -251,7 +251,7 @@ c = STDIN.getc.ord  # 文字として取得してから文字コードに変換�
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
 ###指定文字数分を文字コード値配列で取得する
-ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_EACH_CODEPOINT> 
+ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_EACH_CODEPOINT>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_EACH_CODEPOINT>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Enumerable.html#I_TAKE>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Enumerable.html#I_FIRST>  
