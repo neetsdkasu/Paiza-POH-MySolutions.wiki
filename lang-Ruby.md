@@ -21,9 +21,9 @@ Ruby
 + [[1バイト分のバイト値を取得する|lang Ruby#1バイト分のバイト値を取得する]]
 + [[指定バイト数分をバイト値配列で取得する|lang Ruby#指定バイト数分をバイト値配列で取得する]]
 + [[残りの全ての入力をバイト値配列で取得する|lang Ruby#残りの全ての入力をバイト値配列で取得する]]
-+ [[フォーマット指定で取得する|lang Ruby#フォーマット指定で取得する]]
++ [[フォーマット指定で取得する|lang Ruby#フォーマット指定で取得する]]  
 
- [[top|lang Ruby#ruby]]
+[[top|lang Ruby#ruby]]
 
 ###標準入力の注意事項
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Object.html#C_-S-T-D-I-N>  
