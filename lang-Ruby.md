@@ -21,7 +21,8 @@ Ruby
 + [[1バイト分のバイト値を取得する|lang Ruby#1バイト分のバイト値を取得する]]
 + [[指定バイト数分をバイト値配列で取得する|lang Ruby#指定バイト数分をバイト値配列で取得する]]
 + [[残りの全ての入力をバイト値配列で取得する|lang Ruby#残りの全ての入力をバイト値配列で取得する]]
-+ [[フォーマット指定で取得する|lang Ruby#フォーマット指定で取得する]]  
++ [[フォーマット指定で取得する|lang Ruby#フォーマット指定で取得する]] 
++ [[入力の終端(EOF)かどうかの情報を取得する|lang Ruby#入力の終端eofかどうかの情報を取得する]] 
 
 [[top|lang Ruby#ruby]]
 
@@ -354,6 +355,52 @@ s = scanf("%d")             # Kernelモジュールに定義されたscanf、 ST
 s = ARGF.to_io.scanf("%d")  # ARGV.empty? == true のとき、ARGFから呼ぶときはto_ioが必要 
 s = $<.to_io.scanf("%d")    # $< はARGFの別名
 s = $stdin.scanf("%d")      # $stdin == STDIN のとき
+```
+ [[top|lang Ruby#ruby]]
+ [[category-top|lang Ruby#標準入力]]
+###入力の終端(EOF)かどうかの情報を取得する
+```Ruby
+v = STDIN.eof? # EOFなら入力は終わりで v = true、 EOFじゃないなら入力はまだ存在していて v = false 
+# STDIN以外
+v = ARGF.eof?
+v = $<.eof?
+v = $stdin.eof?
+```
+ [[top|lang Ruby#ruby]]
+ [[category-top|lang Ruby#標準入力]]
+###行単位ループ
+こういう処理を何と呼べばいいのか分からんが、  
+ループの最初で標準入力から1行分を読み込みループ内でその1行を処理する。みたいな。  
+```Ruby
+# 入力が
+# abc
+# efg
+# XYZ
+# とあったとき、各行を左右逆にしてから配列に格納したいとする
+a = []
+STDIN.each_line do |str|
+    a.push(str.chomp.reverse)  # chompは末尾の改行文字を取り除いた文字列を返すメソッド、 reverseは文字列を左右逆にして返すメソッド
+end
+p a # ["cba", "gfe", "ZYX"] # p は変数の中身を分かりやすい形で表示するメソッド
+# ちなみに配列に格納するだけなら、mapを使ってでも処理できる
+a = STDIN.map {|str| str.chomp.reverse }
+p a # ["cba", "gfe", "ZYX"]
+# ブロックwhileを使う
+a = []
+while STDIN.gets # EOFに到達したときgetsはnilを返すので
+    a.push($_.chomp.reverse) # $_ は直近のgetsで読み込まれた内容を保持する特殊なグローバル変数
+end
+# 修飾子whileを使う
+a = []
+a.push($_.chomp.reverse) while STDIN.gets
+# ブロックuntilを使う
+a = []
+until STDIN.eof?
+    a.push(STDIN.gets.chomp.reverse)
+end
+# 修飾子untilを使う
+a = []
+a.push(STDIN.gets.chomp.reverse) until STDIN.eof?
 ```
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
