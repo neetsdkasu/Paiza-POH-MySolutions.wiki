@@ -302,18 +302,18 @@ v = STDIN.eof?   # EOFなら v= true、 EOFじゃないなら v = false
 ###Ruby
 ```Ruby
 # 入力が
-# 12
-# 34
-# 5
-# とあったとき、各行を数値に変換して配列に格納したいとする
+# abc
+# efg
+# XYZ
+# とあったとき、各行を左右逆にしてから配列に格納したいとする
 a = []
 STDIN.each_line do |str|
-    a.push(str.chomp.to_i)  # chompは末尾の改行文字を取り除いた文字列を返すメソッド、 to_iは文字列を整数に変換して返すメソッド
+    a.push(str.chomp.reverse)  # chompは末尾の改行文字を取り除いた文字列を返すメソッド、 reverseは文字列を左右逆にして返すメソッド
 end
-p a # [12, 34, 5]
-# ちなみに配列に格納するだけなら、mapを使っても処理できる
-a = STDIN.map {|str| str.chomp.to_i }
-p a # [12, 34, 5]
+p a # ["cba", "gfe", "ZYX"] # p は変数の中身を分かりやすい形で表示するメソッド
+# ちなみに配列に格納するだけなら、mapを使ってでも処理できる
+a = STDIN.map {|str| str.chomp.reverse }
+p a # ["cba", "gfe", "ZYX"]
 ```
  [[top|howto 標準入力#標準入力]]
  [[more|lang Ruby#行単位ループ]]
