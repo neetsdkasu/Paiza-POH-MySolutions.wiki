@@ -75,9 +75,11 @@ _未調査_
 ```Haskell
 -- do 構文(モナドを使いやすくする構文)を使う場合
 main = do x <- getLine
-          putStrLn x -- putStrLnは文字列出力関数
+          y <- getLine
+          let z = x ++ y in
+          putStrLn z -- putStrLnは文字列出力関数
 -- 上記は以下の糖衣構文らしい
-main = getLine >>= (\x -> putStrLn x)
+main = getLine >>= (\x -> getLine >>= (\y -> let z = x ++ y in putStrLn z))
 ```
 ###Java
 ```Java
