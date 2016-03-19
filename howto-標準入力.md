@@ -95,6 +95,10 @@ chomp( my $x = <STDIN> );
 ```
 ###Python2
 ```Python
+# 方法1
+from sys import stdin
+x = stdin.readline().strip()
+# 方法2
 x = raw_input().strip()
 ```
 ###Python3
