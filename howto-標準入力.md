@@ -71,6 +71,7 @@ let x = stdin.ReadLine()
 _未調査_  
 ###Haskell
 `getLine`で取得できる。  
+`getLine`の返却値は`IO String`の`IO`モナドがあるのでモナド操作が必要である。  
 ```Haskell
 -- do 構文を使う場合
 main = do x <- getLine
