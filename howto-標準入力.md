@@ -46,14 +46,7 @@ var x = System.Console.ReadLine();
 ```
 ###Clojure
 ```Clojure
-; 方法1
 (def x (read-line))
-; 方法2 (Javaライブラリを使う方法1)
-(def stdin-reader (new java.io.BufferedReader (new java.io.InputStreamReader java.lang.System/in)))
-(def x (.readLine stdin-reader))
-; 方法3 (Javaライブラリを使う方法2)
-(def stdin-scanner (new java.util.Scanner java.lang.System/in))
-(def x (.nextLine stdin-scanner))
 ```
 ###CoffeeScript
 ###D
