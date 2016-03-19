@@ -44,7 +44,11 @@ var x = System.Console.ReadLine();
 ###COBOL
 割り当て先を適切に設定しておく必要がある。  
 ```COBOL
-       ACCEPT X.
+       DATA DIVISION.
+       WORKING-STORAGE SECTION.
+              77 X-STR PIC X(256).
+       PROCEDURE DIVISION. 
+              ACCEPT X-STR.
 ```
 ###Clojure
 `(read-line)`で取得できる。  
