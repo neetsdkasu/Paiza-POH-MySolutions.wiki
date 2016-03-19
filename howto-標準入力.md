@@ -20,28 +20,29 @@
 
 -------------------------------------------
 ##1行分を文字列で取得する
-[[Bash|#bash]] [[C|#c]] [[C-plusplus|#c-plusplus]] [[C-sharp|#c-sharp]] [[COBOL|#cobol]] [[Clojure|#clojure]] [[CoffeeScript|#coffeescript]] [[D|#d]] [[Erlang|#erlang]] [[F-sharp|#f-sharp]] [[Go|#go]] [[Haskell|#haskell]] [[Java|#java]] [[JavaScript|#javascript]] [[Objective-C|#objective-c]] [[PHP|#php]] [[Perl|#perl]] [[Python2|#python2]] [[Python3|#python3]] [[R|#r]] [[Ruby|#ruby]] [[Scala|#scala]] [[Swift|#swift]] [[VisualBasic|#visualbasic]]
+[[Bash|howto 標準入力#bash]] [[C|howto 標準入力#c]] [[C-plusplus|howto 標準入力#c-plusplus]] [[C-sharp|howto 標準入力#c-sharp]] [[COBOL|howto 標準入力#cobol]] [[Clojure|howto 標準入力#clojure]] [[CoffeeScript|howto 標準入力#coffeescript]] [[D|howto 標準入力#d]] [[Erlang|howto 標準入力#erlang]] [[F-sharp|howto 標準入力#f-sharp]] [[Go|howto 標準入力#go]] [[Haskell|howto 標準入力#haskell]] [[Java|howto 標準入力#java]] [[JavaScript|howto 標準入力#javascript]] [[Objective-C|howto 標準入力#objective-c]] [[PHP|howto 標準入力#php]] [[Perl|howto 標準入力#perl]] [[Python2|howto 標準入力#python2]] [[Python3|howto 標準入力#python3]] [[R|howto 標準入力#r]] [[Ruby|howto 標準入力#ruby]] [[Scala|howto 標準入力#scala]] [[Swift|howto 標準入力#swift]] [[VisualBasic|howto 標準入力#visualbasic]]
 
-##Bash
-##C
-##C-plusplus
-##C-sharp
-##COBOL
-##Clojure
-##CoffeeScript
-##D
-##Erlang
-##F-sharp
-##Go
-##Haskell
-##Java
-##JavaScript
-##Objective-C
-##PHP
-##Perl
-##Python2
-##Python3
-##R
+
+###Bash
+###C
+###C-plusplus
+###C-sharp
+###COBOL
+###Clojure
+###CoffeeScript
+###D
+###Erlang
+###F-sharp
+###Go
+###Haskell
+###Java
+###JavaScript
+###Objective-C
+###PHP
+###Perl
+###Python2
+###Python3
+###R
 ###Ruby
 やり方が色々ある。1例を挙げる。他のやり方はmore参照。   
 ```Ruby
@@ -58,34 +59,35 @@ x = STDIN.gets.chomp # x = "1234 ABC"
  [[top|howto 標準入力#標準入力]]
  [[more|lang Ruby#1行分を文字列で取得する]]
 
-##Scala
-##Swift
-##VisualBasic
+###Scala
+###Swift
+###VisualBasic
 
 -------------------------------------------
 ##指定行数分を改行区切りの文字列配列で取得する
-[[Bash|#bash-1]] [[C|#c-1]] [[C-plusplus|#c-plusplus-1]] [[C-sharp|#c-sharp-1]] [[COBOL|#cobol-1]] [[Clojure|#clojure-1]] [[CoffeeScript|#coffeescript-1]] [[D|#d-1]] [[Erlang|#erlang-1]] [[F-sharp|#f-sharp-1]] [[Go|#go-1]] [[Haskell|#haskell-1]] [[Java|#java-1]] [[JavaScript|#javascript-1]] [[Objective-C|#objective-c-1]] [[PHP|#php-1]] [[Perl|#perl-1]] [[Python2|#python2-1]] [[Python3|#python3-1]] [[R|#r-1]] [[Ruby|#ruby-1]] [[Scala|#scala-1]] [[Swift|#swift-1]] [[VisualBasic|#visualbasic-1]]
+[[Bash|howto 標準入力#bash-1]] [[C|howto 標準入力#c-1]] [[C-plusplus|howto 標準入力#c-plusplus-1]] [[C-sharp|howto 標準入力#c-sharp-1]] [[COBOL|howto 標準入力#cobol-1]] [[Clojure|howto 標準入力#clojure-1]] [[CoffeeScript|howto 標準入力#coffeescript-1]] [[D|howto 標準入力#d-1]] [[Erlang|howto 標準入力#erlang-1]] [[F-sharp|howto 標準入力#f-sharp-1]] [[Go|howto 標準入力#go-1]] [[Haskell|howto 標準入力#haskell-1]] [[Java|howto 標準入力#java-1]] [[JavaScript|howto 標準入力#javascript-1]] [[Objective-C|howto 標準入力#objective-c-1]] [[PHP|howto 標準入力#php-1]] [[Perl|howto 標準入力#perl-1]] [[Python2|howto 標準入力#python2-1]] [[Python3|howto 標準入力#python3-1]] [[R|howto 標準入力#r-1]] [[Ruby|howto 標準入力#ruby-1]] [[Scala|howto 標準入力#scala-1]] [[Swift|howto 標準入力#swift-1]] [[VisualBasic|howto 標準入力#visualbasic-1]]
 
-##Bash
-##C
-##C-plusplus
-##C-sharp
-##COBOL
-##Clojure
-##CoffeeScript
-##D
-##Erlang
-##F-sharp
-##Go
-##Haskell
-##Java
-##JavaScript
-##Objective-C
-##PHP
-##Perl
-##Python2
-##Python3
-##R
+
+###Bash
+###C
+###C-plusplus
+###C-sharp
+###COBOL
+###Clojure
+###CoffeeScript
+###D
+###Erlang
+###F-sharp
+###Go
+###Haskell
+###Java
+###JavaScript
+###Objective-C
+###PHP
+###Perl
+###Python2
+###Python3
+###R
 ###Ruby
 _未調査_ 苦肉策
 ```Ruby
@@ -102,35 +104,37 @@ x = STDIN.each_line.take(2).map(&:chomp)  # x = ["123", "abcd"]
 ```
  [[top|howto 標準入力#標準入力]]
  [[more|lang Ruby#指定行数分を改行区切りの文字列配列で取得する]]
-##Scala
-##Swift
-##VisualBasic
+
+###Scala
+###Swift
+###VisualBasic
 
 -------------------------------------------
 ##残りの全ての入力を改行区切りの文字列配列で取得する
 現在の位置からEOFまでの入力データを改行区切りの文字列配列で取得する。  
-[[Bash|#bash-2]] [[C|#c-2]] [[C-plusplus|#c-plusplus-2]] [[C-sharp|#c-sharp-2]] [[COBOL|#cobol-2]] [[Clojure|#clojure-2]] [[CoffeeScript|#coffeescript-2]] [[D|#d-2]] [[Erlang|#erlang-2]] [[F-sharp|#f-sharp-2]] [[Go|#go-2]] [[Haskell|#haskell-2]] [[Java|#java-2]] [[JavaScript|#javascript-2]] [[Objective-C|#objective-c-2]] [[PHP|#php-2]] [[Perl|#perl-2]] [[Python2|#python2-2]] [[Python3|#python3-2]] [[R|#r-2]] [[Ruby|#ruby-2]] [[Scala|#scala-2]] [[Swift|#swift-2]] [[VisualBasic|#visualbasic-2]]
+[[Bash|howto 標準入力#bash-2]] [[C|howto 標準入力#c-2]] [[C-plusplus|howto 標準入力#c-plusplus-2]] [[C-sharp|howto 標準入力#c-sharp-2]] [[COBOL|howto 標準入力#cobol-2]] [[Clojure|howto 標準入力#clojure-2]] [[CoffeeScript|howto 標準入力#coffeescript-2]] [[D|howto 標準入力#d-2]] [[Erlang|howto 標準入力#erlang-2]] [[F-sharp|howto 標準入力#f-sharp-2]] [[Go|howto 標準入力#go-2]] [[Haskell|howto 標準入力#haskell-2]] [[Java|howto 標準入力#java-2]] [[JavaScript|howto 標準入力#javascript-2]] [[Objective-C|howto 標準入力#objective-c-2]] [[PHP|howto 標準入力#php-2]] [[Perl|howto 標準入力#perl-2]] [[Python2|howto 標準入力#python2-2]] [[Python3|howto 標準入力#python3-2]] [[R|howto 標準入力#r-2]] [[Ruby|howto 標準入力#ruby-2]] [[Scala|howto 標準入力#scala-2]] [[Swift|howto 標準入力#swift-2]] [[VisualBasic|howto 標準入力#visualbasic-2]]
 
-##Bash
-##C
-##C-plusplus
-##C-sharp
-##COBOL
-##Clojure
-##CoffeeScript
-##D
-##Erlang
-##F-sharp
-##Go
-##Haskell
-##Java
-##JavaScript
-##Objective-C
-##PHP
-##Perl
-##Python2
-##Python3
-##R
+
+###Bash
+###C
+###C-plusplus
+###C-sharp
+###COBOL
+###Clojure
+###CoffeeScript
+###D
+###Erlang
+###F-sharp
+###Go
+###Haskell
+###Java
+###JavaScript
+###Objective-C
+###PHP
+###Perl
+###Python2
+###Python3
+###R
 ###Ruby
 やり方が色々ある。1例を挙げる。他のやり方はmore参照。   
 ```Ruby
@@ -147,34 +151,36 @@ x = STDIN.readlines.map(&:chomp) # x = ["5", "a b c d e"]
  [[top|howto 標準入力#標準入力]]
  [[more|lang Ruby#残りの全ての入力を改行区切りの文字列配列で取得する]]
 
-##Scala
-##Swift
-##VisualBasic
+###Scala
+###Swift
+###VisualBasic
 
 -------------------------------------------
 ##1文字分を文字(文字列)で取得する
-[[Bash|#bash-3]] [[C|#c-3]] [[C-plusplus|#c-plusplus-3]] [[C-sharp|#c-sharp-3]] [[COBOL|#cobol-3]] [[Clojure|#clojure-3]] [[CoffeeScript|#coffeescript-3]] [[D|#d-3]] [[Erlang|#erlang-3]] [[F-sharp|#f-sharp-3]] [[Go|#go-3]] [[Haskell|#haskell-3]] [[Java|#java-3]] [[JavaScript|#javascript-3]] [[Objective-C|#objective-c-3]] [[PHP|#php-3]] [[Perl|#perl-3]] [[Python2|#python2-3]] [[Python3|#python3-3]] [[R|#r-3]] [[Ruby|#ruby-3]] [[Scala|#scala-3]] [[Swift|#swift-3]] [[VisualBasic|#visualbasic-3]]
+[[Bash|howto 標準入力#bash-3]] [[C|howto 標準入力#c-3]] [[C-plusplus|howto 標準入力#c-plusplus-3]] [[C-sharp|howto 標準入力#c-sharp-3]] [[COBOL|howto 標準入力#cobol-3]] [[Clojure|howto 標準入力#clojure-3]] [[CoffeeScript|howto 標準入力#coffeescript-3]] [[D|howto 標準入力#d-3]] [[Erlang|howto 標準入力#erlang-3]] [[F-sharp|howto 標準入力#f-sharp-3]] [[Go|howto 標準入力#go-3]] [[Haskell|howto 標準入力#haskell-3]] [[Java|howto 標準入力#java-3]] [[JavaScript|howto 標準入力#javascript-3]] [[Objective-C|howto 標準入力#objective-c-3]] [[PHP|howto 標準入力#php-3]] [[Perl|howto 標準入力#perl-3]] [[Python2|howto 標準入力#python2-3]] [[Python3|howto 標準入力#python3-3]] [[R|howto 標準入力#r-3]] [[Ruby|howto 標準入力#ruby-3]] [[Scala|howto 標準入力#scala-3]] [[Swift|howto 標準入力#swift-3]] [[VisualBasic|howto 標準入力#visualbasic-3]]
 
-##Bash
-##C
-##C-plusplus
-##C-sharp
-##COBOL
-##Clojure
-##CoffeeScript
-##D
-##Erlang
-##F-sharp
-##Go
-##Haskell
-##Java
-##JavaScript
-##Objective-C
-##PHP
-##Perl
-##Python2
-##Python3
-##R
+
+###Bash
+###C
+###C-plusplus
+###C-sharp
+###COBOL
+###Clojure
+###CoffeeScript
+###D
+###Erlang
+###F-sharp
+###Go
+###Haskell
+###Java
+###JavaScript
+###Objective-C
+###PHP
+###Perl
+###Python2
+###Python3
+###R
+
 ###Ruby
 やり方が色々ある。1例を挙げる。他のやり方はmore参照。   
 ```Ruby
@@ -191,35 +197,34 @@ s4 = STDIN.getc # s4 = "1"
  [[top|howto 標準入力#標準入力]]
  [[more|lang Ruby#1文字分を文字文字列で取得する]]
 
-##Scala
-##Swift
-##VisualBasic
+###Scala
+###Swift
+###VisualBasic
 
 -------------------------------------------
 ##指定文字数分を1つの文字列で取得する
-[[Bash|#bash-4]] [[C|#c-4]] [[C-plusplus|#c-plusplus-4]] [[C-sharp|#c-sharp-4]] [[COBOL|#cobol-4]] [[Clojure|#clojure-4]] [[CoffeeScript|#coffeescript-4]] [[D|#d-4]] [[Erlang|#erlang-4]] [[F-sharp|#f-sharp-4]] [[Go|#go-4]] [[Haskell|#haskell-4]] [[Java|#java-4]] [[JavaScript|#javascript-4]] [[Objective-C|#objective-c-4]] [[PHP|#php-4]] [[Perl|#perl-4]] [[Python2|#python2-4]] [[Python3|#python3-4]] [[R|#r-4]] [[Ruby|#ruby-4]] [[Scala|#scala-4]] [[Swift|#swift-4]] [[VisualBasic|#visualbasic-4]]
+[[Bash|howto 標準入力#bash-4]] [[C|howto 標準入力#c-4]] [[C-plusplus|howto 標準入力#c-plusplus-4]] [[C-sharp|howto 標準入力#c-sharp-4]] [[COBOL|howto 標準入力#cobol-4]] [[Clojure|howto 標準入力#clojure-4]] [[CoffeeScript|howto 標準入力#coffeescript-4]] [[D|howto 標準入力#d-4]] [[Erlang|howto 標準入力#erlang-4]] [[F-sharp|howto 標準入力#f-sharp-4]] [[Go|howto 標準入力#go-4]] [[Haskell|howto 標準入力#haskell-4]] [[Java|howto 標準入力#java-4]] [[JavaScript|howto 標準入力#javascript-4]] [[Objective-C|howto 標準入力#objective-c-4]] [[PHP|howto 標準入力#php-4]] [[Perl|howto 標準入力#perl-4]] [[Python2|howto 標準入力#python2-4]] [[Python3|howto 標準入力#python3-4]] [[R|howto 標準入力#r-4]] [[Ruby|howto 標準入力#ruby-4]] [[Scala|howto 標準入力#scala-4]] [[Swift|howto 標準入力#swift-4]] [[VisualBasic|howto 標準入力#visualbasic-4]]
 
-##Bash
-##C
-##C-plusplus
-##C-sharp
-##COBOL
-##Clojure
-##CoffeeScript
-##D
-##Erlang
-##F-sharp
-##Go
-##Haskell
-##Java
-##JavaScript
-##Objective-C
-##PHP
-##Perl
-##Python2
-##Python3
-##R
-
+###Bash
+###C
+###C-plusplus
+###C-sharp
+###COBOL
+###Clojure
+###CoffeeScript
+###D
+###Erlang
+###F-sharp
+###Go
+###Haskell
+###Java
+###JavaScript
+###Objective-C
+###PHP
+###Perl
+###Python2
+###Python3
+###R
 ###Ruby
 _未調査_  苦肉策  
 ```Ruby
@@ -233,38 +238,36 @@ s = STDIN.each_char.take(5).join(nil)  # s = "ab\n12"
  [[top|howto 標準入力#標準入力]]
  [[more|lang Ruby#指定文字数分を1つの文字列で取得する]]
 
-##Scala
-##Swift
-##VisualBasic
-
+###Scala
+###Swift
+###VisualBasic
 
 -------------------------------------------
 ##指定バイト数分を1つの文字列で取得する
 文字コードは1文字で2バイト以上のものもあるので指定バイト数に注意する。  
 (バイト数を間違うと文字エンコーダや文字デコーダがエラーを投げる可能性がある。)    
-[[Bash|#bash-5]] [[C|#c-5]] [[C-plusplus|#c-plusplus-5]] [[C-sharp|#c-sharp-5]] [[COBOL|#cobol-5]] [[Clojure|#clojure-5]] [[CoffeeScript|#coffeescript-5]] [[D|#d-5]] [[Erlang|#erlang-5]] [[F-sharp|#f-sharp-5]] [[Go|#go-5]] [[Haskell|#haskell-5]] [[Java|#java-5]] [[JavaScript|#javascript-5]] [[Objective-C|#objective-c-5]] [[PHP|#php-5]] [[Perl|#perl-5]] [[Python2|#python2-5]] [[Python3|#python3-5]] [[R|#r-5]] [[Ruby|#ruby-5]] [[Scala|#scala-5]] [[Swift|#swift-5]] [[VisualBasic|#visualbasic-5]]
+[[Bash|howto 標準入力#bash-5]] [[C|howto 標準入力#c-5]] [[C-plusplus|howto 標準入力#c-plusplus-5]] [[C-sharp|howto 標準入力#c-sharp-5]] [[COBOL|howto 標準入力#cobol-5]] [[Clojure|howto 標準入力#clojure-5]] [[CoffeeScript|howto 標準入力#coffeescript-5]] [[D|howto 標準入力#d-5]] [[Erlang|howto 標準入力#erlang-5]] [[F-sharp|howto 標準入力#f-sharp-5]] [[Go|howto 標準入力#go-5]] [[Haskell|howto 標準入力#haskell-5]] [[Java|howto 標準入力#java-5]] [[JavaScript|howto 標準入力#javascript-5]] [[Objective-C|howto 標準入力#objective-c-5]] [[PHP|howto 標準入力#php-5]] [[Perl|howto 標準入力#perl-5]] [[Python2|howto 標準入力#python2-5]] [[Python3|howto 標準入力#python3-5]] [[R|howto 標準入力#r-5]] [[Ruby|howto 標準入力#ruby-5]] [[Scala|howto 標準入力#scala-5]] [[Swift|howto 標準入力#swift-5]] [[VisualBasic|howto 標準入力#visualbasic-5]]
 
-##Bash
-##C
-##C-plusplus
-##C-sharp
-##COBOL
-##Clojure
-##CoffeeScript
-##D
-##Erlang
-##F-sharp
-##Go
-##Haskell
-##Java
-##JavaScript
-##Objective-C
-##PHP
-##Perl
-##Python2
-##Python3
-##R
-
+###Bash
+###C
+###C-plusplus
+###C-sharp
+###COBOL
+###Clojure
+###CoffeeScript
+###D
+###Erlang
+###F-sharp
+###Go
+###Haskell
+###Java
+###JavaScript
+###Objective-C
+###PHP
+###Perl
+###Python2
+###Python3
+###R
 ###Ruby
 やり方が色々ある。1例を挙げる。他のやり方はmore参照。   
 ```Ruby
@@ -280,14 +283,36 @@ w = STDIN.gets(5)       # w = "ab\n"
  [[top|howto 標準入力#標準入力]]
  [[more|lang Ruby#指定バイト数分を1つの文字列で取得する]]
 
-##Scala
-##Swift
-##VisualBasic
+###Scala
+###Swift
+###VisualBasic
 
 -------------------------------------------
 ##残りの全ての入力を1つの文字列で取得する
 現在の位置からEOFまでの入力データを１つの文字列で取得する。  
- [[Ruby|howto 標準入力#ruby-6]]
+
+[[Bash|howto 標準入力#bash-6]] [[C|howto 標準入力#c-6]] [[C-plusplus|howto 標準入力#c-plusplus-6]] [[C-sharp|howto 標準入力#c-sharp-6]] [[COBOL|howto 標準入力#cobol-6]] [[Clojure|howto 標準入力#clojure-6]] [[CoffeeScript|howto 標準入力#coffeescript-6]] [[D|howto 標準入力#d-6]] [[Erlang|howto 標準入力#erlang-6]] [[F-sharp|howto 標準入力#f-sharp-6]] [[Go|howto 標準入力#go-6]] [[Haskell|howto 標準入力#haskell-6]] [[Java|howto 標準入力#java-6]] [[JavaScript|howto 標準入力#javascript-6]] [[Objective-C|howto 標準入力#objective-c-6]] [[PHP|howto 標準入力#php-6]] [[Perl|howto 標準入力#perl-6]] [[Python2|howto 標準入力#python2-6]] [[Python3|howto 標準入力#python3-6]] [[R|howto 標準入力#r-6]] [[Ruby|howto 標準入力#ruby-6]] [[Scala|howto 標準入力#scala-6]] [[Swift|howto 標準入力#swift-6]] [[VisualBasic|howto 標準入力#visualbasic-6]]
+
+###Bash
+###C
+###C-plusplus
+###C-sharp
+###COBOL
+###Clojure
+###CoffeeScript
+###D
+###Erlang
+###F-sharp
+###Go
+###Haskell
+###Java
+###JavaScript
+###Objective-C
+###PHP
+###Perl
+###Python2
+###Python3
+###R
 ###Ruby
 やり方が色々ある。1例を挙げる。他のやり方はmore参照。   
 ```Ruby
@@ -300,9 +325,34 @@ s = STDIN.gets(nil)   # s = "5\na b c d e\n"
  [[top|howto 標準入力#標準入力]]
  [[more|lang Ruby#残りの全ての入力を1つの文字列で取得する]]
 
+###Scala
+###Swift
+###VisualBasic
+
 -------------------------------------------
 ##1文字分の文字コード値を取得する
- [[Ruby|howto 標準入力#ruby-7]]
+[[Bash|howto 標準入力#bash-7]] [[C|howto 標準入力#c-7]] [[C-plusplus|howto 標準入力#c-plusplus-7]] [[C-sharp|howto 標準入力#c-sharp-7]] [[COBOL|howto 標準入力#cobol-7]] [[Clojure|howto 標準入力#clojure-7]] [[CoffeeScript|howto 標準入力#coffeescript-7]] [[D|howto 標準入力#d-7]] [[Erlang|howto 標準入力#erlang-7]] [[F-sharp|howto 標準入力#f-sharp-7]] [[Go|howto 標準入力#go-7]] [[Haskell|howto 標準入力#haskell-7]] [[Java|howto 標準入力#java-7]] [[JavaScript|howto 標準入力#javascript-7]] [[Objective-C|howto 標準入力#objective-c-7]] [[PHP|howto 標準入力#php-7]] [[Perl|howto 標準入力#perl-7]] [[Python2|howto 標準入力#python2-7]] [[Python3|howto 標準入力#python3-7]] [[R|howto 標準入力#r-7]] [[Ruby|howto 標準入力#ruby-7]] [[Scala|howto 標準入力#scala-7]] [[Swift|howto 標準入力#swift-7]] [[VisualBasic|howto 標準入力#visualbasic-7]]
+
+###Bash
+###C
+###C-plusplus
+###C-sharp
+###COBOL
+###Clojure
+###CoffeeScript
+###D
+###Erlang
+###F-sharp
+###Go
+###Haskell
+###Java
+###JavaScript
+###Objective-C
+###PHP
+###Perl
+###Python2
+###Python3
+###R
 ###Ruby
 ```Ruby
 # 入力が
@@ -314,11 +364,37 @@ c = STDIN.getc.ord             # c = 97
 ```
  [[top|howto 標準入力#標準入力]]
 
+###Scala
+###Swift
+###VisualBasic
+
 -------------------------------------------
 ##指定バイト数分を文字コード値配列で取得する
 文字コードは1文字で2バイト以上のものもあるので指定バイト数に注意する。  
 (バイト数を間違うと文字エンコーダや文字デコーダがエラーを投げる可能性がある。)    
- [[Ruby|howto 標準入力#ruby-8]]
+
+[[Bash|howto 標準入力#bash-8]] [[C|howto 標準入力#c-8]] [[C-plusplus|howto 標準入力#c-plusplus-8]] [[C-sharp|howto 標準入力#c-sharp-8]] [[COBOL|howto 標準入力#cobol-8]] [[Clojure|howto 標準入力#clojure-8]] [[CoffeeScript|howto 標準入力#coffeescript-8]] [[D|howto 標準入力#d-8]] [[Erlang|howto 標準入力#erlang-8]] [[F-sharp|howto 標準入力#f-sharp-8]] [[Go|howto 標準入力#go-8]] [[Haskell|howto 標準入力#haskell-8]] [[Java|howto 標準入力#java-8]] [[JavaScript|howto 標準入力#javascript-8]] [[Objective-C|howto 標準入力#objective-c-8]] [[PHP|howto 標準入力#php-8]] [[Perl|howto 標準入力#perl-8]] [[Python2|howto 標準入力#python2-8]] [[Python3|howto 標準入力#python3-8]] [[R|howto 標準入力#r-8]] [[Ruby|howto 標準入力#ruby-8]] [[Scala|howto 標準入力#scala-8]] [[Swift|howto 標準入力#swift-8]] [[VisualBasic|howto 標準入力#visualbasic-8]]
+
+###Bash
+###C
+###C-plusplus
+###C-sharp
+###COBOL
+###Clojure
+###CoffeeScript
+###D
+###Erlang
+###F-sharp
+###Go
+###Haskell
+###Java
+###JavaScript
+###Objective-C
+###PHP
+###Perl
+###Python2
+###Python3
+###R
 ###Ruby
 _未調査_ 苦肉策
 ```Ruby
@@ -333,9 +409,36 @@ d = STDIN.gets(5).each_code_point.to_a      # d = [97, 98, 10]
 ```
  [[top|howto 標準入力#標準入力]]
 
+###Scala
+###Swift
+###VisualBasic
+
 -------------------------------------------
 ##指定文字数分を文字コード値配列で取得する
- [[Ruby|howto 標準入力#ruby-9]]
+
+[[Bash|howto 標準入力#bash-9]] [[C|howto 標準入力#c-9]] [[C-plusplus|howto 標準入力#c-plusplus-9]] [[C-sharp|howto 標準入力#c-sharp-9]] [[COBOL|howto 標準入力#cobol-9]] [[Clojure|howto 標準入力#clojure-9]] [[CoffeeScript|howto 標準入力#coffeescript-9]] [[D|howto 標準入力#d-9]] [[Erlang|howto 標準入力#erlang-9]] [[F-sharp|howto 標準入力#f-sharp-9]] [[Go|howto 標準入力#go-9]] [[Haskell|howto 標準入力#haskell-9]] [[Java|howto 標準入力#java-9]] [[JavaScript|howto 標準入力#javascript-9]] [[Objective-C|howto 標準入力#objective-c-9]] [[PHP|howto 標準入力#php-9]] [[Perl|howto 標準入力#perl-9]] [[Python2|howto 標準入力#python2-9]] [[Python3|howto 標準入力#python3-9]] [[R|howto 標準入力#r-9]] [[Ruby|howto 標準入力#ruby-9]] [[Scala|howto 標準入力#scala-9]] [[Swift|howto 標準入力#swift-9]] [[VisualBasic|howto 標準入力#visualbasic-9]]
+
+###Bash
+###C
+###C-plusplus
+###C-sharp
+###COBOL
+###Clojure
+###CoffeeScript
+###D
+###Erlang
+###F-sharp
+###Go
+###Haskell
+###Java
+###JavaScript
+###Objective-C
+###PHP
+###Perl
+###Python2
+###Python3
+###R
+
 ###Ruby
 ```Ruby
 # 入力が
