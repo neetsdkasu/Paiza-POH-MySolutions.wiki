@@ -55,6 +55,9 @@ var x = System.Console.ReadLine();
 auto x = chomp(readln());
 ```
 ###Erlang
+```Erlang
+X = io:get_line("")
+```
 ###F-sharp
 ```F#
 let x = stdin.ReadLine()
@@ -99,9 +102,6 @@ x = raw_input().strip()
 x = input().strip()
 ```
 ###R
-```R
-X = io:get_line("")
-```
 ###Ruby
 やり方が色々ある。1例を挙げる。他のやり方はmore参照。   
 ```Ruby
