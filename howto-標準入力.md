@@ -99,6 +99,10 @@ x = raw_input().strip()
 ```
 ###Python3
 ```Python
+# 方法1
+from sys import stdin
+x = stdin.readline().strip()
+# 方法2
 x = input().strip()
 ```
 ###R
