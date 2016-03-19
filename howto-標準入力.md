@@ -25,15 +25,35 @@
 
 ###Bash
 ###C
+```C
+/* <stdio.h>をインクルードする必要がある */
+char x[256]; /* 入力される行の文字数+1以上に設定しておく必要がある */
+fgets(x, 256, stdin);
+```
 ###C-plusplus
+```C++
+// <iostream>と<string>をインクルードする必要がある
+std::string x;
+std::getline(std::in, x);
+```
 ###C-sharp
 ```C#
 var x = System.Console.ReadLine();
 ```
 ###COBOL
+```COBOL
+       ACCEPT X.
+```
 ###Clojure
+```Clojure
+(def x (read-line))
+```
 ###CoffeeScript
 ###D
+```D
+// std.stdio と std.string をインポートする必要がある
+auto x = chomp(readln());
+```
 ###Erlang
 ###F-sharp
 ```F#
@@ -41,6 +61,11 @@ let x = stdin.ReadLine()
 ```
 ###Go
 ###Haskell
+```Haskell
+-- do 構文を使う場合
+main = do x <- getLine
+          putStrLn x -- putStrLnは文字列出力関数
+```
 ###Java
 ```Java
 // 方法1 (try-catchが必要。高速。)
@@ -63,17 +88,20 @@ $x = trim(fgets(STDIN));
 ```
 ###Perl
 ```Perl
-chomp( $x = <STDIN> );
+chomp( my $x = <STDIN> );
 ```
 ###Python2
 ```Python
-x = raw_input()
+x = raw_input().strip()
 ```
 ###Python3
 ```Python
-x = input()
+x = input().strip()
 ```
 ###R
+```R
+X = io:get_line("")
+```
 ###Ruby
 やり方が色々ある。1例を挙げる。他のやり方はmore参照。   
 ```Ruby
@@ -91,9 +119,15 @@ x = STDIN.gets.chomp # x = "1234 ABC"
  [[more|lang Ruby#1行分を文字列で取得する]]
 
 ###Scala
+```Scala
+val x = scala.io.StdIn.readLine
+```
 ###Swift
+```Swift
+let x = readLine()
+```
 ###VisualBasic
-```VisualBasic
+```VB
 Dim x As String = System.Console.ReadLine()
 ```
 
