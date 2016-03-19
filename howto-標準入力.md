@@ -24,6 +24,7 @@
 
 
 ###Bash
+_未調査_  
 ###C
 ```C
 /* <stdio.h>をインクルードする必要がある */
@@ -49,7 +50,9 @@ var x = System.Console.ReadLine();
 (def x (read-line))
 ```
 ###CoffeeScript
+_未調査_  
 ###D
+`chomp()`は末尾の改行文字を取り除く  
 ```D
 // std.stdio と std.string をインポートする必要がある
 auto x = chomp(readln());
@@ -63,6 +66,7 @@ X = io:get_line("")
 let x = stdin.ReadLine()
 ```
 ###Go
+_未調査_  
 ###Haskell
 ```Haskell
 -- do 構文を使う場合
@@ -84,16 +88,22 @@ Scanner scanner = new Scanner(System.in);
 String x = scanner.nextLine();
 ```
 ###JavaScript
+_未調査_  
 ###Objective-C
+_未調査_  
+基本的に[[C言語と同じ方法|howto 標準入力#c]]が使える
+`trim()`は末尾の改行文字を取り除く  
 ###PHP
 ```PHP
 $x = trim(fgets(STDIN));
 ```
 ###Perl
+`chomp`は末尾の改行文字を取り除く  
 ```Perl
 chomp( my $x = <STDIN> );
 ```
 ###Python2
+`strip()`は末尾の改行文字を取り除く  
 ```Python
 # 方法1
 from sys import stdin
@@ -102,6 +112,7 @@ x = stdin.readline().strip()
 x = raw_input().strip()
 ```
 ###Python3
+`strip()`は末尾の改行文字を取り除く  
 ```Python
 # 方法1
 from sys import stdin
@@ -110,6 +121,7 @@ x = stdin.readline().strip()
 x = input().strip()
 ```
 ###R
+_未調査_  
 ###Ruby
 やり方が色々ある。1例を挙げる。他のやり方はmore参照。   
 ```Ruby
