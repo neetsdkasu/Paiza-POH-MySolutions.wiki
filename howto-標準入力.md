@@ -91,9 +91,9 @@ String x = scanner.nextLine();
 _未調査_  
 ###Objective-C
 _未調査_  
-基本的に[[C言語と同じ方法|howto 標準入力#c]]が使える
-`trim()`は末尾の改行文字を取り除く  
+基本的に[[C言語と同じ方法|howto 標準入力#c]]が使える  
 ###PHP
+`trim()`は末尾の改行文字を取り除く  
 ```PHP
 $x = trim(fgets(STDIN));
 ```
