@@ -42,10 +42,12 @@ std::getline(std::in, x);
 var x = System.Console.ReadLine();
 ```
 ###COBOL
+割り当て先を適切に設定しておく必要がある。  
 ```COBOL
        ACCEPT X.
 ```
 ###Clojure
+`(read-line)`で取得できる。  
 ```Clojure
 (def x (read-line))
 ```
