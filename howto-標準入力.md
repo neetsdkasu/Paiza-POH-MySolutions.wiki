@@ -95,7 +95,7 @@ _未調査_
 _未調査_  
 基本的に[[C言語と同じ方法|howto 標準入力#c]]が使える  
 ###PHP
-`trim()`は末尾の改行文字を取り除く  
+`trim()`は末尾の改行文字を取り除く(注意：文頭文末に空白文字がある場合それらも削除される)    
 ```PHP
 $x = trim(fgets(STDIN));
 ```
@@ -105,7 +105,7 @@ $x = trim(fgets(STDIN));
 chomp( my $x = <STDIN> );
 ```
 ###Python2
-`strip()`は末尾の改行文字を取り除く  
+`strip()`は末尾の改行文字を取り除く(注意：文頭文末に空白文字がある場合それらも削除される)    
 ```Python
 # 方法1
 from sys import stdin
@@ -114,7 +114,7 @@ x = stdin.readline().strip()
 x = raw_input().strip()
 ```
 ###Python3
-`strip()`は末尾の改行文字を取り除く  
+`strip()`は末尾の改行文字を取り除くために使用(注意：文頭文末に空白文字がある場合それらも削除される)  
 ```Python
 # 方法1
 from sys import stdin
@@ -126,7 +126,7 @@ x = input().strip()
 _未調査_  
 ###Ruby
 やり方が色々ある。1例を挙げる。他のやり方はmore参照。   
-`rstrip`は末尾の改行文字や空白文字を全て取り除いた文字列を作るメソッド 
+`rstrip`は末尾の改行文字を取り除くために使用する(注意：文末に空白文字がある場合それらも削除される)   
 ```Ruby
 x = STDIN.gets.rstrip
 ```
