@@ -27,21 +27,52 @@
 ###C
 ###C-plusplus
 ###C-sharp
+```C#
+var x = System.Console.ReadLine();
+```
 ###COBOL
 ###Clojure
 ###CoffeeScript
 ###D
 ###Erlang
 ###F-sharp
+```F#
+let x = stdin.ReadLine()
+```
 ###Go
 ###Haskell
 ###Java
+```Java
+// 方法1 (try-catchが必要。高速。)
+// Bufferdreader と InputStreamReader と IOException は java.io パッケージ
+try {
+    BufferedReader reader = new BufferdReader(new InputStreamReader(System.in));
+    String x = reader.readLine();
+} catch (IOException e) {
+}
+// 方法2 (try-catchは不要。低速。)
+// Scanner は java.util パッケージ
+Scanner scanner = new Scanner(System.in);
+String x = scanner.nextLine();
+```
 ###JavaScript
 ###Objective-C
 ###PHP
+```PHP
+$x = trim(fgets(STDIN));
+```
 ###Perl
+```Perl
+chomp( $x = <STDIN> );
+```
 ###Python2
+```Python
+x = raw_input()
+```
 ###Python3
+```Python
+x = input()
+```
 ###R
 ###Ruby
 やり方が色々ある。1例を挙げる。他のやり方はmore参照。   
@@ -62,6 +93,9 @@ x = STDIN.gets.chomp # x = "1234 ABC"
 ###Scala
 ###Swift
 ###VisualBasic
+```VisualBasic
+Dim x As String = System.Console.ReadLine()
+```
 
 -------------------------------------------
 ##指定行数分を改行区切りの文字列配列で取得する
