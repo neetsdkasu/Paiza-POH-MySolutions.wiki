@@ -70,6 +70,7 @@ let x = stdin.ReadLine()
 ###Go
 _未調査_  
 ###Haskell
+`getLine`で取得できる。  
 ```Haskell
 -- do 構文を使う場合
 main = do x <- getLine
