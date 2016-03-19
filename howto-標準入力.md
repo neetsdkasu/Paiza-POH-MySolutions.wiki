@@ -124,16 +124,9 @@ x = input().strip()
 _未調査_  
 ###Ruby
 やり方が色々ある。1例を挙げる。他のやり方はmore参照。   
+`rstrip`は末尾の改行文字や空白文字を全て取り除いた文字列を作るメソッド 
 ```Ruby
-# 入力が
-# 1234 ABC
-# とすると
-# 行末の改行文字も一緒に読み込む
-s = STDIN.gets # s = "1234 ABC\n"
-# 行末の改行文字を取り除きたいならStringクラスのメソッドのchompを使えばよい
-x = s.chomp # x = "1234 ABC"
-# 一連の処理をひとまとめにしても書ける
-x = STDIN.gets.chomp # x = "1234 ABC"
+x = STDIN.gets.rstrip
 ```
  [[top|howto 標準入力#標準入力]]
  [[more|lang Ruby#1行分を文字列で取得する]]
