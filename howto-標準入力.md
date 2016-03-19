@@ -44,9 +44,9 @@ let x = stdin.ReadLine()
 ###Java
 ```Java
 // 方法1 (try-catchが必要。高速。)
-// Bufferdreader と InputStreamReader と IOException は java.io パッケージ
+// Bufferedreader と InputStreamReader と IOException は java.io パッケージ
 try {
-    BufferedReader reader = new BufferdReader(new InputStreamReader(System.in));
+    BufferedReader reader = new BufferedReader(new InputStreamReader(System.in));
     String x = reader.readLine();
 } catch (IOException e) {
 }
