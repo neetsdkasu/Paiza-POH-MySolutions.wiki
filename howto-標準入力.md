@@ -76,8 +76,7 @@ _未調査_
 -- do 構文(モナドを使いやすくする構文)を使う場合
 main = do x <- getLine
           y <- getLine
-          let z = x ++ y in
-          putStrLn z -- putStrLnは文字列出力関数
+          let z = x ++ y in putStrLn z -- putStrLnは文字列出力関数
 -- 上記は以下の糖衣構文らしい
 main = getLine >>= (\x -> getLine >>= (\y -> let z = x ++ y in putStrLn z))
 ```
