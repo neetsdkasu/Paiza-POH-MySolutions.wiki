@@ -20,7 +20,28 @@
 
 -------------------------------------------
 ##1行分を文字列で取得する
- [[Ruby|howto 標準入力#ruby]]
+[[Bash|#bash]] [[C|#c]] [[C-plusplus|#c-plusplus]] [[C-sharp|#c-sharp]] [[COBOL|#cobol]] [[Clojure|#clojure]] [[CoffeeScript|#coffeescript]] [[D|#d]] [[Erlang|#erlang]] [[F-sharp|#f-sharp]] [[Go|#go]] [[Haskell|#haskell]] [[Java|#java]] [[JavaScript|#javascript]] [[Objective-C|#objective-c]] [[PHP|#php]] [[Perl|#perl]] [[Python2|#python2]] [[Python3|#python3]] [[R|#r]] [[Ruby|#ruby]] [[Scala|#scala]] [[Swift|#swift]] [[VisualBasic|#visualbasic]]
+
+##Bash
+##C
+##C-plusplus
+##C-sharp
+##COBOL
+##Clojure
+##CoffeeScript
+##D
+##Erlang
+##F-sharp
+##Go
+##Haskell
+##Java
+##JavaScript
+##Objective-C
+##PHP
+##Perl
+##Python2
+##Python3
+##R
 ###Ruby
 やり方が色々ある。1例を挙げる。他のやり方はmore参照。   
 ```Ruby
@@ -37,9 +58,34 @@ x = STDIN.gets.chomp # x = "1234 ABC"
  [[top|howto 標準入力#標準入力]]
  [[more|lang Ruby#1行分を文字列で取得する]]
 
+##Scala
+##Swift
+##VisualBasic
+
 -------------------------------------------
 ##指定行数分を改行区切りの文字列配列で取得する
- [[Ruby|howto 標準入力#ruby-1]]
+[[Bash|#bash-1]] [[C|#c-1]] [[C-plusplus|#c-plusplus-1]] [[C-sharp|#c-sharp-1]] [[COBOL|#cobol-1]] [[Clojure|#clojure-1]] [[CoffeeScript|#coffeescript-1]] [[D|#d-1]] [[Erlang|#erlang-1]] [[F-sharp|#f-sharp-1]] [[Go|#go-1]] [[Haskell|#haskell-1]] [[Java|#java-1]] [[JavaScript|#javascript-1]] [[Objective-C|#objective-c-1]] [[PHP|#php-1]] [[Perl|#perl-1]] [[Python2|#python2-1]] [[Python3|#python3-1]] [[R|#r-1]] [[Ruby|#ruby-1]] [[Scala|#scala-1]] [[Swift|#swift-1]] [[VisualBasic|#visualbasic-1]]
+
+##Bash
+##C
+##C-plusplus
+##C-sharp
+##COBOL
+##Clojure
+##CoffeeScript
+##D
+##Erlang
+##F-sharp
+##Go
+##Haskell
+##Java
+##JavaScript
+##Objective-C
+##PHP
+##Perl
+##Python2
+##Python3
+##R
 ###Ruby
 _未調査_ 苦肉策
 ```Ruby
@@ -56,11 +102,35 @@ x = STDIN.each_line.take(2).map(&:chomp)  # x = ["123", "abcd"]
 ```
  [[top|howto 標準入力#標準入力]]
  [[more|lang Ruby#指定行数分を改行区切りの文字列配列で取得する]]
+##Scala
+##Swift
+##VisualBasic
 
 -------------------------------------------
 ##残りの全ての入力を改行区切りの文字列配列で取得する
 現在の位置からEOFまでの入力データを改行区切りの文字列配列で取得する。  
- [[Ruby|howto 標準入力#ruby-2]]
+[[Bash|#bash-2]] [[C|#c-2]] [[C-plusplus|#c-plusplus-2]] [[C-sharp|#c-sharp-2]] [[COBOL|#cobol-2]] [[Clojure|#clojure-2]] [[CoffeeScript|#coffeescript-2]] [[D|#d-2]] [[Erlang|#erlang-2]] [[F-sharp|#f-sharp-2]] [[Go|#go-2]] [[Haskell|#haskell-2]] [[Java|#java-2]] [[JavaScript|#javascript-2]] [[Objective-C|#objective-c-2]] [[PHP|#php-2]] [[Perl|#perl-2]] [[Python2|#python2-2]] [[Python3|#python3-2]] [[R|#r-2]] [[Ruby|#ruby-2]] [[Scala|#scala-2]] [[Swift|#swift-2]] [[VisualBasic|#visualbasic-2]]
+
+##Bash
+##C
+##C-plusplus
+##C-sharp
+##COBOL
+##Clojure
+##CoffeeScript
+##D
+##Erlang
+##F-sharp
+##Go
+##Haskell
+##Java
+##JavaScript
+##Objective-C
+##PHP
+##Perl
+##Python2
+##Python3
+##R
 ###Ruby
 やり方が色々ある。1例を挙げる。他のやり方はmore参照。   
 ```Ruby
@@ -77,9 +147,34 @@ x = STDIN.readlines.map(&:chomp) # x = ["5", "a b c d e"]
  [[top|howto 標準入力#標準入力]]
  [[more|lang Ruby#残りの全ての入力を改行区切りの文字列配列で取得する]]
 
+##Scala
+##Swift
+##VisualBasic
+
 -------------------------------------------
 ##1文字分を文字(文字列)で取得する
- [[Ruby|howto 標準入力#ruby-3]]
+[[Bash|#bash-3]] [[C|#c-3]] [[C-plusplus|#c-plusplus-3]] [[C-sharp|#c-sharp-3]] [[COBOL|#cobol-3]] [[Clojure|#clojure-3]] [[CoffeeScript|#coffeescript-3]] [[D|#d-3]] [[Erlang|#erlang-3]] [[F-sharp|#f-sharp-3]] [[Go|#go-3]] [[Haskell|#haskell-3]] [[Java|#java-3]] [[JavaScript|#javascript-3]] [[Objective-C|#objective-c-3]] [[PHP|#php-3]] [[Perl|#perl-3]] [[Python2|#python2-3]] [[Python3|#python3-3]] [[R|#r-3]] [[Ruby|#ruby-3]] [[Scala|#scala-3]] [[Swift|#swift-3]] [[VisualBasic|#visualbasic-3]]
+
+##Bash
+##C
+##C-plusplus
+##C-sharp
+##COBOL
+##Clojure
+##CoffeeScript
+##D
+##Erlang
+##F-sharp
+##Go
+##Haskell
+##Java
+##JavaScript
+##Objective-C
+##PHP
+##Perl
+##Python2
+##Python3
+##R
 ###Ruby
 やり方が色々ある。1例を挙げる。他のやり方はmore参照。   
 ```Ruby
@@ -96,9 +191,35 @@ s4 = STDIN.getc # s4 = "1"
  [[top|howto 標準入力#標準入力]]
  [[more|lang Ruby#1文字分を文字文字列で取得する]]
 
+##Scala
+##Swift
+##VisualBasic
+
 -------------------------------------------
 ##指定文字数分を1つの文字列で取得する
- [[Ruby|howto 標準入力#ruby-4]]
+[[Bash|#bash-4]] [[C|#c-4]] [[C-plusplus|#c-plusplus-4]] [[C-sharp|#c-sharp-4]] [[COBOL|#cobol-4]] [[Clojure|#clojure-4]] [[CoffeeScript|#coffeescript-4]] [[D|#d-4]] [[Erlang|#erlang-4]] [[F-sharp|#f-sharp-4]] [[Go|#go-4]] [[Haskell|#haskell-4]] [[Java|#java-4]] [[JavaScript|#javascript-4]] [[Objective-C|#objective-c-4]] [[PHP|#php-4]] [[Perl|#perl-4]] [[Python2|#python2-4]] [[Python3|#python3-4]] [[R|#r-4]] [[Ruby|#ruby-4]] [[Scala|#scala-4]] [[Swift|#swift-4]] [[VisualBasic|#visualbasic-4]]
+
+##Bash
+##C
+##C-plusplus
+##C-sharp
+##COBOL
+##Clojure
+##CoffeeScript
+##D
+##Erlang
+##F-sharp
+##Go
+##Haskell
+##Java
+##JavaScript
+##Objective-C
+##PHP
+##Perl
+##Python2
+##Python3
+##R
+
 ###Ruby
 _未調査_  苦肉策  
 ```Ruby
@@ -112,11 +233,38 @@ s = STDIN.each_char.take(5).join(nil)  # s = "ab\n12"
  [[top|howto 標準入力#標準入力]]
  [[more|lang Ruby#指定文字数分を1つの文字列で取得する]]
 
+##Scala
+##Swift
+##VisualBasic
+
+
 -------------------------------------------
 ##指定バイト数分を1つの文字列で取得する
 文字コードは1文字で2バイト以上のものもあるので指定バイト数に注意する。  
 (バイト数を間違うと文字エンコーダや文字デコーダがエラーを投げる可能性がある。)    
- [[Ruby|howto 標準入力#ruby-5]]
+[[Bash|#bash-5]] [[C|#c-5]] [[C-plusplus|#c-plusplus-5]] [[C-sharp|#c-sharp-5]] [[COBOL|#cobol-5]] [[Clojure|#clojure-5]] [[CoffeeScript|#coffeescript-5]] [[D|#d-5]] [[Erlang|#erlang-5]] [[F-sharp|#f-sharp-5]] [[Go|#go-5]] [[Haskell|#haskell-5]] [[Java|#java-5]] [[JavaScript|#javascript-5]] [[Objective-C|#objective-c-5]] [[PHP|#php-5]] [[Perl|#perl-5]] [[Python2|#python2-5]] [[Python3|#python3-5]] [[R|#r-5]] [[Ruby|#ruby-5]] [[Scala|#scala-5]] [[Swift|#swift-5]] [[VisualBasic|#visualbasic-5]]
+
+##Bash
+##C
+##C-plusplus
+##C-sharp
+##COBOL
+##Clojure
+##CoffeeScript
+##D
+##Erlang
+##F-sharp
+##Go
+##Haskell
+##Java
+##JavaScript
+##Objective-C
+##PHP
+##Perl
+##Python2
+##Python3
+##R
+
 ###Ruby
 やり方が色々ある。1例を挙げる。他のやり方はmore参照。   
 ```Ruby
@@ -131,6 +279,10 @@ w = STDIN.gets(5)       # w = "ab\n"
 ```
  [[top|howto 標準入力#標準入力]]
  [[more|lang Ruby#指定バイト数分を1つの文字列で取得する]]
+
+##Scala
+##Swift
+##VisualBasic
 
 -------------------------------------------
 ##残りの全ての入力を1つの文字列で取得する
