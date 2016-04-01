@@ -32,7 +32,7 @@ x = T.lines s -- x = [""," 1 2 3\t4","","  5 6","7 8 "] : [Text]
 ```  
 + **指定1文字で全分割**  
 ~~Stringタイプ([Char]タイプ)では有用な関数は無いのでData.TextモジュールでTextタイプに変換して分割する。~~   
-Data.List.SplitモジュールのsplitOnあるいはsplitWhen,splitOneOfを使う
+Data.List.Splitモジュールの`splitOn`あるいは`splitWhen`,`splitOneOf`を使う
 ```Haskell  
 import Data.List.Split (splitOn, splitWhen, splitOneOf)
 
@@ -55,7 +55,7 @@ Data.List.SplitもData.Textも無い場合に自作するならこんな感じ�
 __split.hs__: <https://gist.github.com/neetsdkasu/f39a59a11ab5de6d0836>  
 + **指定文字列で全分割**  
 ~~Stringタイプ([Char]タイプ)では有用な関数は無いのでData.TextモジュールでTextタイプに変換して分割する。~~  
-Data.List.SplitモジュールのsplitOnを使う
+Data.List.Splitモジュールの`splitOn`を使う
 ```Haskell 
 import Data.List.Split (splitOn)
 s = "bc k abcd Efg abc b c xyz bcbc xyz bc"
