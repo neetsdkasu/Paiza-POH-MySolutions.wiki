@@ -75,15 +75,17 @@ x = s.split('1') # x = ["", " 2 3 4\n5 6 7   8 9 \t", "0 ", "", " ", "2"]
  [[more|lang Ruby#文字列分割]]  
 ###Haskell  
 ~~Stringタイプ([Char]タイプ)では有用な関数は無いのでData.TextモジュールでTextタイプに変換して分割する。~~  
-Data.List.SplitというモジュールにsplitOnとsplitWhenというList分割できる関数があった！
+Data.List.SplitというモジュールにsplitOnとsplitWhenとsplitOneOfというList分割できる関数があった！
 ```Haskell  
-import Data.List.Split (splitOn, splitWhen)
+import Data.List.Split (splitOn, splitWhen, splitOneOf)
 
 s = ",1,2,345,6,,7,8," 
--- splitOn
-x = splitOn "," s -- x = ["","1","2","345","6","","7","8",""]
--- splitWhen
-y = splitWhen (== ',') s -- y = ["","1","2","345","6","","7","8",""]
+-- splitOn 文字列で分割
+x = splitOn "," s         -- x = ["","1","2","345","6","","7","8",""]
+-- splitWhen 文字判定で分割
+y = splitWhen (== ',') s  -- y = ["","1","2","345","6","","7","8",""]
+-- splitOneOf いずれかの文字で分割
+z = splitOneOf "," s      -- z = ["","1","2","345","6","","7","8",""]
 
 -- Data.Textを使う場合
 import qualified Data.Text as T
