@@ -30,19 +30,33 @@ s = T.pack "\n 1 2 3\t4\n\n  5 6\n7 8 \n"
 x = T.lines s -- x = [""," 1 2 3\t4","","  5 6","7 8 "] : [Text]
 ```  
 + **指定1文字で全分割**  
-Stringタイプ([Char]タイプ)では有用な関数は無いのでData.TextモジュールでTextタイプに変換して分割する。  
+~~Stringタイプ([Char]タイプ)では有用な関数は無いのでData.TextモジュールでTextタイプに変換して分割する。~~  
+Data.List.SplitモジュールのsplitOnを使う
 ```Haskell  
+import Data.List.Split (splitOn)
+
+s = ",1,2,345,6,,7,8," 
+x = splitOn "," s -- x = ["","1","2","345","6","","7","8",""]
+
+-- Data.Textを使う場合
 import qualified Data.Text as T
 s = T.pack ",1,2,345,6,,7,8," -- s : Text
 x = T.split (==',') s -- x = ["","1","2","345","6","","7","8",""] : [Text]
 -- 必要があれば unpack　を　map して Stringタイプ([Char]タイプ) に戻せばいい
 y = map T.unpack x -- y = ["","1","2","345","6","","7","8",""] : [String] ([[Char]])
 ```  
-どうしてもData.Textを使いたくない場合は自前で実装する必要がある（？） 例えばこんな感じ？   
+Data.List.SplitもData.Textも無い場合に自作するならこんな感じ？   
 __split.hs__: <https://gist.github.com/neetsdkasu/f39a59a11ab5de6d0836>  
 + **指定文字列で全分割**  
-Stringタイプ([Char]タイプ)では有用な関数は無いのでData.TextモジュールでTextタイプに変換して分割する。
+~~Stringタイプ([Char]タイプ)では有用な関数は無いのでData.TextモジュールでTextタイプに変換して分割する。~~
+Data.List.SplitモジュールのsplitOnを使う
 ```Haskell 
+import Data.List.Split (splitOn)
+s = "bc k abcd Efg abc b c xyz bcbc xyz bc"
+d = "bc"
+x = splitOn d s -- x = [""," k a","d Efg a"," b c xyz ",""," xyz ",""]
+
+-- Data.TextにはsplitOnがデフォで存在
 import qualified Data.Text as T
 s = T.pack "bc k abcd Efg abc b c xyz bcbc xyz bc"
 d = T.pack "bc"
@@ -50,7 +64,7 @@ x = T.splitOn d s -- x = [""," k a","d Efg a"," b c xyz ",""," xyz ",""] : [Text
 -- 必要があれば unpack　を　map して Stringタイプ([Char]タイプ) に戻せばいい
 y = map T.unpack x -- y = [""," k a","d Efg a"," b c xyz ",""," xyz ",""] : [String] ([[Char]])
 ```
-どうしてもData.Textを使いたくない場合は自前で実装する必要がある（？） 例えばこんな感じ？(かなりダメな感じ)  
+Data.List.SplitもData.Textも無い場合に自作するならこんな感じ？   
 __splitOn.hs__: <https://gist.github.com/neetsdkasu/06805437ac983c8b24d7>  
 
  [[top|lang Haskell#haskell]]
