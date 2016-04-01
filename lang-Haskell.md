@@ -30,7 +30,7 @@ s = T.pack "\n 1 2 3\t4\n\n  5 6\n7 8 \n"
 x = T.lines s -- x = [""," 1 2 3\t4","","  5 6","7 8 "] : [Text]
 ```  
 + **指定1文字で全分割**  
-~~Stringタイプ([Char]タイプ)では有用な関数は無いのでData.TextモジュールでTextタイプに変換して分割する。~~  
+~~Stringタイプ([Char]タイプ)では有用な関数は無いのでData.TextモジュールでTextタイプに変換して分割する。~~   
 Data.List.SplitモジュールのsplitOnを使う
 ```Haskell  
 import Data.List.Split (splitOn)
@@ -48,7 +48,7 @@ y = map T.unpack x -- y = ["","1","2","345","6","","7","8",""] : [String] ([[Cha
 Data.List.SplitもData.Textも無い場合に自作するならこんな感じ？   
 __split.hs__: <https://gist.github.com/neetsdkasu/f39a59a11ab5de6d0836>  
 + **指定文字列で全分割**  
-~~Stringタイプ([Char]タイプ)では有用な関数は無いのでData.TextモジュールでTextタイプに変換して分割する。~~
+~~Stringタイプ([Char]タイプ)では有用な関数は無いのでData.TextモジュールでTextタイプに変換して分割する。~~  
 Data.List.SplitモジュールのsplitOnを使う
 ```Haskell 
 import Data.List.Split (splitOn)
