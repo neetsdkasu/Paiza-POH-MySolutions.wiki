@@ -110,7 +110,7 @@ x = s.split('bc') # x = ["", " k a", "d Efg a", " b c xyz ", "", " xyz "]
  [[more|lang Ruby#文字列分割]]  
 ###Haskell  
 ~~Stringタイプ([Char]タイプ)では有用な関数は無いのでData.TextモジュールでTextタイプに変換して分割する。~~   
-Data.List.Splitというモジュールに{splitOn`というList分割できる関数を使う  
+Data.List.Splitというモジュールに`splitOn`というList分割できる関数を使う  
 ```Haskell 
 import Data.List.Split (splitOn)
 s = "bc k abcd Efg abc b c xyz bcbc xyz bc"
