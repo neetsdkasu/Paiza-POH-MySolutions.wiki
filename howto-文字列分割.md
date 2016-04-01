@@ -74,8 +74,14 @@ x = s.split('1') # x = ["", " 2 3 4\n5 6 7   8 9 \t", "0 ", "", " ", "2"]
  [[top|howto 文字列分割#文字列分割]]
  [[more|lang Ruby#文字列分割]]  
 ###Haskell  
-Stringタイプ([Char]タイプ)では有用な関数は無いのでData.TextモジュールでTextタイプに変換して分割する。  
+~~Stringタイプ([Char]タイプ)では有用な関数は無いのでData.TextモジュールでTextタイプに変換して分割する。~~  
+Data.List.SplitというモジュールにsplitOnというList分割できる関数があった！
 ```Haskell  
+import Data.List.Split (splitOn)
+s = ",1,2,345,6,,7,8,"
+x = splitOn "," s -- x = ["","1","2","345","6","","7","8",""]
+
+-- 旧
 import qualified Data.Text as T
 s = T.pack ",1,2,345,6,,7,8," -- s : Text
 x = T.split (==',') s -- x = ["","1","2","345","6","","7","8",""] : [Text]
@@ -97,8 +103,15 @@ x = s.split('bc') # x = ["", " k a", "d Efg a", " b c xyz ", "", " xyz "]
  [[top|howto 文字列分割#文字列分割]]
  [[more|lang Ruby#文字列分割]]  
 ###Haskell  
-Stringタイプ([Char]タイプ)では有用な関数は無いのでData.TextモジュールでTextタイプに変換して分割する。  
+~~Stringタイプ([Char]タイプ)では有用な関数は無いのでData.TextモジュールでTextタイプに変換して分割する。 ~~ 
+Data.List.SplitというモジュールにsplitOnというList分割できる関数があった！
 ```Haskell 
+import Data.List.Split (splitOn)
+s = "bc k abcd Efg abc b c xyz bcbc xyz bc"
+d = "bc"
+x = splitOn d s -- x = [""," k a","d Efg a"," b c xyz ",""," xyz ",""]
+
+-- 旧
 import qualified Data.Text as T
 s = T.pack "bc k abcd Efg abc b c xyz bcbc xyz bc"
 d = T.pack "bc"
