@@ -60,7 +60,7 @@ Node.jsの`process.stdin.on`を使う場合、全ての入力を受け取って�
 その受け取ったデータから１文字ずつ切り出す方策をとる    
 ```CoffeeScript
 allData = ''
-process.stdin.resume()
+# process.stdin.resume() # Node.jsの古いバージョンだと必要らしい？
 process.stdin.setEncoding 'utf8'
 process.stdin.on 'data', (chunk) -> allData += chunk.toString()
 process.stdin.on 'end', () ->
@@ -113,7 +113,7 @@ Node.jsの`process.stdin.on`を使う場合、全ての入力を受け取って�
 その受け取ったデータから１文字ずつ切り出す方策をとる    
 ```JavaScript
 var allInput = '';
-process.stdin.resume();
+// process.stdin.resume(); // Node.jsの古いバージョンだと必要らしい？
 process.stdin.setEncoding('utf8');
 process.stdin.on('data', function (chunk) { allInput += chunk.toString(); });
 process.stdin.on('end', function () {
@@ -192,12 +192,12 @@ Node.jsの`process.stdin.on`を使う場合、全ての入力を受け取って�
 その受け取ったデータを改行文字で分割し欲しい行だけ使用するという方策を取る    
 ```CoffeeScript
 allData = ''
-process.stdin.resume()
+# process.stdin.resume() # Node.jsの古いバージョンだと必要らしい？
 process.stdin.setEncoding 'utf8'
 process.stdin.on 'data', (chunk) -> allData += chunk.toString()
 process.stdin.on 'end', () ->
-    alllines = allData.split '\n'
-    uselines = alllines[0..2] # 先頭から３行分
+    allLines = allData.split '\n'
+    useLines = allLines[0..2] # 先頭から３行分
 ```
   
 ###D
@@ -207,6 +207,18 @@ process.stdin.on 'end', () ->
 ###Haskell
 ###Java
 ###JavaScript(Node.js)
+Node.jsの`process.stdin.on`を使う場合、全ての入力を受け取ってから処理するので
+その受け取ったデータを改行文字で分割し欲しい行だけ使用するという方策を取る    
+```JavaScript
+var allInput = '';
+// process.stdin.resume(); // Node.jsの古いバージョンだと必要らしい？
+process.stdin.setEncoding('utf8');
+process.stdin.on('data', function (chunk) { allInput += chunk.toString(); });
+process.stdin.on('end', function () {
+    allLines = allInput.split('\n');
+    useLines = allLines.slice(0, 3); # 先頭から３行分
+});
+```
 ###Objective-C
 ###PHP
 ###Perl
@@ -247,6 +259,16 @@ x = STDIN.each_line.take(2).map(&:chomp)  # x = ["123", "abcd"]
 ###COBOL
 ###Clojure
 ###CoffeeScript(Node.js)
+Node.jsの`process.stdin.on`を使う場合、全ての入力を受け取ってから処理するので
+その受け取ったデータを改行文字で分割して全てを改行区切りで取得する方策をとる   
+```CoffeeScript
+allData = ''
+# process.stdin.resume() # Node.jsの古いバージョンだと必要らしい？
+process.stdin.setEncoding 'utf8'
+process.stdin.on 'data', (chunk) -> allData += chunk.toString()
+process.stdin.on 'end', () ->
+    allLines = allData.split '\n'
+```
 ###D
 ###Erlang
 ###F-sharp
@@ -254,6 +276,17 @@ x = STDIN.each_line.take(2).map(&:chomp)  # x = ["123", "abcd"]
 ###Haskell
 ###Java
 ###JavaScript(Node.js)
+Node.jsの`process.stdin.on`を使う場合、全ての入力を受け取ってから処理するので
+その受け取ったデータを改行文字で分割して全てを改行区切りで取得する方策をとる   
+```JavaScript
+var allInput = '';
+// process.stdin.resume(); // Node.jsの古いバージョンだと必要らしい？
+process.stdin.setEncoding('utf8');
+process.stdin.on('data', function (chunk) { allInput += chunk.toString(); });
+process.stdin.on('end', function () {
+    allLines = allInput.split('\n');
+});
+```
 ###Objective-C
 ###PHP
 ###Perl
