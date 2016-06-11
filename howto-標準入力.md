@@ -58,7 +58,15 @@ var x = System.Console.ReadLine();
 ###CoffeeScript(Node.js)
 Node.jsの`process.stdin.on`を使う場合、全ての入力を受け取ってから処理するので
 その受け取ったデータから１文字ずつ切り出す方策をとる    
-
+```CoffeeScript
+allData = ''
+process.stdin.resume()
+process.stdin.setEncoding 'utf8'
+process.stdin.on 'data', (chunk) -> allData += chunk.toString()
+process.stdin.on 'end', () ->
+    console.log allData[12]  # 全入力データの12文字目
+```
+  
 ###D
 `chomp()`は末尾の改行文字を取り除く  
 ```D
@@ -103,7 +111,16 @@ String x = scanner.nextLine();
 ###JavaScript(Node.js)
 Node.jsの`process.stdin.on`を使う場合、全ての入力を受け取ってから処理するので
 その受け取ったデータから１文字ずつ切り出す方策をとる    
-  
+```JavaScript
+var allInput = '';
+process.stdin.resume();
+process.stdin.setEncoding('utf8');
+process.stdin.on('data', function (chunk) { allInput += chunk.toString(); });
+process.stdin.on('end', function () {
+    console.log(allInput[12]); // 全入力データの12文字目
+});
+```
+    
 ###Objective-C
 _未調査_  
 基本的に[[C言語と同じ方法|howto 標準入力#c]]が使える  
@@ -173,6 +190,15 @@ Dim x As String = System.Console.ReadLine()
 ###CoffeeScript(Node.js)
 Node.jsの`process.stdin.on`を使う場合、全ての入力を受け取ってから処理するので
 その受け取ったデータを改行文字で分割し欲しい行だけ使用するという方策を取る    
+```CoffeeScript
+allData = ''
+process.stdin.resume()
+process.stdin.setEncoding 'utf8'
+process.stdin.on 'data', (chunk) -> allData += chunk.toString()
+process.stdin.on 'end', () ->
+    alllines = allData.split '\n'
+    uselines = alllines[0..2] # 先頭から３行分
+```
   
 ###D
 ###Erlang
