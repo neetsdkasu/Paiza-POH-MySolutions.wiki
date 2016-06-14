@@ -6,4 +6,5 @@
 * Language
     + [[CoffeeScript(Node.js)|lang CoffeeScript(Node.js)]]
     + [[Haskell|lang Haskell]]
+    + [[JavaScript(Node.js)|lang JavaScript(Node.js)]]
     + [[Ruby|lang Ruby]]
