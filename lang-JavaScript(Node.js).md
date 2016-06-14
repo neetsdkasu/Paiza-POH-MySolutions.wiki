@@ -42,7 +42,7 @@ ref: https://nodejs.org/dist/latest-v4.x/docs/api/stream.html#stream_readable_se
 ref: https://nodejs.org/dist/latest-v4.x/docs/api/stream.html#stream_event_data  
 ref: https://nodejs.org/dist/latest-v4.x/docs/api/stream.html#stream_event_end  
 
-`Node.js`での標準入力を扱う方法を`CoffeeScript`に書き直せばよいだけ
+
 ```JavaScript
 var allData = '';
 // process.stdin.resume();         // 古いバージョンだとresume()が必要らしい？
