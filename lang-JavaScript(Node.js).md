@@ -19,6 +19,7 @@ ref: https://nodejs.org/dist/latest-v4.x/docs/api/console.html
 ref: https://nodejs.org/dist/latest-v4.x/docs/api/console.html#console_console_log_data  
 ref: https://nodejs.org/dist/latest-v4.x/docs/api/process.html#process_process_stdout  
 ref: https://nodejs.org/dist/latest-v4.x/docs/api/stream.html#stream_writable_write_chunk_encoding_callback  
+ref: https://nodejs.org/dist/latest-v4.x/docs/api/util.html#util_util_format_format  
 
 ```JavaScript
 console.log('Hello, world!');      // console.logは末尾を改行されるので注意
