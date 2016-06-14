@@ -3,6 +3,17 @@ CoffeeScript(Node.js)
 CoffeeScript: http://coffeescript.org/  
 Node.js: https://nodejs.org/en/  
 
+`CoffeeScript`は一部の構文表現が`JavaScript`より簡潔になる。  
+
+ + [[注意|lang CoffeeScript(Node.js)#注意]]
+ + [[標準出力|lang CoffeeScript(Node.js)#標準出力]]
+ + [[標準入力|lang CoffeeScript(Node.js)#標準入力]]
+
+##注意
+2016/06/14時点でのPaizaのCoffeeScriptのバージョンは`1.4.0`と古いため、  
+最新のドキュメントにあるような便利な機能が使えず注意が必要である。   
+Node.jsのバージョンは`4.2.2`となっておりこちらにも注意を払う必要がある。  
+
 ##標準出力
 ref: https://nodejs.org/dist/latest-v4.x/docs/api/console.html  
 ref: https://nodejs.org/dist/latest-v4.x/docs/api/console.html#console_console_log_data  
