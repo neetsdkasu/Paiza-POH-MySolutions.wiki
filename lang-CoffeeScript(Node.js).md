@@ -17,6 +17,8 @@ Node.js: https://nodejs.org/en/
  + [[標準入力|lang CoffeeScript(Node.js)#標準入力]]
 
 
+----
+
 ##標準出力
 ref: https://nodejs.org/dist/latest-v4.x/docs/api/console.html  
 ref: https://nodejs.org/dist/latest-v4.x/docs/api/console.html#console_console_log_data  
