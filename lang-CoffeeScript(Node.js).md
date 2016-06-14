@@ -11,7 +11,7 @@ Node.js: https://nodejs.org/en/
  + [[標準入力|lang CoffeeScript(Node.js)#標準入力]]
 
 ##注意
-2016/06/14時点でのPaizaの`CoffeeScript`のバージョンは`1.4.0`と古いため、  
+`2016/06/14`時点でのPaizaの`CoffeeScript`のバージョンは`1.4.0`と古いため、  
 最新のドキュメントにあるような便利な機能が使えず注意が必要である。   
 `Node.js`のバージョンは`4.2.2`となっておりこちらにも注意を払う必要がある。  
 
