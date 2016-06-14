@@ -7,7 +7,7 @@ Node.js Reference(version 4.x): https://nodejs.org/dist/latest-v4.x/docs/api/
 CoffeeScript: http://coffeescript.org/  
 
 `CoffeeScript`は一部の構文表現が`JavaScript`より簡潔になる。  
-構文が変わるだけなのでプログラムが出来ることやライブラリ等は`JavaScript`と同じなので、  
+構文が変わるだけ(糖衣構文的な？)なのでプログラムが出来ることやライブラリ等は`JavaScript`と同じなので、  
 基本的には`JavaScript`や`Node.js`のリファレンスを見ながらコーディングすることとなる。  
 つまり`CoffeeScript`で覚える必要があることは構文のみということになる。  
 このwikiに必要な情報はその構文の情報か？  
