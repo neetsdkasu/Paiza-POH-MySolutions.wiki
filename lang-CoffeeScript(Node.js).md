@@ -1,10 +1,16 @@
 CoffeeScript(Node.js)
 =====================
-CoffeeScript: http://coffeescript.org/  
+JavaScript(for Web): https://developer.mozilla.org/en-US/docs/Web/JavaScript  
+JavaScript Reference(for Web): https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference  
 Node.js: https://nodejs.org/en/  
+Node.js Reference(version 4.x): https://nodejs.org/dist/latest-v4.x/docs/api/  
+CoffeeScript: http://coffeescript.org/  
 
 `CoffeeScript`は一部の構文表現が`JavaScript`より簡潔になる。  
-このwikiに必要なのは構文表現の説明か？  
+構文が変わるだけなのでプログラムが出来ることやライブラリ等は`JavaScript`と同じなので、  
+基本的には`JavaScript`や`Node.js`のリファレンスを見ながらコーディングすることとなる。  
+`CoffeeScript`で覚える必要があることは構文のみということになる。  
+このwikiに必要な情報はその構文の情報か？  
 
 ###注意
 `2016/06/14`時点でのPaizaの`CoffeeScript`のバージョンは`1.4.0`ととても**古い**ため、  
