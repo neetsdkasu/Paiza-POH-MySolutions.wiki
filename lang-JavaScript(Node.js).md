@@ -8,8 +8,8 @@ Node.js Reference(version 4.x): https://nodejs.org/dist/latest-v4.x/docs/api/
 
 ----
 
- + [[標準出力|lang CoffeeScript(Node.js)#標準出力]]
- + [[標準入力|lang CoffeeScript(Node.js)#標準入力]]
+ + [[標準出力|lang JavaScript(Node.js)#標準出力]]
+ + [[標準入力|lang JavaScript(Node.js)#標準入力]]
 
 
 ----
