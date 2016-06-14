@@ -30,6 +30,7 @@ ref: https://nodejs.org/dist/latest-v4.x/docs/api/console.html
 ref: https://nodejs.org/dist/latest-v4.x/docs/api/console.html#console_console_log_data  
 ref: https://nodejs.org/dist/latest-v4.x/docs/api/process.html#process_process_stdout  
 ref: https://nodejs.org/dist/latest-v4.x/docs/api/stream.html#stream_writable_write_chunk_encoding_callback  
+ref: https://nodejs.org/dist/latest-v4.x/docs/api/util.html#util_util_format_format  
 
 `Node.js`での標準出力を扱う方法を`CoffeeScript`に書き直せばよいだけ
 ```CoffeeScript
