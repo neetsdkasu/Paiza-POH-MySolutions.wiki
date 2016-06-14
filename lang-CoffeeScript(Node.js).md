@@ -1,7 +1,31 @@
 CoffeeScript(Node.js)
 =====================
+CoffeeScript: http://coffeescript.org/  
+Node.js: https://nodejs.org/en/  
+
+##標準出力
+ref: https://nodejs.org/dist/latest-v4.x/docs/api/console.html  
+ref: https://nodejs.org/dist/latest-v4.x/docs/api/console.html#console_console_log_data  
+ref: https://nodejs.org/dist/latest-v4.x/docs/api/process.html#process_process_stdout  
+ref: https://nodejs.org/dist/latest-v4.x/docs/api/stream.html#stream_writable_write_chunk_encoding_callback  
+
+`Node.js`での標準出力を扱う方法を`CoffeeScript`に書き直せばよいだけ
+```CoffeeScript
+console.log 'Hello, world!'      # console.logは末尾を改行されるので注意
+console.log 'Number is ', 1234   # 並べると連続で表示するらしい。 'Number is 1234' と表示されるらしい(未確認)
+console.log 'Number is %d', 1234 # 書式指定もできるあしい。 'Number is 1234' と表示されるらしい(未確認)
+
+process.stdout.write 'Hello, world!' # この方法の場合は末尾に改行は挿入されない
+```
 
 ##標準入力
+ref: https://nodejs.org/dist/latest-v4.x/docs/api/process.html#process_process_stdin  
+ref: https://nodejs.org/dist/latest-v4.x/docs/api/stream.html#stream_readable_resume  
+ref: https://nodejs.org/dist/latest-v4.x/docs/api/stream.html#stream_readable_setencoding_encoding  
+ref: https://nodejs.org/dist/latest-v4.x/docs/api/stream.html#stream_event_data  
+ref: https://nodejs.org/dist/latest-v4.x/docs/api/stream.html#stream_event_end  
+
+`Node.js`での標準入力を扱う方法を`CoffeeScript`に書き直せばよいだけ
 ```CoffeeScript
 allData = ''
 # process.stdin.resume()         # 古いバージョンだとresume()が必要らしい？
