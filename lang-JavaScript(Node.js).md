@@ -34,6 +34,7 @@ process.stdout.write('Number is ' + '1234'); // Stream.writeはconsole.logのよ
 process.stdout.write(util.format('Number is %d', 1234)); // 書式指定する場合
 ```
 
+----
 ##標準入力
 ref: https://nodejs.org/dist/latest-v4.x/docs/api/process.html#process_process_stdin  
 ref: https://nodejs.org/dist/latest-v4.x/docs/api/stream.html#stream_readable_resume  
