@@ -4,6 +4,7 @@ CoffeeScript: http://coffeescript.org/
 Node.js: https://nodejs.org/en/  
 
 `CoffeeScript`は一部の構文表現が`JavaScript`より簡潔になる。  
+このwikiに必要なのは構文表現の説明か？  
 
  + [[注意|lang CoffeeScript(Node.js)#注意]]
  + [[標準出力|lang CoffeeScript(Node.js)#標準出力]]
