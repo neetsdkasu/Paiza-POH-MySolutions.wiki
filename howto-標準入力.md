@@ -27,7 +27,9 @@
 
 
 ###Bash
-_未調査_  
+```Bash
+read x
+```
 ###C
 ```C
 /* <stdio.h>をインクルードする必要がある */
@@ -86,7 +88,13 @@ X = io:get_line("")
 let x = stdin.ReadLine()
 ```
 ###Go
-_未調査_  
+スキャナを使う方法
+```Go
+// bufio と os をインポートする必要がある
+scanner := bufio.NewScanner(os.Stdin) // スキャナを使う
+scanner.Scan() // 1行読み込み
+x := scanner.Text() // 読み込んだ文字列を取り出す
+```
 ###Haskell
 `getLine`で取得できる。  
 `getLine`の返却値は`IO String`の`IO`モナドがあるのでモナドを意識した操作が必要である。  
