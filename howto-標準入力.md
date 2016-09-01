@@ -148,7 +148,7 @@ NSString *allText = [[NSString alloc]
                         encoding:NSUTF8StringEncoding];
 NSArray  *allLines = [allText componentsSeparatedByString:@"\n"];
 
-NSString *firstLine = [allLines objectAtIndex:0]; // 1行目の取得
+NSString *x= [allLines objectAtIndex:0]; // 1行目の取得
 ```
 ###PHP
 `trim()`は末尾の改行文字を取り除く(注意：文頭文末に空白文字がある場合それらも削除される)    
@@ -179,7 +179,11 @@ x = stdin.readline().strip()
 x = input().strip()
 ```
 ###R
-_未調査_  
+全行読み込んでから１行ずつ取得
+```R
+allLines <- readLines("stdin");
+x <- allLines[1]; # 1行目取得
+```  
 ###Ruby
 やり方が色々ある。1例を挙げる。他のやり方はmore参照。   
 `rstrip`は末尾の改行文字を取り除くために使用する(注意：文末に空白文字がある場合それらも削除される)   
