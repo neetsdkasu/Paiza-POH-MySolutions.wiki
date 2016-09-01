@@ -51,9 +51,9 @@ var x = System.Console.ReadLine();
 ```COBOL
        DATA DIVISION.
        WORKING-STORAGE SECTION.
-              77 X-STR PIC X(256).
+           77 X-STR PIC X(256).
        PROCEDURE DIVISION. 
-              ACCEPT X-STR.
+           ACCEPT X-STR.
 ```
 ###Clojure
 `(read-line)`で取得できる。  
