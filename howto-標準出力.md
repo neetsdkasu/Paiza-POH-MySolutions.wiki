@@ -20,7 +20,7 @@ char x[] = "abcefg";
 puts(x);
 ```
 ###C-plusplus
-```C++
+```c++
 std::string x = "abcdefg";
 std::cout << x << std::endl;
 ```
@@ -78,12 +78,12 @@ echo $x, PHP_EOL;
 ###Perl
 _未調査_  
 ###Python2
-```Python2
+```Python
 x = 'abcdefg'
 print x
 ```
 ###Python3
-```Python3
+```Python
 x = 'abcdefg'
 print(x)
 ```
@@ -91,6 +91,7 @@ print(x)
 ```R
 x <- "abcdefg"
 cat(x,sep="\n")
+```
 ###Ruby
 ```Ruby
 x = "abcdefg"
@@ -101,7 +102,7 @@ _未調査_
 ###Swift
 _未調査_  
 ###VisualBasic
-```VisualBasic
+```VB
 Dim x As String = "abcdefg"
 System.Console.WriteLine(x)
 ```
