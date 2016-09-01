@@ -181,8 +181,8 @@ x = input().strip()
 ###R
 全行読み込んでから１行ずつ取得
 ```R
-allLines <- readLines("stdin");
-x <- allLines[1]; # 1行目取得
+allLines <- readLines("stdin")
+x <- allLines[1]  # 1行目取得
 ```  
 ###Ruby
 やり方が色々ある。1例を挙げる。他のやり方はmore参照。   
