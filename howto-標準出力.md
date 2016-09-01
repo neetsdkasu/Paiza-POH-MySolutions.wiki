@@ -35,22 +35,23 @@ MOVE "abcdefg" TO X.
 DISPLAY X.
 ```
 ###Clojure
-__未調査__  
+_未調査_  
 ###CoffeeScript(Node.js)
 ```CoffeeScript
 x = "abcdefg"
 console.log x
 ```
 ###D
-__未調査__  
+_未調査_  
 ###Erlang
-__未調査__  
+_未調査_  
 ###F-sharp
 ```F#
 let x = "abcdefg"
 printfn "%s" x
 ```
 ###Go
+_未調査_  
 ###Haskell
 ```Haskell
 main = do
@@ -68,14 +69,14 @@ var x = "abcdefg";
 console.log(x);
 ```
 ###Objective-C
-__未調査__  
+_未調査_  
 ###PHP
 ```PHP
 $x = 'abcdefg';
 echo $x, PHP_EOL;
 ```
 ###Perl
-__未調査__  
+_未調査_  
 ###Python2
 ```Python2
 x = 'abcdefg'
@@ -95,13 +96,10 @@ cat(x,sep="\n")
 x = "abcdefg"
 STDOUT.puts x
 ```
- [[top|howto 標準入力#標準入力]]
- [[more|lang Ruby#残りの全ての入力をバイト値配列で取得する]]
-
 ###Scala
-__未調査__  
+_未調査_  
 ###Swift
-__未調査__  
+_未調査_  
 ###VisualBasic
 ```VisualBasic
 Dim x As String = "abcdefg"
