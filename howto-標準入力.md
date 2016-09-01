@@ -142,7 +142,10 @@ process.stdin.on('end', function () {
 NSObjectを使う場合、全データを取得して改行文字で分割してから各行を取り出すという方策がある。  
 ```Objective-C
 NSData   *allData = [[NSFileHandle fileHandleWithStandardInput] readDataToEndOfFile];
-NSString *allText = [[NSString alloc] initWithBytes:[allData bytes] length:[allData length] encoding:NSUTF8StringEncoding];
+NSString *allText = [[NSString alloc]
+                        initWithBytes:[allData bytes]
+                        length:[allData length]
+                        encoding:NSUTF8StringEncoding];
 NSArray  *allLines = [allText componentsSeparatedByString:@"\n"];
 
 NSString *firstLine = [allLines objectAtIndex:0]; // 1行目の取得
