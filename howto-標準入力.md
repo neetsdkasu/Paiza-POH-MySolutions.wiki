@@ -1,5 +1,7 @@
 標準入力
 =======
+(※なんか検索でここに到達する人がいるようですが、雑な個人メモなのであまり信用しないでください)
+
 - [[1行分を文字列で取得する|howto 標準入力#1行分を文字列で取得する]]
 - [[指定行数分を改行区切りの文字列配列で取得する|howto 標準入力#指定行数分を改行区切りの文字列配列で取得する]]
 - [[残りの全ての入力を改行区切りの文字列配列で取得する|howto 標準入力#残りの全ての入力を改行区切りの文字列配列で取得する]]
@@ -35,7 +37,7 @@ fgets(x, 256, stdin);
 ```C++
 // <iostream>と<string>をインクルードする必要がある
 std::string x;
-std::getline(std::in, x);
+std::getline(std::cin, x);
 ```
 ###C-sharp
 ```C#
@@ -57,14 +59,15 @@ var x = System.Console.ReadLine();
 ```
 ###CoffeeScript(Node.js)
 Node.jsの`process.stdin.on`を使う場合、全ての入力を受け取ってから処理するので
-その受け取ったデータから１文字ずつ切り出す方策をとる    
+その受け取ったデータを改行文字で分割するなどして1行1行取り出す
 ```CoffeeScript
 allData = ''
 # process.stdin.resume() # Node.jsの古いバージョンだと必要らしい？
 process.stdin.setEncoding 'utf8'
 process.stdin.on 'data', (chunk) -> allData += chunk.toString()
 process.stdin.on 'end', () ->
-    console.log allData[12]  # 全入力データの12文字目
+    allLines = allData.split '\n' # 行分割
+    console.log allLines[0]  # 全入力データの1行目
 ```
   
 ###D
@@ -87,11 +90,14 @@ _未調査_
 `getLine`で取得できる。  
 `getLine`の返却値は`IO String`の`IO`モナドがあるのでモナドを意識した操作が必要である。  
 ```Haskell
--- do 構文(モナドを使いやすくする構文)を使う場合
+-- do 表記法(モナドを使いやすくする表記法)を使う場合
+main :: IO ()
 main = do x <- getLine
           y <- getLine
-          let z = x ++ y in putStrLn z -- putStrLnは文字列出力関数
+          let z = x ++ y  -- do 表記法内では let の in を省略できる
+          putStrLn z -- putStrLnは文字列出力関数
 -- 上記は以下の糖衣構文らしい
+main :: IO ()
 main = getLine >>= (\x -> getLine >>= (\y -> let z = x ++ y in putStrLn z))
 ```
 ###Java
@@ -110,14 +116,15 @@ String x = scanner.nextLine();
 ```
 ###JavaScript(Node.js)
 Node.jsの`process.stdin.on`を使う場合、全ての入力を受け取ってから処理するので
-その受け取ったデータから１文字ずつ切り出す方策をとる    
+その受け取ったデータを改行文字で分割して１行１行使う方法など
 ```JavaScript
 var allInput = '';
 // process.stdin.resume(); // Node.jsの古いバージョンだと必要らしい？
 process.stdin.setEncoding('utf8');
 process.stdin.on('data', function (chunk) { allInput += chunk.toString(); });
 process.stdin.on('end', function () {
-    console.log(allInput[12]); // 全入力データの12文字目
+    var allLines = allInput.split('\n');
+    console.log(allLines[0]); // 全入力データの1行目
 });
 ```
     
@@ -165,7 +172,7 @@ x = STDIN.gets.rstrip
 
 ###Scala
 ```Scala
-val x = readLine
+val x = scala.io.StdIn.readLine
 ```
 ###Swift
 ```Swift
