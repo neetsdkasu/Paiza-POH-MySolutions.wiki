@@ -33,10 +33,11 @@ System.Console.WriteLine(x);
 ```COBOL
        DATA DIVISION.
        WORKING-STORAGE SECTION.
-              77 X-STR PIC X(256).
+           77 X-STR PIC X(256).
        PROCEDURE DIVISION. 
-              MOVE "abcdefg" TO X-STR.
-              DISPLAY FUNCTION TRIM(X-STR).
+           MOVE "abcdefg" TO X-STR.
+           DISPLAY FUNCTION TRIM(X-STR).
+```
 ###Clojure
 _未調査_  
 ###CoffeeScript(Node.js)
