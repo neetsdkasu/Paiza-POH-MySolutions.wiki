@@ -53,6 +53,8 @@ _未調査_
 ```F#
 let x = "abcdefg"
 printfn "%s" x
+// もしくは
+stdout.WriteLine x
 ```
 ###Go
 _未調査_  
