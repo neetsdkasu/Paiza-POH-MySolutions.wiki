@@ -138,8 +138,15 @@ process.stdin.on('end', function () {
 ```
     
 ###Objective-C
-_未調査_  
-基本的に[[C言語と同じ方法|howto 標準入力#c]]が使える  
+基本的に[[C言語と同じ方法|howto 標準入力#c]]が使える。  
+NSObjectを使う場合、全データを取得して改行文字で分割してから各行を取り出すという方策がある。  
+```Objective-C
+NSData   *allData = [[NSFileHandle fileHandleWithStandardInput] readDataToEndOfFile];
+NSString *allText = [[NSString alloc] initWithBytes:[allData bytes] length:[allData length] encoding:NSUTF8StringEncoding];
+NSArray  *allLines = [allText componentsSeparatedByString:@"\n"];
+
+NSString *firstLine = [allLines objectAtIndex:0]; // 1行目の取得
+```
 ###PHP
 `trim()`は末尾の改行文字を取り除く(注意：文頭文末に空白文字がある場合それらも削除される)    
 ```PHP
