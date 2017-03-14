@@ -12,7 +12,7 @@ CoffeeScript: http://coffeescript.org/
 つまり`CoffeeScript`で覚える必要があることは構文のみということになる。  
 このwikiに必要な情報はその構文の情報か？  
 
-###注意
+### 注意
 `2016/06/14`時点でのPaizaの`CoffeeScript`のバージョンは`1.4.0`ととても**古い**ため、  
 最新のドキュメントにあるような**便利な構文が一部使えず**注意が必要である。(最新は`1.10.0`)   
 `Node.js`のバージョンは`4.2.2`となっておりこちらにも注意を払う必要がある。  
@@ -25,7 +25,7 @@ CoffeeScript: http://coffeescript.org/
 
 ----
 
-##標準出力
+## 標準出力
 ref: https://nodejs.org/dist/latest-v4.x/docs/api/console.html  
 ref: https://nodejs.org/dist/latest-v4.x/docs/api/console.html#console_console_log_data  
 ref: https://nodejs.org/dist/latest-v4.x/docs/api/process.html#process_process_stdout  
@@ -47,7 +47,7 @@ process.stdout.write 'Number is ' + '1234' # Stream.writeはconsole.logのよう
 process.stdout.write util.format('Number is %d', 1234) # 書式指定する場合
 ```
 ----
-##標準入力
+## 標準入力
 ref: https://nodejs.org/dist/latest-v4.x/docs/api/process.html#process_process_stdin  
 ref: https://nodejs.org/dist/latest-v4.x/docs/api/stream.html#stream_readable_resume  
 ref: https://nodejs.org/dist/latest-v4.x/docs/api/stream.html#stream_readable_setencoding_encoding  
