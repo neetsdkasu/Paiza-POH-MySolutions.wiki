@@ -5,7 +5,7 @@ Ruby
 - [[文字列分割|lang Ruby#文字列分割]]  
 
 --------------------------------------  
-##標準入力
+## 標準入力
 [[標準入力の注意事項|lang Ruby#標準入力の注意事項]]  
 + [[1行分を文字列で取得する|lang Ruby#1行分を文字列で取得する]]
 + [[指定行数分を改行区切りの文字列配列で取得する|lang Ruby#指定行数分を改行区切りの文字列配列で取得する]]
@@ -27,7 +27,7 @@ Ruby
 
 [[top|lang Ruby#ruby]]
 
-###標準入力の注意事項
+### 標準入力の注意事項
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Object.html#C_-S-T-D-I-N>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Object.html#C_-A-R-G-F>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html>  
@@ -67,7 +67,7 @@ s = $stdin.gets          # Kernelモジュールの$stdinを使っている
 ```
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
-###1行分を文字列で取得する  
+### 1行分を文字列で取得する  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_GETS>   
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_READLINE>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Kernel.html#M_GETS>  
@@ -96,7 +96,7 @@ s = $stdin.gets  # $stdin == STDIN のとき
 ```
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
-###指定行数分を改行区切りの文字列配列で取得する  
+### 指定行数分を改行区切りの文字列配列で取得する  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_EACH>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_EACH>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Enumerable.html#I_TAKE>  
@@ -109,7 +109,7 @@ s = STDIN.each.take(5)
 ```
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
-###残りの全ての入力を改行区切りの文字列配列で取得する  
+### 残りの全ての入力を改行区切りの文字列配列で取得する  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_READLINES>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Kernel.html#M_READLINES>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_READLINES>  
@@ -132,7 +132,7 @@ s = $stdin.readlines   # $stdin == STDIN のとき
 ```
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
-###1文字分を文字(文字列)で取得する
+### 1文字分を文字(文字列)で取得する
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_GETC>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_READCHAR>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_GETC>  
@@ -162,7 +162,7 @@ s = $stdin.getc  # $stdin == STDIN のとき
 ```
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
-###指定文字数分を1つの文字列で取得する
+### 指定文字数分を1つの文字列で取得する
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_EACH_CHAR>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_EACH_CHAR>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Enumerable.html#I_TAKE>  
@@ -173,7 +173,7 @@ s = STDIN.each_char.take(5) # take(5)の代わりにfirst(5)でも可
 ```
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
-###指定バイト数分を1つの文字列で取得する
+### 指定バイト数分を1つの文字列で取得する
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_GETS>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_READLINE>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_GETS>  
@@ -200,7 +200,7 @@ s = $stdin.gets(5)
 ```
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
-###残りの全ての入力を1つの文字列で取得する  
+### 残りの全ての入力を1つの文字列で取得する  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_READ>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_READ>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_GETS>   
@@ -234,7 +234,7 @@ s = $stdin.gets(nil)    # $stdin == STDIN のとき
 ```
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
-###1文字分の文字コード値を取得する
+### 1文字分の文字コード値を取得する
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_EACH_CODEPOINT>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_EACH_CODEPOINT>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Enumerable.html#I_FIRST>  
@@ -251,7 +251,7 @@ c = STDIN.getc.ord  # 文字として取得してから文字コードに変換�
 ```
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
-###指定文字数分を文字コード値配列で取得する
+### 指定文字数分を文字コード値配列で取得する
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_EACH_CODEPOINT>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_EACH_CODEPOINT>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Enumerable.html#I_TAKE>  
@@ -262,7 +262,7 @@ c = STDIN.each_codepoint.take(5) # take(5)の代わりにfirst(5)でも可
 ```
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
-###指定バイト数分を文字コード値配列で取得する
+### 指定バイト数分を文字コード値配列で取得する
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_GETS>   
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_READLINE>   
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Kernel.html#M_GETS>   
@@ -280,7 +280,7 @@ c = STDIN.gets(5).each_codepoint.to_a
 ```
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
-###残りの全ての入力を文字コード値配列で取得する
+### 残りの全ての入力を文字コード値配列で取得する
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_EACH_CODEPOINT>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_EACH_CODEPOINT>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Enumerable.html#I_ENTRIES>  
@@ -290,7 +290,7 @@ c = STDIN.each_codepoint.to_a # to_aの代わりにentriesでも可
 ```
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
-###1バイト分のバイト値を取得する
+### 1バイト分のバイト値を取得する
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_GETBYTE>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_READBYTE>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_GETBYTE>  
@@ -301,7 +301,7 @@ b = STDIN.getbyte
 ```
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
-###指定バイト数分をバイト値配列で取得する
+### 指定バイト数分をバイト値配列で取得する
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_EACH_BYTE>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_EACH_BYTE>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Enumerable.html#I_TAKE>  
@@ -312,7 +312,7 @@ b = STDIN.each_byte.take(5) # take(5)の代わりにfirst(5)でも可
 ```
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
-###残りの全ての入力をバイト値配列で取得する
+### 残りの全ての入力をバイト値配列で取得する
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/IO.html#I_EACH_BYTE>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/ARGF=2eclass.html#I_EACH_BYTE>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Enumerable.html#I_ENTRIES>  
@@ -322,7 +322,7 @@ b = STDIN.each_byte.to_a  # to_aの代わりにentriesでも可
 ```
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
-###フォーマット指定で取得する
+### フォーマット指定で取得する
 ref: <http://docs.ruby-lang.org/ja/2.2.0/library/scanf.html>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/method/IO/i/scanf.html>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/method/Kernel/i/scanf.html>  
@@ -359,7 +359,7 @@ s = $stdin.scanf("%d")      # $stdin == STDIN のとき
 ```
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
-###入力の終端(EOF)かどうかの情報を取得する
+### 入力の終端(EOF)かどうかの情報を取得する
 ```Ruby
 v = STDIN.eof? # EOFなら入力は終わりで v = true、 EOFじゃないなら入力はまだ存在していて v = false 
 # STDIN以外
@@ -369,7 +369,7 @@ v = $stdin.eof?
 ```
  [[top|lang Ruby#ruby]]
  [[category-top|lang Ruby#標準入力]]
-###行単位ループ
+### 行単位ループ
 こういう処理を何と呼べばいいのか分からんが、  
 ループの最初で標準入力から1行分を読み込みループ内でその1行を処理する。みたいな。  
 ```Ruby
@@ -407,8 +407,8 @@ a.push(STDIN.gets.chomp.reverse) until STDIN.eof?
  [[category-top|lang Ruby#標準入力]]
 
 --------------------------------------  
-##変換  
-###文字列⇒整数  
+## 変換  
+### 文字列⇒整数  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/String.html#I_TO_I>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/String.html#I_OCT>   
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/String.html#I_HEX>   
@@ -421,13 +421,13 @@ z = w.hex      # z = 255  16進数変換専用のメソッドもある
 o = "100"
 v = o.oct      # v = 64   8進数変換専用のメソッドもある
 ```
-###文字列⇒小数 
+### 文字列⇒小数 
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/String.html#I_TO_F>  
 ```Ruby
 s = "123.45"
 x = s.to_f  # x = 123.45
 ```
-###整数⇒文字列  
+### 整数⇒文字列  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Integer.html#I_TO_S>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Bignum.html#I_INSPECT>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Fixnum.html#I_INSPECT>  
@@ -437,27 +437,27 @@ s = x.to_s # s = "1234" 基数を指定しないと10進数として変換され
 y = 255
 w = y.to_s(16) # w = "ff" 基数を指定
 ```  
-###小数⇒文字列   
+### 小数⇒文字列   
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Float.html#I_INSPECT?  
 ```Ruby  
 x = 123.45
 s = x.to_s # s = "123.45"
 ```  
-###整数⇒小数   
+### 整数⇒小数   
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Bignum.html#I_TO_F>  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Fixnum.html#I_TO_F>  
 ```Ruby
 x = 1234
 y = x.to_f # y = 1234
 ```  
-###小数⇒整数  
+### 小数⇒整数  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Float.html#I_TO_I>  
 小数点以下を切り捨てて整数に変換する。  
 ```Ruby  
 x = 123.56
 y = x.to_i # y = 123
 ```  
-###文字⇒文字コード  
+### 文字⇒文字コード  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/String.html#I_ORD>  
 文字列の最初の文字の文字コードを取得する。  
 ```Ruby  
@@ -467,7 +467,7 @@ s = "ABCXYZ"
 y = s.ord    # y = 65
 z = s[2].ord # z = 67　部分文字列 s[2] = "C"
 ```  
-###文字コード⇒文字  
+### 文字コード⇒文字  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/Integer.html#I_CHR>  
 ```Ruby  
 x = 65
@@ -477,9 +477,9 @@ u = x.chr(Encoding::UTF_8) # エンコーディングの指定も可能
 [[top|lang Ruby#ruby]]  
 
 --------------------------------------  
-##文字列分割  
+## 文字列分割  
 ref: <http://docs.ruby-lang.org/ja/2.2.0/class/String.html#I_SPLIT>  
-###空白文字で全分割  
+### 空白文字で全分割  
 スペース、改行、タブ、および連続した空白文字の全部が区切り文字(文字列)になる。戻り値は先頭と末尾の空文字が取り除かれる。
 ```Ruby  
 s = " 1 2 3 4\n5 6 7   8 9 \t10 11 12\n"
@@ -488,22 +488,22 @@ y = s.split(' ')
 z = s.split(nil)
 # x = y = z = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12"]
 ```  
-###指定1文字で全分割  
+### 指定1文字で全分割  
 ```Ruby  
 s = "1 2 3 4\n5 6 7   8 9 \t10 11 12"
 x = s.split('1') # x = ["", " 2 3 4\n5 6 7   8 9 \t", "0 ", "", " ", "2"]
 ```
-###指定文字列で全分割
+### 指定文字列で全分割
 ```Ruby  
 s = "bc k abcd Efg abc b c xyz bcbc xyz bc"
 x = s.split('bc') # x = ["", " k a", "d Efg a", " b c xyz ", "", " xyz "]
 ```  
-###正規表現で全分割  
+### 正規表現で全分割  
 ```Ruby  
 s = "bc k abcd Efg abc b c xyz bcbc xyz bc"
 x = s.split(/[bc]/) # x = ["", "", " k a", "", "d Efg a", "", " ", " ", " xyz ", "", "", "", " xyz "]
 ```  
-###1文字に分割
+### 1文字に分割
 ```Ruby  
 s = " 1 2\t 345  6\n7 8\n"
 x = s.split('')
@@ -511,7 +511,7 @@ y = s.split(//)
 z = s.each_char.to_a 
 # x = y = z = [" ", "1", " ", "2", "\t", " ", "3", "4", "5", " ", " ", "6", "\n", "7", " ", "8", "\n"]
 ```  
-###分割数を指定して分割  
+### 分割数を指定して分割  
 ```Ruby
 s = "-1-2-3-4-5-6-7--"
 x = s.split('-',3)  # x = ["", "1", "2-3-4-5-6-7--"]
