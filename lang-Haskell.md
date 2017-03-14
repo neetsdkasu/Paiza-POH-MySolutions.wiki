@@ -4,7 +4,7 @@ Haskell
 
 
 --------------------------------------  
-##文字列分割  
+## 文字列分割  
 ref: <http://hackage.haskell.org/package/base-4.8.1.0/docs/Data-String.html>  
 ref: <http://hackage.haskell.org/package/base-4.8.1.0/docs/Data-List.html>    
 ref: <https://hackage.haskell.org/package/text-1.2.1.3/docs/Data-Text.html>  
